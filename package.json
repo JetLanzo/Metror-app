@@ -1,0 +1,22 @@
+{
+  "name": "metror-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "inspect": "tsx update-data.ts vstupy.geojson --inspect",
+    "update-data": "tsx update-data.ts vstupy.geojson"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "tsx": "^4.19.0",
+    "typescript": "^5.9.3"
+  },
+  "description": "",
+  "main": "index.js",
+  "keywords": []
+}
