@@ -3,16 +3,19 @@
  * Zdroj: IPR Praha, "Pražská integrovaná doprava – vstupy do metra" (GeoJSON).
  *
  * Spuštění (Node.js 18+), ve složce, kde leží tento soubor:
- *   npx tsx update-data.ts vstupy.geojson --inspect   (jen vypíše strukturu)
- *   npx tsx update-data.ts vstupy.geojson             (převede, zkontroluje, uloží)
- * Místo názvu souboru lze uvést i adresu https://...
+ *   npx tsx update-data.ts --inspect                  (stáhne z DEFAULT_SOURCE, jen vypíše strukturu)
+ *   npx tsx update-data.ts                            (stáhne, převede, zkontroluje, uloží)
+ *   npx tsx update-data.ts vstupy.geojson             (použije lokální soubor místo stažení)
  */
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { dirname } from "node:path";
 
 // ---------- 1) NASTAVENÍ ----------
+// Výchozí zdroj: přímá služba IPR Praha (ArcGIS FeatureServer, vrstva 0), souřadnice ve WGS84
+const DEFAULT_SOURCE =
+  "https://mp.iprpraha.cz/arcgis/rest/services/Hosted/DOP_CUR_DOP_PID_VSTUPY_B/FeatureServer/0/query?outFields=*&where=1%3D1&outSR=4326&f=geojson";
 const SOURCE =
-  process.argv.slice(2).find((a) => !a.startsWith("--")) ?? process.env.METRO_SOURCE ?? "";
+  process.argv.slice(2).find((a) => !a.startsWith("--")) ?? process.env.METRO_SOURCE ?? DEFAULT_SOURCE;
 const OUT_FILE = "src/data/stanice.json";
 
 // Sloupce ve zdrojovém souboru (zjištěno z dodaného GeoJSON)
@@ -56,9 +59,23 @@ async function load(): Promise<any> {
   if (/^https?:\/\//.test(SOURCE)) {
     const res = await fetch(SOURCE);
     if (!res.ok) throw new Error(`Stažení selhalo: HTTP ${res.status}`);
-    return res.json();
+    return checkResponse(await res.json());
   }
-  return JSON.parse(await readFile(SOURCE, "utf8"));
+  return checkResponse(JSON.parse(await readFile(SOURCE, "utf8")));
+}
+
+// ArcGIS vrací chyby jako JSON s HTTP 200, a při překročení limitu záznamů vrátí jen část dat
+function checkResponse(geo: any): any {
+  if (geo?.error) {
+    throw new Error(`Služba vrátila chybu: ${geo.error.message ?? JSON.stringify(geo.error)}`);
+  }
+  if (geo?.type !== "FeatureCollection") {
+    throw new Error("Odpověď není GeoJSON (chybí FeatureCollection).");
+  }
+  if (geo.properties?.exceededTransferLimit) {
+    throw new Error("Služba vrátila jen část záznamů (překročen maxRecordCount) – nutné stahovat po částech.");
+  }
+  return geo;
 }
 
 // ---------- 4) PŘEVOD NA STRUKTURU PRO APLIKACI ----------
