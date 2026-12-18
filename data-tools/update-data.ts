@@ -40,6 +40,13 @@ const show = (file: string) => relative(process.cwd(), file) || file; // kratš�
 const MAX_LISTED = 15; // kolik změn nejvýše vypsat u každé skupiny
 const FIXES_FILE = join(HERE, "opravy.json"); // tabulka ručních oprav
 
+// Výpis upozornění; počítají se jen hlavní řádky (ne odsazené podrobnosti), počet je v souhrnu
+let warningCount = 0;
+function warn(message: string): void {
+  if (!message.startsWith(" ")) warningCount++;
+  console.warn(message);
+}
+
 // Sloupce ve zdrojovém souboru (zjištěno z dodaného GeoJSON)
 const F = {
   id: "objectid",
@@ -185,7 +192,7 @@ async function loadFixes(): Promise<Map<number, Fix[]>> {
     list = JSON.parse(await readFile(FIXES_FILE, "utf8")).opravy;
   } catch (err) {
     if ((err as NodeJS.ErrnoException).code === "ENOENT") {
-      console.warn(`Upozornění: soubor ${show(FIXES_FILE)} nenalezen, ruční opravy se neprovedou.`);
+      warn(`Upozornění: soubor ${show(FIXES_FILE)} nenalezen, ruční opravy se neprovedou.`);
       return new Map();
     }
     throw new Error(`Soubor ${show(FIXES_FILE)} nejde přečíst: ${(err as Error).message}`);
@@ -241,7 +248,7 @@ function printFixSummary(fixes: Map<number, Fix[]>, detailed: boolean): void {
   for (const fix of all) {
     const used = usedFixes.has(fix);
     if (!used) {
-      console.warn(`  Upozornění: oprava nepoužita [${fix.id}] ${fix.field}: "${fix.find}" (záznam chybí nebo se text změnil)`);
+      warn(`  Upozornění: oprava nepoužita [${fix.id}] ${fix.field}: "${fix.find}" (záznam chybí nebo se text změnil)`);
     } else if (detailed) {
       console.log(`  [${fix.id}] ${fix.field}: "${fix.find}" → "${fix.replace}" (${fix.reason})`);
     }
@@ -330,7 +337,7 @@ function transform(geo: any, fixes: Map<number, Fix[]>): Station[] {
   if (features.length && skipped / features.length > MAX_SKIPPED_RATIO) {
     throw new Error(`Příliš mnoho nepoužitelných záznamů: ${skipped}/${features.length}`);
   }
-  if (skipped) console.warn(`Přeskočeno záznamů: ${skipped}`);
+  if (skipped) warn(`Přeskočeno záznamů: ${skipped}`);
 
   return [...byStation.values()]
     .sort((a, b) => a.name.localeCompare(b.name, "cs"))
@@ -412,7 +419,7 @@ function validate(stations: Station[]): void {
     }
   }
   // upozornění, ne chyby
-  if (noLabel) console.warn(`Upozornění: výstupů bez označení: ${noLabel}`);
+  if (noLabel) warn(`Upozornění: výstupů bez označení: ${noLabel}`);
   const all = stations.flatMap((s) => s.entrances);
   const numbered = all.filter((e) => e.exit).length;
   console.log(`Výstupy s číslem: ${numbered}, bez čísla: ${all.length - numbered}`);
@@ -420,23 +427,23 @@ function validate(stations: Station[]): void {
   console.log(`Typy záznamů: ${byType.join(", ")}`);
   const duplicates = findDuplicates(stations);
   if (duplicates.length) {
-    console.warn(`Upozornění: pravděpodobné duplicity (${duplicates.length}):`);
-    duplicates.forEach((d) => console.warn(`  ${d}`));
+    warn(`Upozornění: pravděpodobné duplicity (${duplicates.length}):`);
+    duplicates.forEach((d) => warn(`  ${d}`));
   } else {
     console.log(`Duplicity: žádné (shodné záznamy blíž než ${DUPLICATE_DISTANCE} m)`);
   }
   if (unexpectedLabels.length) {
-    console.warn(`Upozornění: označení v neznámém tvaru (číslo výstupu nezjištěno): ${unexpectedLabels.join(", ")}`);
+    warn(`Upozornění: označení v neznámém tvaru (číslo výstupu nezjištěno): ${unexpectedLabels.join(", ")}`);
   }
   console.log(`Výstupů s vyplněným dočasným uzavřením: ${closed}`);
   const all2 = stations.flatMap((s) => s.entrances);
   const noCode = all2.filter((e) => e.code === null).length;
-  if (noCode) console.warn(`Upozornění: výstupů bez kódu (vst_kod): ${noCode}`);
+  if (noCode) warn(`Upozornění: výstupů bez kódu (vst_kod): ${noCode}`);
   const refCount = new Map<string, number>();
   for (const e of all2) if (e.ref) refCount.set(e.ref, (refCount.get(e.ref) ?? 0) + 1);
   const sharedRefs = [...refCount].filter(([, n]) => n > 1).map(([ref]) => ref);
   if (sharedRefs.length) {
-    console.warn(`Upozornění: stejný kód výstupu u více záznamů (párování s OSM nebude jednoznačné): ${sharedRefs.join(", ")}`);
+    warn(`Upozornění: stejný kód výstupu u více záznamů (párování s OSM nebude jednoznačné): ${sharedRefs.join(", ")}`);
   }
 }
 
@@ -502,14 +509,18 @@ async function loadDataDate(): Promise<string | null> {
     if (typeof ms !== "number") throw new Error("datum v odpovědi chybí");
     return new Date(ms).toISOString();
   } catch (err) {
-    console.warn(`Upozornění: datum poslední úpravy dat se nepodařilo zjistit (${(err as Error).message}).`);
+    warn(`Upozornění: datum poslední úpravy dat se nepodařilo zjistit (${(err as Error).message}).`);
     return null;
   }
 }
 
 // ---------- 7) HLAVNÍ PRŮBĚH ----------
 async function main() {
+  // aby bylo z výpisu hned jasné, odkud data pocházejí
+  const fromServer = /^https?:\/\//.test(SOURCE);
+  console.log(fromServer ? `Zdroj dat: server IPR (${SOURCE.split("?")[0]})` : `Zdroj dat: lokální soubor ${SOURCE}`);
   const geo = await load();
+  if (fromServer) console.log(`Staženo záznamů: ${geo.features?.length ?? 0}`);
 
   if (process.argv.includes("--inspect")) {
     console.log("Počet objektů:", geo.features?.length);
@@ -529,7 +540,7 @@ async function main() {
 
   let dataUpdatedAt = await loadDataDate();
   if (!dataUpdatedAt && previousFile.dataUpdatedAt) {
-    console.warn("  Ponechávám datum z předchozí verze souboru.");
+    warn("  Ponechávám datum z předchozí verze souboru.");
     dataUpdatedAt = previousFile.dataUpdatedAt;
   }
   if (dataUpdatedAt) {
@@ -547,6 +558,7 @@ async function main() {
     JSON.stringify(previousFile.attribution) === JSON.stringify(ATTRIBUTION);
   if (unchanged) {
     console.log(`Data se nezměnila, ${show(OUT_FILE)} zůstává beze změny.`);
+    printSummary(stations, fixes, dataUpdatedAt, "beze změny");
   } else {
     // generatedAt = kdy běžel skript, dataUpdatedAt = kdy IPR naposledy upravilo data
     const output = { generatedAt: new Date().toISOString(), dataUpdatedAt, source: SOURCE, attribution: ATTRIBUTION, stations };
@@ -567,7 +579,35 @@ async function main() {
         console.log("  Výstupy jsou stejné, změnila se jen metadata, struktura nebo pořadí.");
       }
     }
+    printSummary(stations, fixes, dataUpdatedAt, `uloženo do ${show(OUT_FILE)}`);
   }
+}
+
+// ---------- 8) SOUHRN ----------
+// Přehled celého běhu na jednom místě (pro kontrolu i jako podklad do dokumentace)
+function printSummary(
+  stations: Station[],
+  fixes: Map<number, Fix[]>,
+  dataUpdatedAt: string | null,
+  result: string,
+): void {
+  const all = stations.flatMap((s) => s.entrances);
+  const perLine = ["A", "B", "C"].map((l) => `${l} ${stations.filter((s) => s.lines.includes(l)).length}`);
+  const byType = ENTRANCE_TYPES.map((t) => `${t} ${all.filter((e) => e.type === t).length}`);
+  const fixCount = [...fixes.values()].flat().length;
+  const fromServer = /^https?:\/\//.test(SOURCE);
+
+  console.log("\n========== SOUHRN ==========");
+  console.log(`Zdroj:             ${fromServer ? "server IPR" : `lokální soubor ${SOURCE}`}`);
+  console.log(`Úprava dat IPR:    ${dataUpdatedAt ? dataUpdatedAt.slice(0, 10) : "nezjištěno"}`);
+  console.log(`Stanice:           ${stations.length} (linka ${perLine.join(", ")})`);
+  console.log(`Záznamy:           ${all.length} (${byType.join(", ")})`);
+  console.log(`Číslo výstupu:     ${all.filter((e) => e.exit).length} s číslem, ${all.filter((e) => !e.exit).length} bez čísla`);
+  console.log(`Čištění textů:     ${cleanChanges.length} úprav`);
+  console.log(`Ruční opravy:      ${usedFixes.size} z ${fixCount} použito`);
+  console.log(`Duplicity:         ${findDuplicates(stations).length}`);
+  console.log(`Upozornění:        ${warningCount}`);
+  console.log(`Výsledek:          ${result}`);
 }
 
 main().catch((err) => {
