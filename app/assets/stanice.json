@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T16:44:26.810Z",
+  "updatedAt": "2026-12-18T16:57:08.504Z",
   "source": "vstupy.geojson",
   "stations": [
     {
@@ -1137,7 +1137,7 @@
           "exit": "E1",
           "type": "elevator",
           "name": "E1 výtah",
-          "description": "E1 výtah směr Háje",
+          "description": "E1 výtah směr Letňany",
           "vestibule": "Praha hl. n.",
           "lines": "C",
           "elevator": 1,

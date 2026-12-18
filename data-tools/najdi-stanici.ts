@@ -1,5 +1,5 @@
 /**
- * Vyhledání stanice ve vygenerovaném souboru src/data/stanice.json.
+ * Vyhledání stanice v souboru dat aplikace ../app/assets/stanice.json (vytváří ho update-data.ts).
  *
  * Použití (ve stejné složce jako update-data.ts):
  *   npx tsx najdi-stanici.ts Kobylisy
@@ -7,8 +7,11 @@
  *   npx tsx najdi-stanici.ts               (vypíše seznam všech stanic)
  */
 import { readFile } from "node:fs/promises";
+import { dirname, join, relative } from "node:path";
+import { fileURLToPath } from "node:url";
 
-const FILE = "src/data/stanice.json";
+// cesta se počítá od složky se skriptem, takže nezáleží na tom, odkud se spustí
+const FILE = join(dirname(fileURLToPath(import.meta.url)), "../app/assets/stanice.json");
 
 type Entrance = {
   label: string;
@@ -30,7 +33,7 @@ async function main() {
   try {
     stations = JSON.parse(await readFile(FILE, "utf8")).stations;
   } catch {
-    throw new Error(`Soubor ${FILE} nenalezen. Nejdřív spusťte: npx tsx update-data.ts`);
+    throw new Error(`Soubor ${relative(process.cwd(), FILE)} nenalezen. Nejdřív spusťte: npx tsx update-data.ts`);
   }
 
   const query = process.argv.slice(2).join(" ");

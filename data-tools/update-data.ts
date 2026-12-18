@@ -10,8 +10,7 @@
  *
  * Ruční opravy dat (překlepy apod.) jsou v souboru opravy.json vedle tohoto skriptu.
  *
- * Výsledek se uloží do src/data/stanice.json a zároveň se zkopíruje do aplikace
- * (../app/assets/stanice.json), takže ho není nutné kopírovat ručně.
+ * Výsledek se uloží přímo do aplikace: ../app/assets/stanice.json (jediná kopie dat).
  */
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { dirname, join, relative } from "node:path";
@@ -25,8 +24,7 @@ const SOURCE =
   process.argv.slice(2).find((a) => !a.startsWith("--")) ?? process.env.METRO_SOURCE ?? DEFAULT_SOURCE;
 // Cesty se počítají od složky se skriptem, takže nezáleží na tom, odkud se skript spustí
 const HERE = dirname(fileURLToPath(import.meta.url));
-const OUT_FILE = join(HERE, "src/data/stanice.json");
-const APP_FILE = join(HERE, "../app/assets/stanice.json"); // kopie, kterou načítá aplikace
+const OUT_FILE = join(HERE, "../app/assets/stanice.json"); // soubor, který načítá aplikace
 const show = (file: string) => relative(process.cwd(), file) || file; // kratší cesta pro výpis
 const MAX_LISTED = 15; // kolik změn nejvýše vypsat u každé skupiny
 const FIXES_FILE = join(HERE, "opravy.json"); // tabulka ručních oprav
@@ -323,6 +321,38 @@ function transform(geo: any, fixes: Map<number, Fix[]>): Station[] {
     }));
 }
 
+// ---------- 4e) DUPLICITY ----------
+// Záznamy se stejným popisem nebo označením nejsou v datech IPR duplicity: jde o různá
+// místa téhož výstupu (schody, eskalátor, výtah, rampa, druhá strana ulice), která mají
+// kód výstupu ve tvaru X a X1 (např. Můstek E8: kódy 108 a 1081) a leží 5–60 m od sebe.
+// Proto se nic neslučuje. Skript jen upozorní na skutečnou duplicitu: dva záznamy téže
+// stanice se shodným označením, názvem, popisem i typem blíž než DUPLICATE_DISTANCE.
+const DUPLICATE_DISTANCE = 5; // metrů
+
+// přibližná vzdálenost v metrech (na území Prahy dostatečně přesná)
+function distance(a: Entrance, b: Entrance): number {
+  const dx = (a.lon - b.lon) * 111320 * Math.cos((a.lat * Math.PI) / 180);
+  const dy = (a.lat - b.lat) * 110540;
+  return Math.hypot(dx, dy);
+}
+
+function findDuplicates(stations: Station[]): string[] {
+  const found: string[] = [];
+  for (const s of stations) {
+    s.entrances.forEach((a, i) => {
+      for (const b of s.entrances.slice(i + 1)) {
+        const same =
+          a.label === b.label && a.name === b.name && a.description === b.description && a.type === b.type;
+        const d = distance(a, b);
+        if (same && d < DUPLICATE_DISTANCE) {
+          found.push(`${s.name}: ${a.label || "bez označení"} (id ${a.id} a ${b.id}, ${d.toFixed(1)} m)`);
+        }
+      }
+    });
+  }
+  return found;
+}
+
 // ---------- 5) KONTROLA ----------
 function validate(stations: Station[]): void {
   if (stations.length < MIN_STATIONS) {
@@ -347,6 +377,13 @@ function validate(stations: Station[]): void {
   console.log(`Výstupy s číslem: ${numbered}, bez čísla: ${all.length - numbered}`);
   const byType = ENTRANCE_TYPES.map((t) => `${t} ${all.filter((e) => e.type === t).length}`);
   console.log(`Typy záznamů: ${byType.join(", ")}`);
+  const duplicates = findDuplicates(stations);
+  if (duplicates.length) {
+    console.warn(`Upozornění: pravděpodobné duplicity (${duplicates.length}):`);
+    duplicates.forEach((d) => console.warn(`  ${d}`));
+  } else {
+    console.log(`Duplicity: žádné (shodné záznamy blíž než ${DUPLICATE_DISTANCE} m)`);
+  }
   if (unexpectedLabels.length) {
     console.warn(`Upozornění: označení v neznámém tvaru (číslo výstupu nezjištěno): ${unexpectedLabels.join(", ")}`);
   }
@@ -400,26 +437,6 @@ async function loadPrevious(): Promise<Station[]> {
   }
 }
 
-// Zkopíruje výsledný soubor do aplikace, pokud se tamní verze liší
-async function syncAppCopy(content: string): Promise<void> {
-  let current = "";
-  try {
-    current = await readFile(APP_FILE, "utf8");
-  } catch {
-    // soubor v aplikaci zatím neexistuje
-  }
-  if (current === content) {
-    console.log(`Kopie v aplikaci je aktuální (${show(APP_FILE)}).`);
-    return;
-  }
-  try {
-    await writeFile(APP_FILE, content);
-    console.log(`Zkopírováno do aplikace: ${show(APP_FILE)}`);
-  } catch {
-    console.warn(`Upozornění: složka aplikace nenalezena, kopie se nevytvořila (${show(APP_FILE)}).`);
-  }
-}
-
 // ---------- 7) HLAVNÍ PRŮBĚH ----------
 async function main() {
   const geo = await load();
@@ -438,15 +455,13 @@ async function main() {
   validate(stations);
 
   const previous = await loadPrevious();
-  let content: string;
 
   // Celkové porovnání zachytí i změny, které se netýkají jednotlivých výstupů
   // (např. nové pole u stanice nebo jiné pořadí)
   if (JSON.stringify(previous) === JSON.stringify(stations)) {
     console.log(`Data se nezměnila, ${show(OUT_FILE)} zůstává beze změny.`);
-    content = await readFile(OUT_FILE, "utf8");
   } else {
-    content = JSON.stringify({ updatedAt: new Date().toISOString(), source: SOURCE, stations }, null, 2);
+    const content = JSON.stringify({ updatedAt: new Date().toISOString(), source: SOURCE, stations }, null, 2);
     await mkdir(dirname(OUT_FILE), { recursive: true });
     await writeFile(OUT_FILE, content);
 
@@ -464,8 +479,6 @@ async function main() {
       }
     }
   }
-
-  await syncAppCopy(content);
 }
 
 main().catch((err) => {

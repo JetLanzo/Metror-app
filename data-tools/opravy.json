@@ -58,6 +58,8 @@
     { "id": 3817, "field": "type", "find": "street", "replace": "elevator", "reason": "Bořislavka: popis uvádí (výtah), číselné sloupce mají výtah zřejmě prohozený se záznamem 3852" },
     { "id": 3852, "field": "type", "find": "elevator", "replace": "street", "reason": "Bořislavka: popis uvádí (schody), číselné sloupce mají výtah zřejmě prohozený se záznamem 3817" },
     { "id": 3666, "field": "type", "find": "street", "replace": "elevator", "reason": "Bořislavka: popis uvádí (výtah z nást.), stejně jako výtah 3850" },
-    { "id": 3849, "field": "type", "find": "building", "replace": "street", "reason": "Luka: označení (Obchodní centrum), ale popis vede na ulici (sm. sídliště, Kettnerova ul.), 4 m od výstupu E2" }
+    { "id": 3849, "field": "type", "find": "building", "replace": "street", "reason": "Luka: označení (Obchodní centrum), ale popis vede na ulici (sm. sídliště, Kettnerova ul.), 4 m od výstupu E2" },
+
+    { "id": 3856, "field": "description", "find": "výtah směr Háje", "replace": "výtah směr Letňany", "reason": "Hlavní nádraží: oba výtahy E1 měly popis směr Háje. Kód 111 (koncovka 1 = nástupiště směr Letňany u všech ostatních vstupů stanice) i poloha na východní straně ukazují na směr Letňany, výtah 3764 (kód 112) vede směr Háje" }
   ]
 }
