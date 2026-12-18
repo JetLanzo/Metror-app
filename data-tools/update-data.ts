@@ -18,8 +18,19 @@ import { fileURLToPath } from "node:url";
 
 // ---------- 1) NASTAVENÍ ----------
 // Výchozí zdroj: přímá služba IPR Praha (ArcGIS FeatureServer, vrstva 0), souřadnice ve WGS84
-const DEFAULT_SOURCE =
-  "https://mp.iprpraha.cz/arcgis/rest/services/Hosted/DOP_CUR_DOP_PID_VSTUPY_B/FeatureServer/0/query?outFields=*&where=1%3D1&outSR=4326&f=geojson";
+const LAYER_URL = "https://mp.iprpraha.cz/arcgis/rest/services/Hosted/DOP_CUR_DOP_PID_VSTUPY_B/FeatureServer/0";
+const DEFAULT_SOURCE = `${LAYER_URL}/query?outFields=*&where=1%3D1&outSR=4326&f=geojson`;
+// Popis vrstvy (metadata), ze kterého se zjistí datum poslední úpravy dat
+const META_SOURCE = process.env.METRO_META ?? `${LAYER_URL}?f=json`;
+
+// Uvedení zdroje a licence – data IPR jsou pod licencí CC BY 4.0, která vyžaduje uvést původ
+const ATTRIBUTION = {
+  data: "IPR Praha – Pražská integrovaná doprava – vstupy do metra",
+  license: "CC BY 4.0",
+  licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+  datasetUrl:
+    "https://lkod.cz/catalog/praha/datasets/https%3A%2F%2Fapi.lkod.cz%2Flod%2F03bdf7d6-a255-4e22-83f9-4b17b6822602%2Fcatalog%2F11068fe3-0a50-4df8-a703-0458a12478d0",
+};
 const SOURCE =
   process.argv.slice(2).find((a) => !a.startsWith("--")) ?? process.env.METRO_SOURCE ?? DEFAULT_SOURCE;
 // Cesty se počítají od složky se skriptem, takže nezáleží na tom, odkud se skript spustí
@@ -32,6 +43,7 @@ const FIXES_FILE = join(HERE, "opravy.json"); // tabulka ručních oprav
 // Sloupce ve zdrojovém souboru (zjištěno z dodaného GeoJSON)
 const F = {
   id: "objectid",
+  code: "vst_kod", // kód výstupu (v OSM je součástí tagu ref:PID)
   stationId: "uzel_cislo",
   station: "uzel_nazev", // název stanice
   vestibule: "vest_nazev", // název vestibulu
@@ -53,6 +65,8 @@ const MAX_SKIPPED_RATIO = 0.05;
 // ---------- 2) TYPY ----------
 type Entrance = {
   id: number | null;
+  code: number | null; // kód výstupu (vst_kod)
+  ref: string | null; // klíč pro párování s OpenStreetMap (tag ref:PID), např. U527S1E1
   label: string;
   exit: string; // jen číslo výstupu („E2“), prázdné, když výstup číslo nemá
   type: EntranceType; // street = východ na ulici, elevator = výtah, building = vstup do budovy
@@ -66,7 +80,15 @@ type Entrance = {
   lat: number;
   lon: number;
 };
-type Station = { id: number; name: string; entrances: Entrance[] };
+type StationDraft = { id: number; name: string; entrances: Entrance[] }; // stanice během převodu
+type Station = {
+  id: number;
+  name: string;
+  lines: string[]; // linky metra ve stanici, např. ["A", "B"]
+  center: { lat: number; lon: number }; // průměr poloh výstupů (pro vycentrování mapy)
+  bounds: [number, number, number, number]; // obdélník se všemi výstupy: [západ, jih, východ, sever]
+  entrances: Entrance[];
+};
 type EntranceType = "street" | "elevator" | "building";
 
 // ---------- 3) NAČTENÍ ----------
@@ -262,7 +284,7 @@ const orNull = (v: unknown) => (v === null || v === undefined || v === "" ? null
 
 function transform(geo: any, fixes: Map<number, Fix[]>): Station[] {
   const features: any[] = geo.features ?? [];
-  const byStation = new Map<number, Station>();
+  const byStation = new Map<number, StationDraft>();
   let skipped = 0;
 
   for (const f of features) {
@@ -277,6 +299,8 @@ function transform(geo: any, fixes: Map<number, Fix[]>): Station[] {
     const station = byStation.get(stationId) ?? { id: stationId, name: stationName, entrances: [] };
     const entrance: Entrance = {
       id: p[F.id] ?? null,
+      code: p[F.code] ?? null,
+      ref: p[F.code] !== null && p[F.code] !== undefined ? `U${stationId}S1E${p[F.code]}` : null,
       label: clean(p[F.label], p[F.id], "označení"),
       exit: "", // doplní se níže z označení, až po ručních opravách
       type: "street", // doplní se níže podle pravidel
@@ -311,7 +335,9 @@ function transform(geo: any, fixes: Map<number, Fix[]>): Station[] {
   return [...byStation.values()]
     .sort((a, b) => a.name.localeCompare(b.name, "cs"))
     .map((s) => ({
-      ...s,
+      id: s.id,
+      name: s.name,
+      ...stationGeometry(s),
       entrances: s.entrances.sort(
         (x, y) =>
           x.vestibule.localeCompare(y.vestibule, "cs") ||
@@ -319,6 +345,21 @@ function transform(geo: any, fixes: Map<number, Fix[]>): Station[] {
           x.lat - y.lat,
       ),
     }));
+}
+
+// Linky, střed a hranice stanice spočtené z jejích výstupů
+function stationGeometry(s: StationDraft): Pick<Station, "lines" | "center" | "bounds"> {
+  const lines = [...new Set(s.entrances.flatMap((e) => e.lines.split(",").map((l) => l.trim())))]
+    .filter(Boolean)
+    .sort();
+  const lats = s.entrances.map((e) => e.lat);
+  const lons = s.entrances.map((e) => e.lon);
+  const avg = (values: number[]) => Number((values.reduce((a, b) => a + b, 0) / values.length).toFixed(6));
+  return {
+    lines,
+    center: { lat: avg(lats), lon: avg(lons) },
+    bounds: [Math.min(...lons), Math.min(...lats), Math.max(...lons), Math.max(...lats)],
+  };
 }
 
 // ---------- 4e) DUPLICITY ----------
@@ -388,6 +429,15 @@ function validate(stations: Station[]): void {
     console.warn(`Upozornění: označení v neznámém tvaru (číslo výstupu nezjištěno): ${unexpectedLabels.join(", ")}`);
   }
   console.log(`Výstupů s vyplněným dočasným uzavřením: ${closed}`);
+  const all2 = stations.flatMap((s) => s.entrances);
+  const noCode = all2.filter((e) => e.code === null).length;
+  if (noCode) console.warn(`Upozornění: výstupů bez kódu (vst_kod): ${noCode}`);
+  const refCount = new Map<string, number>();
+  for (const e of all2) if (e.ref) refCount.set(e.ref, (refCount.get(e.ref) ?? 0) + 1);
+  const sharedRefs = [...refCount].filter(([, n]) => n > 1).map(([ref]) => ref);
+  if (sharedRefs.length) {
+    console.warn(`Upozornění: stejný kód výstupu u více záznamů (párování s OSM nebude jednoznačné): ${sharedRefs.join(", ")}`);
+  }
 }
 
 // ---------- 6) POROVNÁNÍ S PŘEDCHOZÍ VERZÍ ----------
@@ -429,11 +479,31 @@ function printList(title: string, items: string[]): void {
   if (items.length > MAX_LISTED) console.log(`    … a dalších ${items.length - MAX_LISTED}`);
 }
 
-async function loadPrevious(): Promise<Station[]> {
+type PreviousFile = { stations: Station[]; dataUpdatedAt: string | null; attribution: unknown };
+
+async function loadPrevious(): Promise<PreviousFile> {
   try {
-    return JSON.parse(await readFile(OUT_FILE, "utf8")).stations ?? [];
+    const file = JSON.parse(await readFile(OUT_FILE, "utf8"));
+    return { stations: file.stations ?? [], dataUpdatedAt: file.dataUpdatedAt ?? null, attribution: file.attribution };
   } catch {
-    return [];
+    return { stations: [], dataUpdatedAt: null, attribution: undefined };
+  }
+}
+
+// Datum poslední úpravy dat z popisu vrstvy IPR (editingInfo). Přednost má dataLastEditDate
+// (jen změny dat), když chybí, použije se lastEditDate (může zahrnovat i změnu struktury tabulky).
+async function loadDataDate(): Promise<string | null> {
+  try {
+    const res = await fetch(META_SOURCE);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const meta = await res.json();
+    if (meta?.error) throw new Error(meta.error.message ?? "služba vrátila chybu");
+    const ms = meta?.editingInfo?.dataLastEditDate ?? meta?.editingInfo?.lastEditDate;
+    if (typeof ms !== "number") throw new Error("datum v odpovědi chybí");
+    return new Date(ms).toISOString();
+  } catch (err) {
+    console.warn(`Upozornění: datum poslední úpravy dat se nepodařilo zjistit (${(err as Error).message}).`);
+    return null;
   }
 }
 
@@ -454,14 +524,33 @@ async function main() {
   printFixSummary(fixes, process.argv.includes("--report"));
   validate(stations);
 
-  const previous = await loadPrevious();
+  const previousFile = await loadPrevious();
+  const previous = previousFile.stations;
+
+  let dataUpdatedAt = await loadDataDate();
+  if (!dataUpdatedAt && previousFile.dataUpdatedAt) {
+    console.warn("  Ponechávám datum z předchozí verze souboru.");
+    dataUpdatedAt = previousFile.dataUpdatedAt;
+  }
+  if (dataUpdatedAt) {
+    console.log(`Poslední úprava dat IPR: ${dataUpdatedAt.slice(0, 10)}`);
+    if (!/^https?:\/\//.test(SOURCE)) {
+      console.log("  (datum platí pro vrstvu na serveru IPR, lokální soubor může být starší)");
+    }
+  }
 
   // Celkové porovnání zachytí i změny, které se netýkají jednotlivých výstupů
   // (např. nové pole u stanice nebo jiné pořadí)
-  if (JSON.stringify(previous) === JSON.stringify(stations)) {
+  const unchanged =
+    JSON.stringify(previous) === JSON.stringify(stations) &&
+    previousFile.dataUpdatedAt === dataUpdatedAt &&
+    JSON.stringify(previousFile.attribution) === JSON.stringify(ATTRIBUTION);
+  if (unchanged) {
     console.log(`Data se nezměnila, ${show(OUT_FILE)} zůstává beze změny.`);
   } else {
-    const content = JSON.stringify({ updatedAt: new Date().toISOString(), source: SOURCE, stations }, null, 2);
+    // generatedAt = kdy běžel skript, dataUpdatedAt = kdy IPR naposledy upravilo data
+    const output = { generatedAt: new Date().toISOString(), dataUpdatedAt, source: SOURCE, attribution: ATTRIBUTION, stations };
+    const content = JSON.stringify(output, null, 2);
     await mkdir(dirname(OUT_FILE), { recursive: true });
     await writeFile(OUT_FILE, content);
 
@@ -475,7 +564,7 @@ async function main() {
       printList("odebráno", diff.removed);
       printList("změněno", diff.changed);
       if (!diff.added.length && !diff.removed.length && !diff.changed.length) {
-        console.log("  Výstupy jsou stejné, změnila se jen struktura nebo pořadí.");
+        console.log("  Výstupy jsou stejné, změnila se jen metadata, struktura nebo pořadí.");
       }
     }
   }

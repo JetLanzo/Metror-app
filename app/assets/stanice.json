@@ -1,13 +1,35 @@
 {
-  "updatedAt": "2026-12-18T16:57:08.504Z",
+  "generatedAt": "2026-12-18T17:39:59.296Z",
+  "dataUpdatedAt": "2026-07-14T07:49:41.024Z",
   "source": "vstupy.geojson",
+  "attribution": {
+    "data": "IPR Praha – Pražská integrovaná doprava – vstupy do metra",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "datasetUrl": "https://lkod.cz/catalog/praha/datasets/https%3A%2F%2Fapi.lkod.cz%2Flod%2F03bdf7d6-a255-4e22-83f9-4b17b6822602%2Fcatalog%2F11068fe3-0a50-4df8-a703-0458a12478d0"
+  },
   "stations": [
     {
       "id": 1040,
       "name": "Anděl",
+      "lines": [
+        "B"
+      ],
+      "center": {
+        "lat": 50.069181,
+        "lon": 14.403951
+      },
+      "bounds": [
+        14.40331,
+        50.06822,
+        14.40466,
+        50.071244
+      ],
       "entrances": [
         {
           "id": 3735,
+          "code": 6,
+          "ref": "U1040S1E6",
           "label": "E6",
           "exit": "E6",
           "type": "street",
@@ -23,6 +45,8 @@
         },
         {
           "id": 3730,
+          "code": 1,
+          "ref": "U1040S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -38,6 +62,8 @@
         },
         {
           "id": 3734,
+          "code": 2,
+          "ref": "U1040S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -53,6 +79,8 @@
         },
         {
           "id": 3733,
+          "code": 3,
+          "ref": "U1040S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -68,6 +96,8 @@
         },
         {
           "id": 3732,
+          "code": 4,
+          "ref": "U1040S1E4",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -83,6 +113,8 @@
         },
         {
           "id": 3731,
+          "code": 5,
+          "ref": "U1040S1E5",
           "label": "E5",
           "exit": "E5",
           "type": "street",
@@ -98,6 +130,8 @@
         },
         {
           "id": 3761,
+          "code": 7,
+          "ref": "U1040S1E7",
           "label": "E7",
           "exit": "E7",
           "type": "elevator",
@@ -116,9 +150,24 @@
     {
       "id": 157,
       "name": "Bořislavka",
+      "lines": [
+        "A"
+      ],
+      "center": {
+        "lat": 50.098409,
+        "lon": 14.363364
+      },
+      "bounds": [
+        14.36201,
+        50.098149,
+        14.364763,
+        50.098732
+      ],
       "entrances": [
         {
           "id": 3665,
+          "code": 8,
+          "ref": "U157S1E8",
           "label": "(BUS Hanspaulka)",
           "exit": "",
           "type": "street",
@@ -134,6 +183,8 @@
         },
         {
           "id": 3663,
+          "code": 5,
+          "ref": "U157S1E5",
           "label": "(Evropská ul.)",
           "exit": "",
           "type": "street",
@@ -149,6 +200,8 @@
         },
         {
           "id": 3662,
+          "code": 6,
+          "ref": "U157S1E6",
           "label": "(Liberijská ul.)",
           "exit": "",
           "type": "street",
@@ -164,6 +217,8 @@
         },
         {
           "id": 3816,
+          "code": 9,
+          "ref": "U157S1E9",
           "label": "(TRAM Červený Vrch)",
           "exit": "",
           "type": "street",
@@ -179,6 +234,8 @@
         },
         {
           "id": 3664,
+          "code": 10,
+          "ref": "U157S1E10",
           "label": "(TRAM Dejvice)",
           "exit": "",
           "type": "street",
@@ -194,6 +251,8 @@
         },
         {
           "id": 3850,
+          "code": 11,
+          "ref": "U157S1E11",
           "label": "(Arabská ul.)",
           "exit": "",
           "type": "elevator",
@@ -209,6 +268,8 @@
         },
         {
           "id": 3667,
+          "code": 1,
+          "ref": "U157S1E1",
           "label": "(Arabská ul.)",
           "exit": "",
           "type": "street",
@@ -224,6 +285,8 @@
         },
         {
           "id": 3817,
+          "code": 3,
+          "ref": "U157S1E3",
           "label": "(Evropská ul.)",
           "exit": "",
           "type": "elevator",
@@ -239,6 +302,8 @@
         },
         {
           "id": 3852,
+          "code": 12,
+          "ref": "U157S1E12",
           "label": "(Evropská ul.)",
           "exit": "",
           "type": "street",
@@ -254,6 +319,8 @@
         },
         {
           "id": 3666,
+          "code": 4,
+          "ref": "U157S1E4",
           "label": "(Sídliště Červený Vrch)",
           "exit": "",
           "type": "elevator",
@@ -272,9 +339,24 @@
     {
       "id": 50,
       "name": "Budějovická",
+      "lines": [
+        "C"
+      ],
+      "center": {
+        "lat": 50.04411,
+        "lon": 14.449204
+      },
+      "bounds": [
+        14.44775,
+        50.043193,
+        14.450861,
+        50.044999
+      ],
       "entrances": [
         {
           "id": 3827,
+          "code": 3,
+          "ref": "U50S1E3",
           "label": "(-)",
           "exit": "",
           "type": "street",
@@ -290,6 +372,8 @@
         },
         {
           "id": 3591,
+          "code": 1,
+          "ref": "U50S1E1",
           "label": "(BUS Pankrác)",
           "exit": "",
           "type": "street",
@@ -305,6 +389,8 @@
         },
         {
           "id": 3768,
+          "code": 10,
+          "ref": "U50S1E10",
           "label": "(DBK)",
           "exit": "",
           "type": "building",
@@ -320,6 +406,8 @@
         },
         {
           "id": 3592,
+          "code": 2,
+          "ref": "U50S1E2",
           "label": "(IKEM)",
           "exit": "",
           "type": "street",
@@ -335,6 +423,8 @@
         },
         {
           "id": 3769,
+          "code": 11,
+          "ref": "U50S1E11",
           "label": "(Lidl)",
           "exit": "",
           "type": "building",
@@ -350,6 +440,8 @@
         },
         {
           "id": 3534,
+          "code": 8,
+          "ref": "U50S1E8",
           "label": "(ul. Budějovická, DBK)",
           "exit": "",
           "type": "street",
@@ -365,6 +457,8 @@
         },
         {
           "id": 3767,
+          "code": 9,
+          "ref": "U50S1E9",
           "label": "(ul. Budějovická)",
           "exit": "",
           "type": "street",
@@ -380,6 +474,8 @@
         },
         {
           "id": 3590,
+          "code": 7,
+          "ref": "U50S1E7",
           "label": "(BUS Brumlovka)",
           "exit": "",
           "type": "street",
@@ -395,6 +491,8 @@
         },
         {
           "id": 3826,
+          "code": 6,
+          "ref": "U50S1E6",
           "label": "(BUS Dvorce)",
           "exit": "",
           "type": "street",
@@ -410,6 +508,8 @@
         },
         {
           "id": 3598,
+          "code": 5,
+          "ref": "U50S1E5",
           "label": "(Pacovská ul.)",
           "exit": "",
           "type": "street",
@@ -428,9 +528,24 @@
     {
       "id": 897,
       "name": "Černý Most",
+      "lines": [
+        "B"
+      ],
+      "center": {
+        "lat": 50.108988,
+        "lon": 14.577161
+      },
+      "bounds": [
+        14.57626,
+        50.108764,
+        14.577621,
+        50.109168
+      ],
       "entrances": [
         {
           "id": 3813,
+          "code": 2,
+          "ref": "U897S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -446,6 +561,8 @@
         },
         {
           "id": 3782,
+          "code": 1,
+          "ref": "U897S1E1",
           "label": "(Výtah/Lift)",
           "exit": "",
           "type": "elevator",
@@ -461,6 +578,8 @@
         },
         {
           "id": 3705,
+          "code": 14,
+          "ref": "U897S1E14",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -476,6 +595,8 @@
         },
         {
           "id": 3706,
+          "code": 13,
+          "ref": "U897S1E13",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -491,6 +612,8 @@
         },
         {
           "id": 3781,
+          "code": 12,
+          "ref": "U897S1E12",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -506,6 +629,8 @@
         },
         {
           "id": 3708,
+          "code": 23,
+          "ref": "U897S1E23",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -521,6 +646,8 @@
         },
         {
           "id": 3707,
+          "code": 22,
+          "ref": "U897S1E22",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -536,6 +663,8 @@
         },
         {
           "id": 3709,
+          "code": 21,
+          "ref": "U897S1E21",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -554,9 +683,24 @@
     {
       "id": 510,
       "name": "Českomoravská",
+      "lines": [
+        "B"
+      ],
+      "center": {
+        "lat": 50.106528,
+        "lon": 14.492914
+      },
+      "bounds": [
+        14.492792,
+        50.1064,
+        14.49299,
+        50.106605
+      ],
       "entrances": [
         {
           "id": 3636,
+          "code": 1,
+          "ref": "U510S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -572,6 +716,8 @@
         },
         {
           "id": 3634,
+          "code": 2,
+          "ref": "U510S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -587,6 +733,8 @@
         },
         {
           "id": 3635,
+          "code": 3,
+          "ref": "U510S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -605,9 +753,24 @@
     {
       "id": 321,
       "name": "Dejvická",
+      "lines": [
+        "A"
+      ],
+      "center": {
+        "lat": 50.100468,
+        "lon": 14.392626
+      },
+      "bounds": [
+        14.391527,
+        50.100166,
+        14.394752,
+        50.100832
+      ],
       "entrances": [
         {
           "id": 3565,
+          "code": 2,
+          "ref": "U321S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -623,6 +786,8 @@
         },
         {
           "id": 3566,
+          "code": 3,
+          "ref": "U321S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -638,6 +803,8 @@
         },
         {
           "id": 3567,
+          "code": 4,
+          "ref": "U321S1E4",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -653,6 +820,8 @@
         },
         {
           "id": 3563,
+          "code": 51,
+          "ref": "U321S1E51",
           "label": "E5",
           "exit": "E5",
           "type": "elevator",
@@ -668,6 +837,8 @@
         },
         {
           "id": 3564,
+          "code": 5,
+          "ref": "U321S1E5",
           "label": "E5",
           "exit": "E5",
           "type": "street",
@@ -683,6 +854,8 @@
         },
         {
           "id": 3569,
+          "code": 1,
+          "ref": "U321S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -698,6 +871,8 @@
         },
         {
           "id": 3568,
+          "code": 11,
+          "ref": "U321S1E11",
           "label": "E1",
           "exit": "E1",
           "type": "elevator",
@@ -713,6 +888,8 @@
         },
         {
           "id": 3836,
+          "code": 6,
+          "ref": "U321S1E6",
           "label": "E6",
           "exit": "E6",
           "type": "street",
@@ -728,6 +905,8 @@
         },
         {
           "id": 3570,
+          "code": 7,
+          "ref": "U321S1E7",
           "label": "E7",
           "exit": "E7",
           "type": "street",
@@ -746,9 +925,24 @@
     {
       "id": 1071,
       "name": "Depo Hostivař",
+      "lines": [
+        "A"
+      ],
+      "center": {
+        "lat": 50.075721,
+        "lon": 14.515444
+      },
+      "bounds": [
+        14.515444,
+        50.075721,
+        14.515444,
+        50.075721
+      ],
       "entrances": [
         {
           "id": 3806,
+          "code": 1,
+          "ref": "U1071S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -767,9 +961,24 @@
     {
       "id": 118,
       "name": "Flora",
+      "lines": [
+        "A"
+      ],
+      "center": {
+        "lat": 50.077899,
+        "lon": 14.461265
+      },
+      "bounds": [
+        14.46094,
+        50.077572,
+        14.46144,
+        50.07819
+      ],
       "entrances": [
         {
           "id": 3800,
+          "code": 7,
+          "ref": "U118S1E7",
           "label": "(Obchodní centrum)",
           "exit": "",
           "type": "building",
@@ -785,6 +994,8 @@
         },
         {
           "id": 3527,
+          "code": 1,
+          "ref": "U118S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -800,6 +1011,8 @@
         },
         {
           "id": 3531,
+          "code": 2,
+          "ref": "U118S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -815,6 +1028,8 @@
         },
         {
           "id": 3797,
+          "code": 3,
+          "ref": "U118S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -830,6 +1045,8 @@
         },
         {
           "id": 3530,
+          "code": 4,
+          "ref": "U118S1E4",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -845,6 +1062,8 @@
         },
         {
           "id": 3529,
+          "code": 5,
+          "ref": "U118S1E5",
           "label": "E5",
           "exit": "E5",
           "type": "street",
@@ -860,6 +1079,8 @@
         },
         {
           "id": 3528,
+          "code": 6,
+          "ref": "U118S1E6",
           "label": "E6",
           "exit": "E6",
           "type": "street",
@@ -878,9 +1099,25 @@
     {
       "id": 689,
       "name": "Florenc",
+      "lines": [
+        "B",
+        "C"
+      ],
+      "center": {
+        "lat": 50.090269,
+        "lon": 14.439077
+      },
+      "bounds": [
+        14.437389,
+        50.08959,
+        14.43972,
+        50.09119
+      ],
       "entrances": [
         {
           "id": 3606,
+          "code": 201,
+          "ref": "U689S1E201",
           "label": "E1 (B)",
           "exit": "E1",
           "type": "street",
@@ -896,6 +1133,8 @@
         },
         {
           "id": 3607,
+          "code": 202,
+          "ref": "U689S1E202",
           "label": "E2 (B)",
           "exit": "E2",
           "type": "elevator",
@@ -911,6 +1150,8 @@
         },
         {
           "id": 3787,
+          "code": 302,
+          "ref": "U689S1E302",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -926,6 +1167,8 @@
         },
         {
           "id": 3615,
+          "code": 303,
+          "ref": "U689S1E303",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -941,6 +1184,8 @@
         },
         {
           "id": 3609,
+          "code": 304,
+          "ref": "U689S1E304",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -956,6 +1201,8 @@
         },
         {
           "id": 3753,
+          "code": 305,
+          "ref": "U689S1E305",
           "label": "E5",
           "exit": "E5",
           "type": "street",
@@ -971,6 +1218,8 @@
         },
         {
           "id": 3608,
+          "code": 306,
+          "ref": "U689S1E306",
           "label": "E6",
           "exit": "E6",
           "type": "street",
@@ -986,6 +1235,8 @@
         },
         {
           "id": 3613,
+          "code": 301,
+          "ref": "U689S1E301",
           "label": "E1 (C)",
           "exit": "E1",
           "type": "street",
@@ -1004,9 +1255,24 @@
     {
       "id": 286,
       "name": "Háje",
+      "lines": [
+        "C"
+      ],
+      "center": {
+        "lat": 50.030771,
+        "lon": 14.527358
+      },
+      "bounds": [
+        14.526213,
+        50.030504,
+        14.528306,
+        50.031035
+      ],
       "entrances": [
         {
           "id": 3835,
+          "code": 1,
+          "ref": "U286S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -1022,6 +1288,8 @@
         },
         {
           "id": 3770,
+          "code": 11,
+          "ref": "U286S1E11",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -1037,6 +1305,8 @@
         },
         {
           "id": 3698,
+          "code": 2,
+          "ref": "U286S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -1052,6 +1322,8 @@
         },
         {
           "id": 3699,
+          "code": 3,
+          "ref": "U286S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -1070,9 +1342,24 @@
     {
       "id": 142,
       "name": "Hlavní nádraží",
+      "lines": [
+        "C"
+      ],
+      "center": {
+        "lat": 50.083608,
+        "lon": 14.434192
+      },
+      "bounds": [
+        14.433798,
+        50.08316,
+        14.434482,
+        50.083938
+      ],
       "entrances": [
         {
           "id": 3860,
+          "code": 311,
+          "ref": "U142S1E311",
           "label": "(-)",
           "exit": "",
           "type": "street",
@@ -1088,6 +1375,8 @@
         },
         {
           "id": 3670,
+          "code": 312,
+          "ref": "U142S1E312",
           "label": "(-)",
           "exit": "",
           "type": "street",
@@ -1103,6 +1392,8 @@
         },
         {
           "id": 3855,
+          "code": 221,
+          "ref": "U142S1E221",
           "label": "(-)",
           "exit": "",
           "type": "street",
@@ -1118,6 +1409,8 @@
         },
         {
           "id": 3854,
+          "code": 222,
+          "ref": "U142S1E222",
           "label": "(-)",
           "exit": "",
           "type": "street",
@@ -1133,6 +1426,8 @@
         },
         {
           "id": 3856,
+          "code": 111,
+          "ref": "U142S1E111",
           "label": "E1",
           "exit": "E1",
           "type": "elevator",
@@ -1148,6 +1443,8 @@
         },
         {
           "id": 3764,
+          "code": 112,
+          "ref": "U142S1E112",
           "label": "E1",
           "exit": "E1",
           "type": "elevator",
@@ -1163,6 +1460,8 @@
         },
         {
           "id": 3858,
+          "code": 211,
+          "ref": "U142S1E211",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -1178,6 +1477,8 @@
         },
         {
           "id": 3857,
+          "code": 212,
+          "ref": "U142S1E212",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -1193,6 +1494,8 @@
         },
         {
           "id": 3763,
+          "code": 321,
+          "ref": "U142S1E321",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -1208,6 +1511,8 @@
         },
         {
           "id": 3859,
+          "code": 322,
+          "ref": "U142S1E322",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -1226,9 +1531,24 @@
     {
       "id": 135,
       "name": "Hloubětín",
+      "lines": [
+        "B"
+      ],
+      "center": {
+        "lat": 50.106281,
+        "lon": 14.537603
+      },
+      "bounds": [
+        14.53724,
+        50.106,
+        14.53793,
+        50.10669
+      ],
       "entrances": [
         {
           "id": 3533,
+          "code": 1,
+          "ref": "U135S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -1244,6 +1564,8 @@
         },
         {
           "id": 3646,
+          "code": 11,
+          "ref": "U135S1E11",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -1259,6 +1581,8 @@
         },
         {
           "id": 3647,
+          "code": 2,
+          "ref": "U135S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -1274,6 +1598,8 @@
         },
         {
           "id": 3648,
+          "code": 3,
+          "ref": "U135S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -1289,6 +1615,8 @@
         },
         {
           "id": 3649,
+          "code": 41,
+          "ref": "U135S1E41",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -1304,6 +1632,8 @@
         },
         {
           "id": 3669,
+          "code": 4,
+          "ref": "U135S1E4",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -1319,6 +1649,8 @@
         },
         {
           "id": 3532,
+          "code": 5,
+          "ref": "U135S1E5",
           "label": "E5",
           "exit": "E5",
           "type": "street",
@@ -1337,9 +1669,24 @@
     {
       "id": 163,
       "name": "Hradčanská",
+      "lines": [
+        "A"
+      ],
+      "center": {
+        "lat": 50.097329,
+        "lon": 14.404345
+      },
+      "bounds": [
+        14.403957,
+        50.096999,
+        14.405361,
+        50.097787
+      ],
       "entrances": [
         {
           "id": 3755,
+          "code": 5,
+          "ref": "U163S1E5",
           "label": "(Dálková doprava)",
           "exit": "",
           "type": "street",
@@ -1355,6 +1702,8 @@
         },
         {
           "id": 3756,
+          "code": 6,
+          "ref": "U163S1E6",
           "label": "(Letná)",
           "exit": "",
           "type": "street",
@@ -1370,6 +1719,8 @@
         },
         {
           "id": 3758,
+          "code": 8,
+          "ref": "U163S1E8",
           "label": "(Praha-Dejvice)",
           "exit": "",
           "type": "street",
@@ -1385,6 +1736,8 @@
         },
         {
           "id": 3810,
+          "code": 1,
+          "ref": "U163S1E1",
           "label": "(Pražský hrad)",
           "exit": "",
           "type": "street",
@@ -1400,6 +1753,8 @@
         },
         {
           "id": 3799,
+          "code": 3,
+          "ref": "U163S1E3",
           "label": "(TRAM Holešovice)",
           "exit": "",
           "type": "street",
@@ -1415,6 +1770,8 @@
         },
         {
           "id": 3754,
+          "code": 4,
+          "ref": "U163S1E4",
           "label": "(TRAM Petřiny)",
           "exit": "",
           "type": "street",
@@ -1430,6 +1787,8 @@
         },
         {
           "id": 3678,
+          "code": 2,
+          "ref": "U163S1E2",
           "label": "(ul. Badeniho)",
           "exit": "",
           "type": "street",
@@ -1445,6 +1804,8 @@
         },
         {
           "id": 3757,
+          "code": 7,
+          "ref": "U163S1E7",
           "label": "(Výtah/Lift)",
           "exit": "",
           "type": "elevator",
@@ -1463,9 +1824,24 @@
     {
       "id": 1154,
       "name": "Hůrka",
+      "lines": [
+        "B"
+      ],
+      "center": {
+        "lat": 50.049918,
+        "lon": 14.341732
+      },
+      "bounds": [
+        14.34149,
+        50.049865,
+        14.341902,
+        50.049986
+      ],
       "entrances": [
         {
           "id": 3589,
+          "code": 1,
+          "ref": "U1154S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -1481,6 +1857,8 @@
         },
         {
           "id": 3587,
+          "code": 2,
+          "ref": "U1154S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -1496,6 +1874,8 @@
         },
         {
           "id": 3588,
+          "code": 3,
+          "ref": "U1154S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -1514,9 +1894,24 @@
     {
       "id": 52,
       "name": "Chodov",
+      "lines": [
+        "C"
+      ],
+      "center": {
+        "lat": 50.031099,
+        "lon": 14.491688
+      },
+      "bounds": [
+        14.49116,
+        50.03081,
+        14.492256,
+        50.03143
+      ],
       "entrances": [
         {
           "id": 3771,
+          "code": 12,
+          "ref": "U52S1E12",
           "label": "(Obchodní centrum)",
           "exit": "",
           "type": "building",
@@ -1532,6 +1927,8 @@
         },
         {
           "id": 3772,
+          "code": 32,
+          "ref": "U52S1E32",
           "label": "(Obchodní centrum)",
           "exit": "",
           "type": "building",
@@ -1547,6 +1944,8 @@
         },
         {
           "id": 3838,
+          "code": 31,
+          "ref": "U52S1E31",
           "label": "(P+R)",
           "exit": "",
           "type": "building",
@@ -1562,6 +1961,8 @@
         },
         {
           "id": 3537,
+          "code": 11,
+          "ref": "U52S1E11",
           "label": "E1",
           "exit": "E1",
           "type": "elevator",
@@ -1577,6 +1978,8 @@
         },
         {
           "id": 3832,
+          "code": 1,
+          "ref": "U52S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -1592,6 +1995,8 @@
         },
         {
           "id": 3536,
+          "code": 2,
+          "ref": "U52S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -1607,6 +2012,8 @@
         },
         {
           "id": 3535,
+          "code": 21,
+          "ref": "U52S1E21",
           "label": "E2",
           "exit": "E2",
           "type": "elevator",
@@ -1622,6 +2029,8 @@
         },
         {
           "id": 3786,
+          "code": 3,
+          "ref": "U52S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -1640,9 +2049,24 @@
     {
       "id": 190,
       "name": "I. P. Pavlova",
+      "lines": [
+        "C"
+      ],
+      "center": {
+        "lat": 50.075172,
+        "lon": 14.430391
+      },
+      "bounds": [
+        14.42992,
+        50.0741,
+        14.43058,
+        50.075589
+      ],
       "entrances": [
         {
           "id": 3680,
+          "code": 1,
+          "ref": "U190S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -1658,6 +2082,8 @@
         },
         {
           "id": 3681,
+          "code": 2,
+          "ref": "U190S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -1673,6 +2099,8 @@
         },
         {
           "id": 3682,
+          "code": 3,
+          "ref": "U190S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -1688,6 +2116,8 @@
         },
         {
           "id": 3679,
+          "code": 4,
+          "ref": "U190S1E4",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -1703,6 +2133,8 @@
         },
         {
           "id": 3760,
+          "code": 5,
+          "ref": "U190S1E5",
           "label": "E5",
           "exit": "E5",
           "type": "elevator",
@@ -1721,9 +2153,24 @@
     {
       "id": 655,
       "name": "Invalidovna",
+      "lines": [
+        "B"
+      ],
+      "center": {
+        "lat": 50.09729,
+        "lon": 14.46453
+      },
+      "bounds": [
+        14.46453,
+        50.09729,
+        14.46453,
+        50.09729
+      ],
       "entrances": [
         {
           "id": 3595,
+          "code": 1,
+          "ref": "U655S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -1742,9 +2189,24 @@
     {
       "id": 685,
       "name": "Jinonice",
+      "lines": [
+        "B"
+      ],
+      "center": {
+        "lat": 50.054492,
+        "lon": 14.371036
+      },
+      "bounds": [
+        14.371025,
+        50.054443,
+        14.371048,
+        50.054541
+      ],
       "entrances": [
         {
           "id": 3861,
+          "code": 1,
+          "ref": "U685S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -1760,6 +2222,8 @@
         },
         {
           "id": 3829,
+          "code": 1,
+          "ref": "U685S1E1",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -1778,9 +2242,24 @@
     {
       "id": 209,
       "name": "Jiřího z Poděbrad",
+      "lines": [
+        "A"
+      ],
+      "center": {
+        "lat": 50.077287,
+        "lon": 14.449356
+      },
+      "bounds": [
+        14.448579,
+        50.076999,
+        14.451002,
+        50.077666
+      ],
       "entrances": [
         {
           "id": 3683,
+          "code": 1,
+          "ref": "U209S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -1796,6 +2275,8 @@
         },
         {
           "id": 3685,
+          "code": 2,
+          "ref": "U209S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -1811,6 +2292,8 @@
         },
         {
           "id": 3686,
+          "code": 3,
+          "ref": "U209S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -1826,6 +2309,8 @@
         },
         {
           "id": 3794,
+          "code": 4,
+          "ref": "U209S1E4",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -1841,6 +2326,8 @@
         },
         {
           "id": 3684,
+          "code": 5,
+          "ref": "U209S1E5",
           "label": "E5",
           "exit": "E5",
           "type": "street",
@@ -1856,6 +2343,8 @@
         },
         {
           "id": 3853,
+          "code": 6,
+          "ref": "U209S1E6",
           "label": "E6",
           "exit": "E6",
           "type": "elevator",
@@ -1874,9 +2363,24 @@
     {
       "id": 228,
       "name": "Kačerov",
+      "lines": [
+        "C"
+      ],
+      "center": {
+        "lat": 50.041844,
+        "lon": 14.460517
+      },
+      "bounds": [
+        14.460393,
+        50.041794,
+        14.4606,
+        50.04188
+      ],
       "entrances": [
         {
           "id": 3847,
+          "code": 1,
+          "ref": "U228S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -1892,6 +2396,8 @@
         },
         {
           "id": 3811,
+          "code": 2,
+          "ref": "U228S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -1907,6 +2413,8 @@
         },
         {
           "id": 3846,
+          "code": 3,
+          "ref": "U228S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -1925,9 +2433,24 @@
     {
       "id": 237,
       "name": "Karlovo náměstí",
+      "lines": [
+        "B"
+      ],
+      "center": {
+        "lat": 50.0746,
+        "lon": 14.417198
+      },
+      "bounds": [
+        14.414555,
+        50.072693,
+        14.41953,
+        50.07604
+      ],
       "entrances": [
         {
           "id": 3691,
+          "code": 1,
+          "ref": "U237S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -1943,6 +2466,8 @@
         },
         {
           "id": 3690,
+          "code": 2,
+          "ref": "U237S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -1958,6 +2483,8 @@
         },
         {
           "id": 3812,
+          "code": 3,
+          "ref": "U237S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -1973,6 +2500,8 @@
         },
         {
           "id": 3694,
+          "code": 4,
+          "ref": "U237S1E4",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -1988,6 +2517,8 @@
         },
         {
           "id": 3692,
+          "code": 5,
+          "ref": "U237S1E5",
           "label": "E5",
           "exit": "E5",
           "type": "street",
@@ -2003,6 +2534,8 @@
         },
         {
           "id": 3689,
+          "code": 6,
+          "ref": "U237S1E6",
           "label": "E6",
           "exit": "E6",
           "type": "street",
@@ -2018,6 +2551,8 @@
         },
         {
           "id": 3693,
+          "code": 7,
+          "ref": "U237S1E7",
           "label": "E7",
           "exit": "E7",
           "type": "street",
@@ -2033,6 +2568,8 @@
         },
         {
           "id": 3688,
+          "code": 8,
+          "ref": "U237S1E8",
           "label": "E8",
           "exit": "E8",
           "type": "street",
@@ -2048,6 +2585,8 @@
         },
         {
           "id": 3687,
+          "code": 9,
+          "ref": "U237S1E9",
           "label": "E9",
           "exit": "E9",
           "type": "street",
@@ -2063,6 +2602,8 @@
         },
         {
           "id": 3839,
+          "code": 10,
+          "ref": "U237S1E10",
           "label": "E10",
           "exit": "E10",
           "type": "elevator",
@@ -2081,9 +2622,24 @@
     {
       "id": 675,
       "name": "Kobylisy",
+      "lines": [
+        "C"
+      ],
+      "center": {
+        "lat": 50.124242,
+        "lon": 14.454126
+      },
+      "bounds": [
+        14.451778,
+        50.123277,
+        14.456222,
+        50.125138
+      ],
       "entrances": [
         {
           "id": 3601,
+          "code": 1,
+          "ref": "U675S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -2099,6 +2655,8 @@
         },
         {
           "id": 3602,
+          "code": 2,
+          "ref": "U675S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -2114,6 +2672,8 @@
         },
         {
           "id": 3603,
+          "code": 3,
+          "ref": "U675S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -2129,6 +2689,8 @@
         },
         {
           "id": 3604,
+          "code": 4,
+          "ref": "U675S1E4",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -2144,6 +2706,8 @@
         },
         {
           "id": 3605,
+          "code": 5,
+          "ref": "U675S1E5",
           "label": "E5",
           "exit": "E5",
           "type": "street",
@@ -2159,6 +2723,8 @@
         },
         {
           "id": 3599,
+          "code": 6,
+          "ref": "U675S1E6",
           "label": "E6",
           "exit": "E6",
           "type": "street",
@@ -2174,6 +2740,8 @@
         },
         {
           "id": 3828,
+          "code": 7,
+          "ref": "U675S1E7",
           "label": "E7",
           "exit": "E7",
           "type": "street",
@@ -2189,6 +2757,8 @@
         },
         {
           "id": 3596,
+          "code": 8,
+          "ref": "U675S1E8",
           "label": "E8",
           "exit": "E8",
           "type": "street",
@@ -2204,6 +2774,8 @@
         },
         {
           "id": 3597,
+          "code": 81,
+          "ref": "U675S1E81",
           "label": "E8",
           "exit": "E8",
           "type": "street",
@@ -2219,6 +2791,8 @@
         },
         {
           "id": 3600,
+          "code": 9,
+          "ref": "U675S1E9",
           "label": "E9",
           "exit": "E9",
           "type": "elevator",
@@ -2237,9 +2811,24 @@
     {
       "id": 75,
       "name": "Kolbenova",
+      "lines": [
+        "B"
+      ],
+      "center": {
+        "lat": 50.11043,
+        "lon": 14.515107
+      },
+      "bounds": [
+        14.515107,
+        50.11043,
+        14.515107,
+        50.11043
+      ],
       "entrances": [
         {
           "id": 3538,
+          "code": 1,
+          "ref": "U75S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -2258,9 +2847,24 @@
     {
       "id": 758,
       "name": "Křižíkova",
+      "lines": [
+        "B"
+      ],
+      "center": {
+        "lat": 50.093623,
+        "lon": 14.4517
+      },
+      "bounds": [
+        14.45158,
+        50.09358,
+        14.45178,
+        50.09366
+      ],
       "entrances": [
         {
           "id": 3780,
+          "code": 1,
+          "ref": "U758S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -2276,6 +2880,8 @@
         },
         {
           "id": 3620,
+          "code": 2,
+          "ref": "U758S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -2291,6 +2897,8 @@
         },
         {
           "id": 3619,
+          "code": 3,
+          "ref": "U758S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -2309,9 +2917,24 @@
     {
       "id": 78,
       "name": "Ládví",
+      "lines": [
+        "C"
+      ],
+      "center": {
+        "lat": 50.126503,
+        "lon": 14.46981
+      },
+      "bounds": [
+        14.468833,
+        50.126193,
+        14.470333,
+        50.126803
+      ],
       "entrances": [
         {
           "id": 3543,
+          "code": 1,
+          "ref": "U78S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -2327,6 +2950,8 @@
         },
         {
           "id": 3557,
+          "code": 2,
+          "ref": "U78S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -2342,6 +2967,8 @@
         },
         {
           "id": 3833,
+          "code": 3,
+          "ref": "U78S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -2357,6 +2984,8 @@
         },
         {
           "id": 3542,
+          "code": 4,
+          "ref": "U78S1E4",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -2372,6 +3001,8 @@
         },
         {
           "id": 3541,
+          "code": 6,
+          "ref": "U78S1E6",
           "label": "E5",
           "exit": "E5",
           "type": "street",
@@ -2387,6 +3018,8 @@
         },
         {
           "id": 3540,
+          "code": 7,
+          "ref": "U78S1E7",
           "label": "E6",
           "exit": "E6",
           "type": "street",
@@ -2402,6 +3035,8 @@
         },
         {
           "id": 3539,
+          "code": 8,
+          "ref": "U78S1E8",
           "label": "E7",
           "exit": "E7",
           "type": "street",
@@ -2417,6 +3052,8 @@
         },
         {
           "id": 3558,
+          "code": 5,
+          "ref": "U78S1E5",
           "label": "E8",
           "exit": "E8",
           "type": "elevator",
@@ -2435,9 +3072,24 @@
     {
       "id": 1000,
       "name": "Letňany",
+      "lines": [
+        "C"
+      ],
+      "center": {
+        "lat": 50.125171,
+        "lon": 14.516158
+      },
+      "bounds": [
+        14.51561,
+        50.12481,
+        14.51687,
+        50.12571
+      ],
       "entrances": [
         {
           "id": 3628,
+          "code": 1,
+          "ref": "U1000S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -2453,6 +3105,8 @@
         },
         {
           "id": 3723,
+          "code": 2,
+          "ref": "U1000S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -2468,6 +3122,8 @@
         },
         {
           "id": 3724,
+          "code": 3,
+          "ref": "U1000S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -2483,6 +3139,8 @@
         },
         {
           "id": 3630,
+          "code": 4,
+          "ref": "U1000S1E4",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -2498,6 +3156,8 @@
         },
         {
           "id": 3727,
+          "code": 5,
+          "ref": "U1000S1E5",
           "label": "E5",
           "exit": "E5",
           "type": "street",
@@ -2513,6 +3173,8 @@
         },
         {
           "id": 3726,
+          "code": 6,
+          "ref": "U1000S1E6",
           "label": "E6",
           "exit": "E6",
           "type": "street",
@@ -2528,6 +3190,8 @@
         },
         {
           "id": 3725,
+          "code": 7,
+          "ref": "U1000S1E7",
           "label": "E7",
           "exit": "E7",
           "type": "street",
@@ -2543,6 +3207,8 @@
         },
         {
           "id": 3629,
+          "code": 8,
+          "ref": "U1000S1E8",
           "label": "E8",
           "exit": "E8",
           "type": "street",
@@ -2561,9 +3227,24 @@
     {
       "id": 1007,
       "name": "Luka",
+      "lines": [
+        "B"
+      ],
+      "center": {
+        "lat": 50.045241,
+        "lon": 14.322395
+      },
+      "bounds": [
+        14.32214,
+        50.044985,
+        14.322784,
+        50.045362
+      ],
       "entrances": [
         {
           "id": 3728,
+          "code": 21,
+          "ref": "U1007S1E21",
           "label": "(-)",
           "exit": "",
           "type": "street",
@@ -2579,6 +3260,8 @@
         },
         {
           "id": 3849,
+          "code": 4,
+          "ref": "U1007S1E4",
           "label": "(Obchodní centrum)",
           "exit": "",
           "type": "street",
@@ -2594,6 +3277,8 @@
         },
         {
           "id": 3729,
+          "code": 1,
+          "ref": "U1007S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -2609,6 +3294,8 @@
         },
         {
           "id": 3805,
+          "code": 2,
+          "ref": "U1007S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -2624,6 +3311,8 @@
         },
         {
           "id": 3848,
+          "code": 3,
+          "ref": "U1007S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -2642,9 +3331,24 @@
     {
       "id": 258,
       "name": "Lužiny",
+      "lines": [
+        "B"
+      ],
+      "center": {
+        "lat": 50.0446,
+        "lon": 14.331593
+      },
+      "bounds": [
+        14.33156,
+        50.04453,
+        14.33161,
+        50.04469
+      ],
       "entrances": [
         {
           "id": 3696,
+          "code": 1,
+          "ref": "U258S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -2660,6 +3364,8 @@
         },
         {
           "id": 3697,
+          "code": 2,
+          "ref": "U258S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -2675,6 +3381,8 @@
         },
         {
           "id": 3695,
+          "code": 3,
+          "ref": "U258S1E3",
           "label": "(Výtah/Lift)",
           "exit": "",
           "type": "elevator",
@@ -2693,9 +3401,24 @@
     {
       "id": 360,
       "name": "Malostranská",
+      "lines": [
+        "A"
+      ],
+      "center": {
+        "lat": 50.090805,
+        "lon": 14.409396
+      },
+      "bounds": [
+        14.409396,
+        50.090805,
+        14.409396,
+        50.090805
+      ],
       "entrances": [
         {
           "id": 3739,
+          "code": 1,
+          "ref": "U360S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -2714,9 +3437,25 @@
     {
       "id": 1072,
       "name": "Můstek",
+      "lines": [
+        "A",
+        "B"
+      ],
+      "center": {
+        "lat": 50.083169,
+        "lon": 14.424455
+      },
+      "bounds": [
+        14.42142,
+        50.08189,
+        14.42661,
+        50.084596
+      ],
       "entrances": [
         {
           "id": 3809,
+          "code": 102,
+          "ref": "U1072S1E102",
           "label": "E2 (A)",
           "exit": "E2",
           "type": "street",
@@ -2732,6 +3471,8 @@
         },
         {
           "id": 3671,
+          "code": 103,
+          "ref": "U1072S1E103",
           "label": "E3 (A)",
           "exit": "E3",
           "type": "street",
@@ -2747,6 +3488,8 @@
         },
         {
           "id": 3804,
+          "code": 104,
+          "ref": "U1072S1E104",
           "label": "E4 (A)",
           "exit": "E4",
           "type": "street",
@@ -2762,6 +3505,8 @@
         },
         {
           "id": 3720,
+          "code": 105,
+          "ref": "U1072S1E105",
           "label": "E5",
           "exit": "E5",
           "type": "street",
@@ -2777,6 +3522,8 @@
         },
         {
           "id": 3721,
+          "code": 106,
+          "ref": "U1072S1E106",
           "label": "E6",
           "exit": "E6",
           "type": "street",
@@ -2792,6 +3539,8 @@
         },
         {
           "id": 3722,
+          "code": 107,
+          "ref": "U1072S1E107",
           "label": "E7",
           "exit": "E7",
           "type": "street",
@@ -2807,6 +3556,8 @@
         },
         {
           "id": 3842,
+          "code": 1081,
+          "ref": "U1072S1E1081",
           "label": "E8",
           "exit": "E8",
           "type": "street",
@@ -2822,6 +3573,8 @@
         },
         {
           "id": 3736,
+          "code": 108,
+          "ref": "U1072S1E108",
           "label": "E8",
           "exit": "E8",
           "type": "street",
@@ -2837,6 +3590,8 @@
         },
         {
           "id": 3581,
+          "code": 202,
+          "ref": "U1072S1E202",
           "label": "E2 (B)",
           "exit": "E2",
           "type": "street",
@@ -2852,6 +3607,8 @@
         },
         {
           "id": 3582,
+          "code": 203,
+          "ref": "U1072S1E203",
           "label": "E3 (B)",
           "exit": "E3",
           "type": "street",
@@ -2867,6 +3624,8 @@
         },
         {
           "id": 3580,
+          "code": 204,
+          "ref": "U1072S1E204",
           "label": "E4 (B)",
           "exit": "E4",
           "type": "street",
@@ -2882,6 +3641,8 @@
         },
         {
           "id": 3579,
+          "code": 109,
+          "ref": "U1072S1E109",
           "label": "E9",
           "exit": "E9",
           "type": "street",
@@ -2897,6 +3658,8 @@
         },
         {
           "id": 3578,
+          "code": 110,
+          "ref": "U1072S1E110",
           "label": "E10",
           "exit": "E10",
           "type": "street",
@@ -2912,6 +3675,8 @@
         },
         {
           "id": 3610,
+          "code": 111,
+          "ref": "U1072S1E111",
           "label": "E11",
           "exit": "E11",
           "type": "street",
@@ -2927,6 +3692,8 @@
         },
         {
           "id": 3577,
+          "code": 112,
+          "ref": "U1072S1E112",
           "label": "E12",
           "exit": "E12",
           "type": "street",
@@ -2942,6 +3709,8 @@
         },
         {
           "id": 3676,
+          "code": 113,
+          "ref": "U1072S1E113",
           "label": "E13",
           "exit": "E13",
           "type": "street",
@@ -2957,6 +3726,8 @@
         },
         {
           "id": 3675,
+          "code": 114,
+          "ref": "U1072S1E114",
           "label": "E14",
           "exit": "E14",
           "type": "street",
@@ -2972,6 +3743,8 @@
         },
         {
           "id": 3674,
+          "code": 115,
+          "ref": "U1072S1E115",
           "label": "E15",
           "exit": "E15",
           "type": "street",
@@ -2987,6 +3760,8 @@
         },
         {
           "id": 3673,
+          "code": 116,
+          "ref": "U1072S1E116",
           "label": "E16",
           "exit": "E16",
           "type": "street",
@@ -3002,6 +3777,8 @@
         },
         {
           "id": 3672,
+          "code": 117,
+          "ref": "U1072S1E117",
           "label": "E17",
           "exit": "E17",
           "type": "street",
@@ -3017,6 +3794,8 @@
         },
         {
           "id": 3759,
+          "code": 1,
+          "ref": "U1072S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "elevator",
@@ -3035,9 +3814,25 @@
     {
       "id": 400,
       "name": "Muzeum",
+      "lines": [
+        "A",
+        "C"
+      ],
+      "center": {
+        "lat": 50.079583,
+        "lon": 14.430854
+      },
+      "bounds": [
+        14.42957,
+        50.07865,
+        14.43202,
+        50.08064
+      ],
       "entrances": [
         {
           "id": 3744,
+          "code": 1,
+          "ref": "U400S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -3053,6 +3848,8 @@
         },
         {
           "id": 3743,
+          "code": 4,
+          "ref": "U400S1E4",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -3068,6 +3865,8 @@
         },
         {
           "id": 3742,
+          "code": 5,
+          "ref": "U400S1E5",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -3083,6 +3882,8 @@
         },
         {
           "id": 3745,
+          "code": 6,
+          "ref": "U400S1E6",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -3098,6 +3899,8 @@
         },
         {
           "id": 3746,
+          "code": 7,
+          "ref": "U400S1E7",
           "label": "E5",
           "exit": "E5",
           "type": "street",
@@ -3113,6 +3916,8 @@
         },
         {
           "id": 3747,
+          "code": 108,
+          "ref": "U400S1E108",
           "label": "E7",
           "exit": "E7",
           "type": "elevator",
@@ -3128,6 +3933,8 @@
         },
         {
           "id": 3710,
+          "code": 308,
+          "ref": "U400S1E308",
           "label": "E6",
           "exit": "E6",
           "type": "elevator",
@@ -3146,9 +3953,24 @@
     {
       "id": 115,
       "name": "Nádraží Holešovice",
+      "lines": [
+        "C"
+      ],
+      "center": {
+        "lat": 50.109028,
+        "lon": 14.440301
+      },
+      "bounds": [
+        14.43931,
+        50.10831,
+        14.440826,
+        50.10978
+      ],
       "entrances": [
         {
           "id": 3524,
+          "code": 1,
+          "ref": "U115S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -3164,6 +3986,8 @@
         },
         {
           "id": 3525,
+          "code": 2,
+          "ref": "U115S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -3179,6 +4003,8 @@
         },
         {
           "id": 3526,
+          "code": 3,
+          "ref": "U115S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -3194,6 +4020,8 @@
         },
         {
           "id": 3522,
+          "code": 4,
+          "ref": "U115S1E4",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -3209,6 +4037,8 @@
         },
         {
           "id": 3523,
+          "code": 5,
+          "ref": "U115S1E5",
           "label": "E5",
           "exit": "E5",
           "type": "street",
@@ -3224,6 +4054,8 @@
         },
         {
           "id": 3831,
+          "code": 6,
+          "ref": "U115S1E6",
           "label": "E6",
           "exit": "E6",
           "type": "street",
@@ -3242,9 +4074,24 @@
     {
       "id": 462,
       "name": "Nádraží Veleslavín",
+      "lines": [
+        "A"
+      ],
+      "center": {
+        "lat": 50.095752,
+        "lon": 14.347042
+      },
+      "bounds": [
+        14.346729,
+        50.095358,
+        14.347672,
+        50.096136
+      ],
       "entrances": [
         {
           "id": 3822,
+          "code": 2,
+          "ref": "U462S1E2",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -3260,6 +4107,8 @@
         },
         {
           "id": 3821,
+          "code": 3,
+          "ref": "U462S1E3",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -3275,6 +4124,8 @@
         },
         {
           "id": 3668,
+          "code": 4,
+          "ref": "U462S1E4",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -3290,6 +4141,8 @@
         },
         {
           "id": 3819,
+          "code": 5,
+          "ref": "U462S1E5",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -3305,6 +4158,8 @@
         },
         {
           "id": 3823,
+          "code": 6,
+          "ref": "U462S1E6",
           "label": "E5",
           "exit": "E5",
           "type": "street",
@@ -3320,6 +4175,8 @@
         },
         {
           "id": 3818,
+          "code": 7,
+          "ref": "U462S1E7",
           "label": "E6",
           "exit": "E6",
           "type": "street",
@@ -3335,6 +4192,8 @@
         },
         {
           "id": 3820,
+          "code": 1,
+          "ref": "U462S1E1",
           "label": "E7",
           "exit": "E7",
           "type": "elevator",
@@ -3353,9 +4212,24 @@
     {
       "id": 476,
       "name": "Náměstí Míru",
+      "lines": [
+        "A"
+      ],
+      "center": {
+        "lat": 50.075183,
+        "lon": 14.437712
+      },
+      "bounds": [
+        14.437368,
+        50.07497,
+        14.43792,
+        50.07547
+      ],
       "entrances": [
         {
           "id": 3654,
+          "code": 1,
+          "ref": "U476S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -3371,6 +4245,8 @@
         },
         {
           "id": 3796,
+          "code": 2,
+          "ref": "U476S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -3386,6 +4262,8 @@
         },
         {
           "id": 3652,
+          "code": 3,
+          "ref": "U476S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -3401,6 +4279,8 @@
         },
         {
           "id": 3653,
+          "code": 4,
+          "ref": "U476S1E4",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -3419,9 +4299,24 @@
     {
       "id": 480,
       "name": "Náměstí Republiky",
+      "lines": [
+        "B"
+      ],
+      "center": {
+        "lat": 50.08837,
+        "lon": 14.430419
+      },
+      "bounds": [
+        14.428163,
+        50.088028,
+        14.433,
+        50.088699
+      ],
       "entrances": [
         {
           "id": 3632,
+          "code": 1,
+          "ref": "U480S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -3437,6 +4332,8 @@
         },
         {
           "id": 3633,
+          "code": 2,
+          "ref": "U480S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -3452,6 +4349,8 @@
         },
         {
           "id": 3631,
+          "code": 3,
+          "ref": "U480S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -3467,6 +4366,8 @@
         },
         {
           "id": 3793,
+          "code": 4,
+          "ref": "U480S1E4",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -3482,6 +4383,8 @@
         },
         {
           "id": 3774,
+          "code": 52,
+          "ref": "U480S1E52",
           "label": "(Obchodní centrum)",
           "exit": "",
           "type": "building",
@@ -3497,6 +4400,8 @@
         },
         {
           "id": 3773,
+          "code": 51,
+          "ref": "U480S1E51",
           "label": "(Obchodní centrum)",
           "exit": "",
           "type": "building",
@@ -3512,6 +4417,8 @@
         },
         {
           "id": 3738,
+          "code": 5,
+          "ref": "U480S1E5",
           "label": "E5",
           "exit": "E5",
           "type": "street",
@@ -3527,6 +4434,8 @@
         },
         {
           "id": 3737,
+          "code": 6,
+          "ref": "U480S1E6",
           "label": "E6",
           "exit": "E6",
           "type": "street",
@@ -3542,6 +4451,8 @@
         },
         {
           "id": 3655,
+          "code": 7,
+          "ref": "U480S1E7",
           "label": "E7",
           "exit": "E7",
           "type": "street",
@@ -3560,9 +4471,24 @@
     {
       "id": 539,
       "name": "Národní třída",
+      "lines": [
+        "B"
+      ],
+      "center": {
+        "lat": 50.08063,
+        "lon": 14.419991
+      },
+      "bounds": [
+        14.4198,
+        50.07944,
+        14.420173,
+        50.08124
+      ],
       "entrances": [
         {
           "id": 3775,
+          "code": 3,
+          "ref": "U539S1E3",
           "label": "(Obchodní centrum)",
           "exit": "",
           "type": "building",
@@ -3578,6 +4504,8 @@
         },
         {
           "id": 3645,
+          "code": 1,
+          "ref": "U539S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -3593,6 +4521,8 @@
         },
         {
           "id": 3644,
+          "code": 2,
+          "ref": "U539S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "elevator",
@@ -3611,9 +4541,24 @@
     {
       "id": 306,
       "name": "Nemocnice Motol",
+      "lines": [
+        "A"
+      ],
+      "center": {
+        "lat": 50.074737,
+        "lon": 14.340582
+      },
+      "bounds": [
+        14.33998,
+        50.074445,
+        14.340922,
+        50.075069
+      ],
       "entrances": [
         {
           "id": 3815,
+          "code": 1,
+          "ref": "U306S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -3629,6 +4574,8 @@
         },
         {
           "id": 3659,
+          "code": 2,
+          "ref": "U306S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -3644,6 +4591,8 @@
         },
         {
           "id": 3660,
+          "code": 3,
+          "ref": "U306S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -3659,6 +4608,8 @@
         },
         {
           "id": 3658,
+          "code": 4,
+          "ref": "U306S1E4",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -3674,6 +4625,8 @@
         },
         {
           "id": 3657,
+          "code": 5,
+          "ref": "U306S1E5",
           "label": "E5",
           "exit": "E5",
           "type": "street",
@@ -3689,6 +4642,8 @@
         },
         {
           "id": 3656,
+          "code": 6,
+          "ref": "U306S1E6",
           "label": "E6",
           "exit": "E6",
           "type": "street",
@@ -3707,9 +4662,24 @@
     {
       "id": 602,
       "name": "Nové Butovice",
+      "lines": [
+        "B"
+      ],
+      "center": {
+        "lat": 50.050838,
+        "lon": 14.352
+      },
+      "bounds": [
+        14.351,
+        50.050638,
+        14.353333,
+        50.051055
+      ],
       "entrances": [
         {
           "id": 3555,
+          "code": 8,
+          "ref": "U602S1E8",
           "label": "(ul. Petržílkova)",
           "exit": "",
           "type": "street",
@@ -3725,6 +4695,8 @@
         },
         {
           "id": 3554,
+          "code": 10,
+          "ref": "U602S1E10",
           "label": "(ul. Seydlerova)",
           "exit": "",
           "type": "street",
@@ -3740,6 +4712,8 @@
         },
         {
           "id": 3556,
+          "code": 6,
+          "ref": "U602S1E6",
           "label": "(zájezdová doprava)",
           "exit": "",
           "type": "street",
@@ -3755,6 +4729,8 @@
         },
         {
           "id": 3545,
+          "code": 2,
+          "ref": "U602S1E2",
           "label": "(Nemocnice Motol)",
           "exit": "",
           "type": "street",
@@ -3770,6 +4746,8 @@
         },
         {
           "id": 3544,
+          "code": 1,
+          "ref": "U602S1E1",
           "label": "(Velká - Malá Ohrada)",
           "exit": "",
           "type": "street",
@@ -3788,9 +4766,24 @@
     {
       "id": 106,
       "name": "Opatov",
+      "lines": [
+        "C"
+      ],
+      "center": {
+        "lat": 50.027749,
+        "lon": 14.507931
+      },
+      "bounds": [
+        14.507469,
+        50.02739,
+        14.508428,
+        50.02808
+      ],
       "entrances": [
         {
           "id": 3576,
+          "code": 6,
+          "ref": "U106S1E6",
           "label": "(Starochodovská ul.)",
           "exit": "",
           "type": "street",
@@ -3806,6 +4799,8 @@
         },
         {
           "id": 3521,
+          "code": 1,
+          "ref": "U106S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -3821,6 +4816,8 @@
         },
         {
           "id": 3830,
+          "code": 2,
+          "ref": "U106S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -3836,6 +4833,8 @@
         },
         {
           "id": 3824,
+          "code": 3,
+          "ref": "U106S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -3851,6 +4850,8 @@
         },
         {
           "id": 3612,
+          "code": 4,
+          "ref": "U106S1E4",
           "label": "E4",
           "exit": "E4",
           "type": "elevator",
@@ -3866,6 +4867,8 @@
         },
         {
           "id": 3611,
+          "code": 5,
+          "ref": "U106S1E5",
           "label": "E5",
           "exit": "E5",
           "type": "street",
@@ -3884,9 +4887,24 @@
     {
       "id": 529,
       "name": "Palmovka",
+      "lines": [
+        "B"
+      ],
+      "center": {
+        "lat": 50.104051,
+        "lon": 14.474457
+      },
+      "bounds": [
+        14.47286,
+        50.10311,
+        14.47656,
+        50.10519
+      ],
       "entrances": [
         {
           "id": 3704,
+          "code": 1,
+          "ref": "U529S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -3902,6 +4920,8 @@
         },
         {
           "id": 3642,
+          "code": 2,
+          "ref": "U529S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -3917,6 +4937,8 @@
         },
         {
           "id": 3643,
+          "code": 3,
+          "ref": "U529S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -3932,6 +4954,8 @@
         },
         {
           "id": 3808,
+          "code": 4,
+          "ref": "U529S1E4",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -3947,6 +4971,8 @@
         },
         {
           "id": 3638,
+          "code": 5,
+          "ref": "U529S1E5",
           "label": "E5",
           "exit": "E5",
           "type": "street",
@@ -3962,6 +4988,8 @@
         },
         {
           "id": 3639,
+          "code": 6,
+          "ref": "U529S1E6",
           "label": "E6",
           "exit": "E6",
           "type": "street",
@@ -3977,6 +5005,8 @@
         },
         {
           "id": 3762,
+          "code": 7,
+          "ref": "U529S1E7",
           "label": "E7",
           "exit": "E7",
           "type": "elevator",
@@ -3992,6 +5022,8 @@
         },
         {
           "id": 3640,
+          "code": 8,
+          "ref": "U529S1E8",
           "label": "E8",
           "exit": "E8",
           "type": "street",
@@ -4007,6 +5039,8 @@
         },
         {
           "id": 3641,
+          "code": 9,
+          "ref": "U529S1E9",
           "label": "E9",
           "exit": "E9",
           "type": "street",
@@ -4025,9 +5059,24 @@
     {
       "id": 385,
       "name": "Pankrác",
+      "lines": [
+        "C"
+      ],
+      "center": {
+        "lat": 50.050958,
+        "lon": 14.439678
+      },
+      "bounds": [
+        14.43922,
+        50.05059,
+        14.43998,
+        50.05136
+      ],
       "entrances": [
         {
           "id": 3776,
+          "code": 4,
+          "ref": "U385S1E4",
           "label": "(Obchodní centrum)",
           "exit": "",
           "type": "building",
@@ -4043,6 +5092,8 @@
         },
         {
           "id": 3740,
+          "code": 1,
+          "ref": "U385S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -4058,6 +5109,8 @@
         },
         {
           "id": 3741,
+          "code": 2,
+          "ref": "U385S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -4073,6 +5126,8 @@
         },
         {
           "id": 3837,
+          "code": 3,
+          "ref": "U385S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "elevator",
@@ -4091,9 +5146,24 @@
     {
       "id": 507,
       "name": "Petřiny",
+      "lines": [
+        "A"
+      ],
+      "center": {
+        "lat": 50.086928,
+        "lon": 14.344993
+      },
+      "bounds": [
+        14.344457,
+        50.086381,
+        14.345311,
+        50.087864
+      ],
       "entrances": [
         {
           "id": 3798,
+          "code": 3,
+          "ref": "U507S1E3",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -4109,6 +5179,8 @@
         },
         {
           "id": 3851,
+          "code": 4,
+          "ref": "U507S1E4",
           "label": "E2",
           "exit": "E2",
           "type": "elevator",
@@ -4124,6 +5196,8 @@
         },
         {
           "id": 3661,
+          "code": 2,
+          "ref": "U507S1E2",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -4142,9 +5216,24 @@
     {
       "id": 597,
       "name": "Pražského povstání",
+      "lines": [
+        "C"
+      ],
+      "center": {
+        "lat": 50.056333,
+        "lon": 14.434011
+      },
+      "bounds": [
+        14.43369,
+        50.05602,
+        14.434172,
+        50.056539
+      ],
       "entrances": [
         {
           "id": 3551,
+          "code": 1,
+          "ref": "U597S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -4160,6 +5249,8 @@
         },
         {
           "id": 3552,
+          "code": 2,
+          "ref": "U597S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -4175,6 +5266,8 @@
         },
         {
           "id": 3788,
+          "code": 3,
+          "ref": "U597S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -4193,9 +5286,24 @@
     {
       "id": 603,
       "name": "Prosek",
+      "lines": [
+        "C"
+      ],
+      "center": {
+        "lat": 50.118944,
+        "lon": 14.498956
+      },
+      "bounds": [
+        14.49818,
+        50.118584,
+        14.49975,
+        50.119336
+      ],
       "entrances": [
         {
           "id": 3548,
+          "code": 7,
+          "ref": "U603S1E7",
           "label": "E1",
           "exit": "E1",
           "type": "elevator",
@@ -4211,6 +5319,8 @@
         },
         {
           "id": 3549,
+          "code": 1,
+          "ref": "U603S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -4226,6 +5336,8 @@
         },
         {
           "id": 3801,
+          "code": 21,
+          "ref": "U603S1E21",
           "label": "E2",
           "exit": "E2",
           "type": "elevator",
@@ -4241,6 +5353,8 @@
         },
         {
           "id": 3594,
+          "code": 2,
+          "ref": "U603S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -4256,6 +5370,8 @@
         },
         {
           "id": 3844,
+          "code": 31,
+          "ref": "U603S1E31",
           "label": "E3",
           "exit": "E3",
           "type": "elevator",
@@ -4271,6 +5387,8 @@
         },
         {
           "id": 3546,
+          "code": 3,
+          "ref": "U603S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -4286,6 +5404,8 @@
         },
         {
           "id": 3845,
+          "code": 41,
+          "ref": "U603S1E41",
           "label": "E4",
           "exit": "E4",
           "type": "elevator",
@@ -4301,6 +5421,8 @@
         },
         {
           "id": 3547,
+          "code": 4,
+          "ref": "U603S1E4",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -4316,6 +5438,8 @@
         },
         {
           "id": 3593,
+          "code": 6,
+          "ref": "U603S1E6",
           "label": "E5",
           "exit": "E5",
           "type": "elevator",
@@ -4331,6 +5455,8 @@
         },
         {
           "id": 3550,
+          "code": 5,
+          "ref": "U603S1E5",
           "label": "E5",
           "exit": "E5",
           "type": "street",
@@ -4349,9 +5475,24 @@
     {
       "id": 957,
       "name": "Radlická",
+      "lines": [
+        "B"
+      ],
+      "center": {
+        "lat": 50.05803,
+        "lon": 14.38886
+      },
+      "bounds": [
+        14.38886,
+        50.05803,
+        14.38886,
+        50.05803
+      ],
       "entrances": [
         {
           "id": 3627,
+          "code": 1,
+          "ref": "U957S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -4370,9 +5511,24 @@
     {
       "id": 818,
       "name": "Rajská zahrada",
+      "lines": [
+        "B"
+      ],
+      "center": {
+        "lat": 50.106841,
+        "lon": 14.560619
+      },
+      "bounds": [
+        14.559922,
+        50.106654,
+        14.56122,
+        50.106999
+      ],
       "entrances": [
         {
           "id": 3621,
+          "code": 1,
+          "ref": "U818S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -4388,6 +5544,8 @@
         },
         {
           "id": 3622,
+          "code": 2,
+          "ref": "U818S1E2",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -4403,6 +5561,8 @@
         },
         {
           "id": 3623,
+          "code": 3,
+          "ref": "U818S1E3",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -4418,6 +5578,8 @@
         },
         {
           "id": 3803,
+          "code": 4,
+          "ref": "U818S1E4",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -4433,6 +5595,8 @@
         },
         {
           "id": 3626,
+          "code": 7,
+          "ref": "U818S1E7",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -4448,6 +5612,8 @@
         },
         {
           "id": 3625,
+          "code": 6,
+          "ref": "U818S1E6",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -4463,6 +5629,8 @@
         },
         {
           "id": 3624,
+          "code": 5,
+          "ref": "U818S1E5",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -4481,9 +5649,24 @@
     {
       "id": 601,
       "name": "Roztyly",
+      "lines": [
+        "C"
+      ],
+      "center": {
+        "lat": 50.037313,
+        "lon": 14.477761
+      },
+      "bounds": [
+        14.47767,
+        50.03719,
+        14.477853,
+        50.037437
+      ],
       "entrances": [
         {
           "id": 3834,
+          "code": 1,
+          "ref": "U601S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -4499,6 +5682,8 @@
         },
         {
           "id": 3553,
+          "code": 2,
+          "ref": "U601S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -4517,9 +5702,24 @@
     {
       "id": 953,
       "name": "Skalka",
+      "lines": [
+        "A"
+      ],
+      "center": {
+        "lat": 50.068112,
+        "lon": 14.507748
+      },
+      "bounds": [
+        14.50717,
+        50.067787,
+        14.508393,
+        50.06847
+      ],
       "entrances": [
         {
           "id": 3752,
+          "code": 1,
+          "ref": "U953S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -4535,6 +5735,8 @@
         },
         {
           "id": 3843,
+          "code": 11,
+          "ref": "U953S1E11",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -4550,6 +5752,8 @@
         },
         {
           "id": 3700,
+          "code": 2,
+          "ref": "U953S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -4565,6 +5769,8 @@
         },
         {
           "id": 3701,
+          "code": 3,
+          "ref": "U953S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -4580,6 +5786,8 @@
         },
         {
           "id": 3777,
+          "code": 41,
+          "ref": "U953S1E41",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -4595,6 +5803,8 @@
         },
         {
           "id": 3702,
+          "code": 4,
+          "ref": "U953S1E4",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -4610,6 +5820,8 @@
         },
         {
           "id": 3703,
+          "code": 5,
+          "ref": "U953S1E5",
           "label": "E5",
           "exit": "E5",
           "type": "elevator",
@@ -4628,9 +5840,24 @@
     {
       "id": 458,
       "name": "Smíchovské nádraží",
+      "lines": [
+        "B"
+      ],
+      "center": {
+        "lat": 50.061082,
+        "lon": 14.409133
+      },
+      "bounds": [
+        14.408861,
+        50.060249,
+        14.4095,
+        50.061805
+      ],
       "entrances": [
         {
           "id": 3717,
+          "code": 6,
+          "ref": "U458S1E6",
           "label": "(-)",
           "exit": "",
           "type": "street",
@@ -4646,6 +5873,8 @@
         },
         {
           "id": 3716,
+          "code": 5,
+          "ref": "U458S1E5",
           "label": "(centrum)",
           "exit": "",
           "type": "street",
@@ -4661,6 +5890,8 @@
         },
         {
           "id": 3715,
+          "code": 3,
+          "ref": "U458S1E3",
           "label": "(Mníšek pod Brdy)",
           "exit": "",
           "type": "street",
@@ -4676,6 +5907,8 @@
         },
         {
           "id": 3714,
+          "code": 4,
+          "ref": "U458S1E4",
           "label": "(Odbavovací hala)",
           "exit": "",
           "type": "street",
@@ -4691,6 +5924,8 @@
         },
         {
           "id": 3718,
+          "code": 2,
+          "ref": "U458S1E2",
           "label": "(ul. Nádražní)",
           "exit": "",
           "type": "street",
@@ -4706,6 +5941,8 @@
         },
         {
           "id": 3711,
+          "code": 9,
+          "ref": "U458S1E9",
           "label": "(BUS Chuchle)",
           "exit": "",
           "type": "street",
@@ -4721,6 +5958,8 @@
         },
         {
           "id": 3814,
+          "code": 10,
+          "ref": "U458S1E10",
           "label": "(centrum)",
           "exit": "",
           "type": "street",
@@ -4736,6 +5975,8 @@
         },
         {
           "id": 3712,
+          "code": 8,
+          "ref": "U458S1E8",
           "label": "(Příjezd vlaků)",
           "exit": "",
           "type": "street",
@@ -4751,6 +5992,8 @@
         },
         {
           "id": 3713,
+          "code": 7,
+          "ref": "U458S1E7",
           "label": "(Příjezd vlaků)",
           "exit": "",
           "type": "street",
@@ -4769,9 +6012,24 @@
     {
       "id": 703,
       "name": "Staroměstská",
+      "lines": [
+        "A"
+      ],
+      "center": {
+        "lat": 50.088486,
+        "lon": 14.416338
+      },
+      "bounds": [
+        14.416095,
+        50.08836,
+        14.41674,
+        50.08861
+      ],
       "entrances": [
         {
           "id": 3614,
+          "code": 1,
+          "ref": "U703S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -4787,6 +6045,8 @@
         },
         {
           "id": 3802,
+          "code": 2,
+          "ref": "U703S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -4802,6 +6062,8 @@
         },
         {
           "id": 3616,
+          "code": 3,
+          "ref": "U703S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -4820,9 +6082,24 @@
     {
       "id": 1140,
       "name": "Stodůlky",
+      "lines": [
+        "B"
+      ],
+      "center": {
+        "lat": 50.046635,
+        "lon": 14.307113
+      },
+      "bounds": [
+        14.305065,
+        50.046527,
+        14.308083,
+        50.046805
+      ],
       "entrances": [
         {
           "id": 3825,
+          "code": 2,
+          "ref": "U1140S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -4838,6 +6115,8 @@
         },
         {
           "id": 3584,
+          "code": 1,
+          "ref": "U1140S1E1",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -4853,6 +6132,8 @@
         },
         {
           "id": 3585,
+          "code": 3,
+          "ref": "U1140S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -4868,6 +6149,8 @@
         },
         {
           "id": 3583,
+          "code": 4,
+          "ref": "U1140S1E4",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -4883,6 +6166,8 @@
         },
         {
           "id": 3765,
+          "code": 5,
+          "ref": "U1140S1E5",
           "label": "E5",
           "exit": "E5",
           "type": "elevator",
@@ -4898,6 +6183,8 @@
         },
         {
           "id": 3766,
+          "code": 6,
+          "ref": "U1140S1E6",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -4916,9 +6203,24 @@
     {
       "id": 713,
       "name": "Strašnická",
+      "lines": [
+        "A"
+      ],
+      "center": {
+        "lat": 50.072736,
+        "lon": 14.491231
+      },
+      "bounds": [
+        14.49104,
+        50.07266,
+        14.491384,
+        50.072867
+      ],
       "entrances": [
         {
           "id": 3791,
+          "code": 3,
+          "ref": "U713S1E3",
           "label": "(Mrštíkova ul.)",
           "exit": "",
           "type": "street",
@@ -4934,6 +6236,8 @@
         },
         {
           "id": 3618,
+          "code": 1,
+          "ref": "U713S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -4949,6 +6253,8 @@
         },
         {
           "id": 3617,
+          "code": 2,
+          "ref": "U713S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -4967,9 +6273,24 @@
     {
       "id": 332,
       "name": "Střížkov",
+      "lines": [
+        "C"
+      ],
+      "center": {
+        "lat": 50.126189,
+        "lon": 14.489518
+      },
+      "bounds": [
+        14.48894,
+        50.12582,
+        14.49032,
+        50.12672
+      ],
       "entrances": [
         {
           "id": 3575,
+          "code": 10,
+          "ref": "U332S1E10",
           "label": "(BUS Prosek)",
           "exit": "",
           "type": "street",
@@ -4985,6 +6306,8 @@
         },
         {
           "id": 3783,
+          "code": 5,
+          "ref": "U332S1E5",
           "label": "(Českolipská ul.)",
           "exit": "",
           "type": "street",
@@ -5000,6 +6323,8 @@
         },
         {
           "id": 3574,
+          "code": 6,
+          "ref": "U332S1E6",
           "label": "(Českolipská)",
           "exit": "",
           "type": "street",
@@ -5015,6 +6340,8 @@
         },
         {
           "id": 3571,
+          "code": 1,
+          "ref": "U332S1E1",
           "label": "(Ďáblice, Teplická ul.)",
           "exit": "",
           "type": "street",
@@ -5030,6 +6357,8 @@
         },
         {
           "id": 3784,
+          "code": 2,
+          "ref": "U332S1E2",
           "label": "(Park Přátelství)",
           "exit": "",
           "type": "street",
@@ -5045,6 +6374,8 @@
         },
         {
           "id": 3572,
+          "code": 3,
+          "ref": "U332S1E3",
           "label": "(Park Přátelství)",
           "exit": "",
           "type": "street",
@@ -5060,6 +6391,8 @@
         },
         {
           "id": 3573,
+          "code": 4,
+          "ref": "U332S1E4",
           "label": "(Výtah/Lift Park)",
           "exit": "",
           "type": "elevator",
@@ -5075,6 +6408,8 @@
         },
         {
           "id": 3785,
+          "code": 9,
+          "ref": "U332S1E9",
           "label": "(Výtah/Lift)",
           "exit": "",
           "type": "elevator",
@@ -5093,9 +6428,24 @@
     {
       "id": 100,
       "name": "Vltavská",
+      "lines": [
+        "C"
+      ],
+      "center": {
+        "lat": 50.099124,
+        "lon": 14.438432
+      },
+      "bounds": [
+        14.43817,
+        50.098918,
+        14.438646,
+        50.09949
+      ],
       "entrances": [
         {
           "id": 3789,
+          "code": 1,
+          "ref": "U100S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -5111,6 +6461,8 @@
         },
         {
           "id": 3562,
+          "code": 2,
+          "ref": "U100S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -5126,6 +6478,8 @@
         },
         {
           "id": 3559,
+          "code": 3,
+          "ref": "U100S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -5141,6 +6495,8 @@
         },
         {
           "id": 3560,
+          "code": 4,
+          "ref": "U100S1E4",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -5156,6 +6512,8 @@
         },
         {
           "id": 3677,
+          "code": 41,
+          "ref": "U100S1E41",
           "label": "E4",
           "exit": "E4",
           "type": "elevator",
@@ -5171,6 +6529,8 @@
         },
         {
           "id": 3561,
+          "code": 5,
+          "ref": "U100S1E5",
           "label": "E5",
           "exit": "E5",
           "type": "street",
@@ -5186,6 +6546,8 @@
         },
         {
           "id": 3778,
+          "code": 6,
+          "ref": "U100S1E6",
           "label": "E6",
           "exit": "E6",
           "type": "street",
@@ -5204,9 +6566,24 @@
     {
       "id": 474,
       "name": "Vysočanská",
+      "lines": [
+        "B"
+      ],
+      "center": {
+        "lat": 50.110422,
+        "lon": 14.501597
+      },
+      "bounds": [
+        14.499129,
+        50.110045,
+        14.502548,
+        50.110637
+      ],
       "entrances": [
         {
           "id": 3792,
+          "code": 3,
+          "ref": "U474S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -5222,6 +6599,8 @@
         },
         {
           "id": 3779,
+          "code": 22,
+          "ref": "U474S1E22",
           "label": "(Obchodní centrum)",
           "exit": "",
           "type": "building",
@@ -5237,6 +6616,8 @@
         },
         {
           "id": 3841,
+          "code": 11,
+          "ref": "U474S1E11",
           "label": "E1",
           "exit": "E1",
           "type": "elevator",
@@ -5252,6 +6633,8 @@
         },
         {
           "id": 3650,
+          "code": 1,
+          "ref": "U474S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -5267,6 +6650,8 @@
         },
         {
           "id": 3651,
+          "code": 2,
+          "ref": "U474S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -5282,6 +6667,8 @@
         },
         {
           "id": 3840,
+          "code": 21,
+          "ref": "U474S1E21",
           "label": "E2",
           "exit": "E2",
           "type": "elevator",
@@ -5300,9 +6687,24 @@
     {
       "id": 527,
       "name": "Vyšehrad",
+      "lines": [
+        "C"
+      ],
+      "center": {
+        "lat": 50.06303,
+        "lon": 14.430525
+      },
+      "bounds": [
+        14.43033,
+        50.06303,
+        14.43072,
+        50.06303
+      ],
       "entrances": [
         {
           "id": 3637,
+          "code": 1,
+          "ref": "U527S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -5318,6 +6720,8 @@
         },
         {
           "id": 3807,
+          "code": 2,
+          "ref": "U527S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -5336,9 +6740,24 @@
     {
       "id": 1141,
       "name": "Zličín",
+      "lines": [
+        "B"
+      ],
+      "center": {
+        "lat": 50.05378,
+        "lon": 14.29058
+      },
+      "bounds": [
+        14.29058,
+        50.05378,
+        14.29058,
+        50.05378
+      ],
       "entrances": [
         {
           "id": 3586,
+          "code": 1,
+          "ref": "U1141S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -5357,9 +6776,24 @@
     {
       "id": 921,
       "name": "Želivského",
+      "lines": [
+        "A"
+      ],
+      "center": {
+        "lat": 50.07857,
+        "lon": 14.474059
+      },
+      "bounds": [
+        14.47358,
+        50.07825,
+        14.474505,
+        50.07889
+      ],
       "entrances": [
         {
           "id": 3748,
+          "code": 1,
+          "ref": "U921S1E1",
           "label": "E1",
           "exit": "E1",
           "type": "street",
@@ -5375,6 +6809,8 @@
         },
         {
           "id": 3795,
+          "code": 21,
+          "ref": "U921S1E21",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -5390,6 +6826,8 @@
         },
         {
           "id": 3719,
+          "code": 2,
+          "ref": "U921S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -5405,6 +6843,8 @@
         },
         {
           "id": 3790,
+          "code": 3,
+          "ref": "U921S1E3",
           "label": "E3",
           "exit": "E3",
           "type": "street",
@@ -5420,6 +6860,8 @@
         },
         {
           "id": 3751,
+          "code": 4,
+          "ref": "U921S1E4",
           "label": "E4",
           "exit": "E4",
           "type": "street",
@@ -5435,6 +6877,8 @@
         },
         {
           "id": 3750,
+          "code": 5,
+          "ref": "U921S1E5",
           "label": "E5",
           "exit": "E5",
           "type": "street",
@@ -5450,6 +6894,8 @@
         },
         {
           "id": 3749,
+          "code": 6,
+          "ref": "U921S1E6",
           "label": "E6",
           "exit": "E6",
           "type": "street",
