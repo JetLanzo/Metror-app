@@ -42,6 +42,8 @@ const F = {
   description: "vst_popis", // kam výstup vede (ulice, zastávky)
   lines: "vst_linka", // linky metra, které výstup obsluhuje
   elevator: "vst_vytah", // výtah (význam hodnot ověřit v metadatech)
+  stairs: "vst_schod", // schody (hodnoty 0–3, použito jen pro určení typu)
+  escalator: "vst_eskal", // eskalátory (hodnoty 0–3, použito jen pro určení typu)
   closedFrom: "vst_mim_od", // dočasné uzavření od
   closedTo: "vst_mim_do", // dočasné uzavření do
 };
@@ -55,6 +57,7 @@ type Entrance = {
   id: number | null;
   label: string;
   exit: string; // jen číslo výstupu („E2“), prázdné, když výstup číslo nemá
+  type: EntranceType; // street = východ na ulici, elevator = výtah, building = vstup do budovy
   name: string;
   description: string;
   vestibule: string;
@@ -66,6 +69,7 @@ type Entrance = {
   lon: number;
 };
 type Station = { id: number; name: string; entrances: Entrance[] };
+type EntranceType = "street" | "elevator" | "building";
 
 // ---------- 3) NAČTENÍ ----------
 async function load(): Promise<any> {
@@ -147,8 +151,10 @@ function printCleanSummary(detailed: boolean): void {
 // v jednom poli jednoho záznamu (podle objectid) text „find“ textem „replace“.
 // Prázdné „find“ znamená: pole je prázdné a vyplní se hodnotou „replace“.
 // Když se oprava nepoužije, skript upozorní – IPR mohl chybu mezitím opravit sám.
-const FIX_FIELDS = ["vestibule", "label", "name", "description"] as const;
+const FIX_FIELDS = ["vestibule", "label", "name", "description", "type"] as const;
 type FixField = (typeof FIX_FIELDS)[number];
+const TEXT_FIELDS: readonly FixField[] = ["vestibule", "label", "name", "description"];
+const ENTRANCE_TYPES: readonly EntranceType[] = ["street", "elevator", "building"];
 type Fix = { id: number; field: FixField; find: string; replace: string; reason: string };
 
 const usedFixes = new Set<Fix>();
@@ -176,13 +182,26 @@ async function loadFixes(): Promise<Map<number, Fix[]>> {
     if (!ok) {
       throw new Error(`Chybná oprava č. ${i + 1} v ${show(FIXES_FILE)}: ${JSON.stringify(fix)}`);
     }
+    // u typu musí být find i replace jeden z povolených typů
+    if (fix.field === "type" && !(ENTRANCE_TYPES.includes(fix.find) && ENTRANCE_TYPES.includes(fix.replace))) {
+      throw new Error(`Chybná oprava č. ${i + 1}: typ musí být ${ENTRANCE_TYPES.join(", ")}`);
+    }
     byId.set(fix.id, [...(byId.get(fix.id) ?? []), fix]);
   });
   return byId;
 }
 
-function applyFixes(e: Entrance, fixes: Fix[] | undefined): void {
+// fields: která pole se v tomto průchodu opravují (texty se opravují před určením typu,
+// typ až po něm, aby se žádná oprava nepoužila dvakrát)
+function applyFixes(e: Entrance, fixes: Fix[] | undefined, fields: readonly FixField[]): void {
   for (const fix of fixes ?? []) {
+    if (!fields.includes(fix.field)) continue;
+    if (fix.field === "type") {
+      if (e.type !== fix.find) continue;
+      e.type = fix.replace as EntranceType;
+      usedFixes.add(fix);
+      continue;
+    }
     const current = e[fix.field];
     if (fix.find === "") {
       if (current !== "") continue;
@@ -223,6 +242,22 @@ function exitNumber(label: string): string {
   return "";
 }
 
+// ---------- 4d) TYP ZÁZNAMU ----------
+// Ne každý záznam je východ na ulici. Typ se určí podle pravidel v tomto pořadí:
+//   building – vstup přímo do budovy (obchodní centrum, garáže, obchod): označení
+//              „(Obchodní centrum)“, „(Lidl)“, „(P+R)“ nebo podlaží v popisu
+//   elevator – samostatný výtah: bez schodů i eskalátorů, s výtahem,
+//              nebo „výtah“ / „lift“ v označení či názvu
+//   street   – vše ostatní (východ na ulici, k zastávce, na autobusové stání…)
+// Výjimky z pravidel se zapisují do opravy.json (pole "type").
+const BUILDING_LABELS = ["(Obchodní centrum)", "(Lidl)", "(P+R)"];
+
+function entranceType(e: Entrance, stairs: number, escalators: number, elevators: number): EntranceType {
+  if (BUILDING_LABELS.includes(e.label) || /podlaží\s*-?\d/i.test(e.description)) return "building";
+  if ((!stairs && !escalators && elevators > 0) || /výtah|lift/i.test(`${e.label} ${e.name}`)) return "elevator";
+  return "street";
+}
+
 // ---------- 4) PŘEVOD NA STRUKTURU PRO APLIKACI ----------
 const text = (v: unknown) => String(v ?? "").trim();
 const orNull = (v: unknown) => (v === null || v === undefined || v === "" ? null : String(v));
@@ -246,6 +281,7 @@ function transform(geo: any, fixes: Map<number, Fix[]>): Station[] {
       id: p[F.id] ?? null,
       label: clean(p[F.label], p[F.id], "označení"),
       exit: "", // doplní se níže z označení, až po ručních opravách
+      type: "street", // doplní se níže podle pravidel
       name: clean(p[F.name], p[F.id], "název"),
       description: clean(p[F.description], p[F.id], "popis"),
       vestibule: clean(p[F.vestibule], p[F.id], "vestibul"),
@@ -256,8 +292,15 @@ function transform(geo: any, fixes: Map<number, Fix[]>): Station[] {
       lat: Number(lat.toFixed(6)),
       lon: Number(lon.toFixed(6)),
     };
-    applyFixes(entrance, fixes.get(Number(entrance.id)));
+    applyFixes(entrance, fixes.get(Number(entrance.id)), TEXT_FIELDS);
     entrance.exit = exitNumber(entrance.label);
+    entrance.type = entranceType(
+      entrance,
+      Number(p[F.stairs] ?? 0),
+      Number(p[F.escalator] ?? 0),
+      Number(p[F.elevator] ?? 0),
+    );
+    applyFixes(entrance, fixes.get(Number(entrance.id)), ["type"]);
     station.entrances.push(entrance);
     byStation.set(stationId, station);
   }
@@ -302,6 +345,8 @@ function validate(stations: Station[]): void {
   const all = stations.flatMap((s) => s.entrances);
   const numbered = all.filter((e) => e.exit).length;
   console.log(`Výstupy s číslem: ${numbered}, bez čísla: ${all.length - numbered}`);
+  const byType = ENTRANCE_TYPES.map((t) => `${t} ${all.filter((e) => e.type === t).length}`);
+  console.log(`Typy záznamů: ${byType.join(", ")}`);
   if (unexpectedLabels.length) {
     console.warn(`Upozornění: označení v neznámém tvaru (číslo výstupu nezjištěno): ${unexpectedLabels.join(", ")}`);
   }
