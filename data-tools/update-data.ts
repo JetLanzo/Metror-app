@@ -8,6 +8,8 @@
  *   npx tsx update-data.ts vstupy.geojson             (použije lokální soubor místo stažení)
  *   npx tsx update-data.ts vstupy.geojson --report    (navíc vypíše každou úpravu textu)
  *
+ * Ruční opravy dat (překlepy apod.) jsou v souboru opravy.json vedle tohoto skriptu.
+ *
  * Výsledek se uloží do src/data/stanice.json a zároveň se zkopíruje do aplikace
  * (../app/assets/stanice.json), takže ho není nutné kopírovat ručně.
  */
@@ -27,6 +29,7 @@ const OUT_FILE = join(HERE, "src/data/stanice.json");
 const APP_FILE = join(HERE, "../app/assets/stanice.json"); // kopie, kterou načítá aplikace
 const show = (file: string) => relative(process.cwd(), file) || file; // kratší cesta pro výpis
 const MAX_LISTED = 15; // kolik změn nejvýše vypsat u každé skupiny
+const FIXES_FILE = join(HERE, "opravy.json"); // tabulka ručních oprav
 
 // Sloupce ve zdrojovém souboru (zjištěno z dodaného GeoJSON)
 const F = {
@@ -51,6 +54,7 @@ const MAX_SKIPPED_RATIO = 0.05;
 type Entrance = {
   id: number | null;
   label: string;
+  exit: string; // jen číslo výstupu („E2“), prázdné, když výstup číslo nemá
   name: string;
   description: string;
   vestibule: string;
@@ -138,11 +142,92 @@ function printCleanSummary(detailed: boolean): void {
   }
 }
 
+// ---------- 4b) RUČNÍ OPRAVY ----------
+// Opravy obsahu (překlepy, prohozené údaje) ze souboru opravy.json. Každá oprava nahradí
+// v jednom poli jednoho záznamu (podle objectid) text „find“ textem „replace“.
+// Prázdné „find“ znamená: pole je prázdné a vyplní se hodnotou „replace“.
+// Když se oprava nepoužije, skript upozorní – IPR mohl chybu mezitím opravit sám.
+const FIX_FIELDS = ["vestibule", "label", "name", "description"] as const;
+type FixField = (typeof FIX_FIELDS)[number];
+type Fix = { id: number; field: FixField; find: string; replace: string; reason: string };
+
+const usedFixes = new Set<Fix>();
+
+async function loadFixes(): Promise<Map<number, Fix[]>> {
+  let list: unknown;
+  try {
+    list = JSON.parse(await readFile(FIXES_FILE, "utf8")).opravy;
+  } catch (err) {
+    if ((err as NodeJS.ErrnoException).code === "ENOENT") {
+      console.warn(`Upozornění: soubor ${show(FIXES_FILE)} nenalezen, ruční opravy se neprovedou.`);
+      return new Map();
+    }
+    throw new Error(`Soubor ${show(FIXES_FILE)} nejde přečíst: ${(err as Error).message}`);
+  }
+  if (!Array.isArray(list)) throw new Error(`V souboru ${show(FIXES_FILE)} chybí seznam "opravy".`);
+
+  const byId = new Map<number, Fix[]>();
+  list.forEach((fix: any, i: number) => {
+    const ok =
+      typeof fix?.id === "number" &&
+      FIX_FIELDS.includes(fix.field) &&
+      typeof fix.find === "string" &&
+      typeof fix.replace === "string";
+    if (!ok) {
+      throw new Error(`Chybná oprava č. ${i + 1} v ${show(FIXES_FILE)}: ${JSON.stringify(fix)}`);
+    }
+    byId.set(fix.id, [...(byId.get(fix.id) ?? []), fix]);
+  });
+  return byId;
+}
+
+function applyFixes(e: Entrance, fixes: Fix[] | undefined): void {
+  for (const fix of fixes ?? []) {
+    const current = e[fix.field];
+    if (fix.find === "") {
+      if (current !== "") continue;
+      e[fix.field] = fix.replace;
+    } else {
+      if (!current.includes(fix.find)) continue;
+      e[fix.field] = current.replaceAll(fix.find, fix.replace);
+    }
+    usedFixes.add(fix);
+  }
+}
+
+function printFixSummary(fixes: Map<number, Fix[]>, detailed: boolean): void {
+  const all = [...fixes.values()].flat();
+  if (!all.length) return;
+  console.log(`Ruční opravy: použito ${usedFixes.size} z ${all.length}`);
+  for (const fix of all) {
+    const used = usedFixes.has(fix);
+    if (!used) {
+      console.warn(`  Upozornění: oprava nepoužita [${fix.id}] ${fix.field}: "${fix.find}" (záznam chybí nebo se text změnil)`);
+    } else if (detailed) {
+      console.log(`  [${fix.id}] ${fix.field}: "${fix.find}" → "${fix.replace}" (${fix.reason})`);
+    }
+  }
+}
+
+// ---------- 4c) ČÍSLO VÝSTUPU ----------
+// Z označení vezme jen číslo výstupu: „E2“ → „E2“, „E2 (B)“ → „E2“.
+// Písmeno v závorce určuje řadu číslování na přestupních stanicích (Můstek, Florenc);
+// tutéž informaci nese název vestibulu, proto se do čísla výstupu nepřenáší.
+// Označení bez čísla („(TRAM Červený Vrch)“, „(-)“) dají prázdné číslo.
+const unexpectedLabels: string[] = []; // označení začínající na E, ale v neznámém tvaru
+
+function exitNumber(label: string): string {
+  const match = label.match(/^(E\d+)(?: \([ABC]\))?$/);
+  if (match) return match[1];
+  if (/^E\d/.test(label)) unexpectedLabels.push(label);
+  return "";
+}
+
 // ---------- 4) PŘEVOD NA STRUKTURU PRO APLIKACI ----------
 const text = (v: unknown) => String(v ?? "").trim();
 const orNull = (v: unknown) => (v === null || v === undefined || v === "" ? null : String(v));
 
-function transform(geo: any): Station[] {
+function transform(geo: any, fixes: Map<number, Fix[]>): Station[] {
   const features: any[] = geo.features ?? [];
   const byStation = new Map<number, Station>();
   let skipped = 0;
@@ -157,9 +242,10 @@ function transform(geo: any): Station[] {
       continue;
     }
     const station = byStation.get(stationId) ?? { id: stationId, name: stationName, entrances: [] };
-    station.entrances.push({
+    const entrance: Entrance = {
       id: p[F.id] ?? null,
       label: clean(p[F.label], p[F.id], "označení"),
+      exit: "", // doplní se níže z označení, až po ručních opravách
       name: clean(p[F.name], p[F.id], "název"),
       description: clean(p[F.description], p[F.id], "popis"),
       vestibule: clean(p[F.vestibule], p[F.id], "vestibul"),
@@ -169,7 +255,10 @@ function transform(geo: any): Station[] {
       closedTo: orNull(p[F.closedTo]),
       lat: Number(lat.toFixed(6)),
       lon: Number(lon.toFixed(6)),
-    });
+    };
+    applyFixes(entrance, fixes.get(Number(entrance.id)));
+    entrance.exit = exitNumber(entrance.label);
+    station.entrances.push(entrance);
     byStation.set(stationId, station);
   }
 
@@ -210,6 +299,12 @@ function validate(stations: Station[]): void {
   }
   // upozornění, ne chyby
   if (noLabel) console.warn(`Upozornění: výstupů bez označení: ${noLabel}`);
+  const all = stations.flatMap((s) => s.entrances);
+  const numbered = all.filter((e) => e.exit).length;
+  console.log(`Výstupy s číslem: ${numbered}, bez čísla: ${all.length - numbered}`);
+  if (unexpectedLabels.length) {
+    console.warn(`Upozornění: označení v neznámém tvaru (číslo výstupu nezjištěno): ${unexpectedLabels.join(", ")}`);
+  }
   console.log(`Výstupů s vyplněným dočasným uzavřením: ${closed}`);
 }
 
@@ -291,8 +386,10 @@ async function main() {
     return;
   }
 
-  const stations = transform(geo);
+  const fixes = await loadFixes();
+  const stations = transform(geo, fixes);
   printCleanSummary(process.argv.includes("--report"));
+  printFixSummary(fixes, process.argv.includes("--report"));
   validate(stations);
 
   const previous = await loadPrevious();

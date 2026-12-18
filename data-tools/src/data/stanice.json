@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:16:06.057Z",
+  "updatedAt": "2026-12-18T13:40:52.881Z",
   "source": "vstupy.geojson",
   "stations": [
     {
@@ -9,6 +9,7 @@
         {
           "id": 3735,
           "label": "E6",
+          "exit": "E6",
           "name": "E6 Anděl, TRAM Motol",
           "description": "E6 Nádražní ul.",
           "vestibule": "Anděl",
@@ -22,6 +23,7 @@
         {
           "id": 3730,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Ostrovského",
           "description": "E1 Stroupežnického ul., směr Ostrovského ul.",
           "vestibule": "Na Knížecí",
@@ -35,6 +37,7 @@
         {
           "id": 3734,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 ul. Za Ženskými domovy, ul. Radlická",
           "description": "E2 Za Ženskými domovy ul., výst. BUS dálk.",
           "vestibule": "Na Knížecí",
@@ -48,6 +51,7 @@
         {
           "id": 3733,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 ul. Za Ženskými domovy, ul. Nádražní",
           "description": "E3 BUS terminál + TRAM Laurová, Radlická, Palackého nám., Výtoň + hlíd. Parkoviště, ul. Nádražní",
           "vestibule": "Na Knížecí",
@@ -61,6 +65,7 @@
         {
           "id": 3732,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 BUS Křížová, Dívčí hrady",
           "description": "E4 BUS terminál střed: Křížová, Barrandov, Konvářka, Dívčí hrady",
           "vestibule": "Na Knížecí",
@@ -74,6 +79,7 @@
         {
           "id": 3731,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 ul. Nádražní",
           "description": "E5 BUS terminál krajní: Motol, Strahov, Petřiny",
           "vestibule": "Na Knížecí",
@@ -87,6 +93,7 @@
         {
           "id": 3761,
           "label": "E7",
+          "exit": "E7",
           "name": "E7 ul. Nádražní, ul. Bozděchova",
           "description": "E7 ul. Nádražní, ul. Bozděchova (výtah z nást. se spojovací chodbou)",
           "vestibule": "Výtah",
@@ -106,8 +113,9 @@
         {
           "id": 3665,
           "label": "(BUS Hanspaulka)",
+          "exit": "",
           "name": "Horoměřická ul., BUS Hanspaulka",
-          "description": "ul. Horoměřická, BUS Hanspaulka, Nebušice, Horoměrice",
+          "description": "ul. Horoměřická, BUS Hanspaulka, Nebušice, Horoměřice",
           "vestibule": "Horoměřická",
           "lines": "A",
           "elevator": 0,
@@ -119,6 +127,7 @@
         {
           "id": 3663,
           "label": "(Evropská ul.)",
+          "exit": "",
           "name": "Horoměřická ul., Evropská ul.",
           "description": "ul. Evropská",
           "vestibule": "Horoměřická",
@@ -132,6 +141,7 @@
         {
           "id": 3662,
           "label": "(Liberijská ul.)",
+          "exit": "",
           "name": "Horoměřická ul., ul. Liberijská",
           "description": "ul. Liberijská, Kladenská, Africká (rampa)",
           "vestibule": "Horoměřická",
@@ -145,6 +155,7 @@
         {
           "id": 3816,
           "label": "(TRAM Červený Vrch)",
+          "exit": "",
           "name": "Horoměřická ul., TRAM Červený Vrch",
           "description": "TRAM sm. Č. Vrch, Voz. Vokovice, Divoká Šárka",
           "vestibule": "Horoměřická",
@@ -158,6 +169,7 @@
         {
           "id": 3664,
           "label": "(TRAM Dejvice)",
+          "exit": "",
           "name": "Horoměřická ul., TRAM Dejvice",
           "description": "TRAM sm. Dejvice, Letná, Smíchov, centrum",
           "vestibule": "Horoměřická",
@@ -171,8 +183,9 @@
         {
           "id": 3850,
           "label": "(Arabská ul.)",
+          "exit": "",
           "name": "Sídliště Červený Vrch, Arabská ul. Výtah",
-          "description": "ul. Evropska, ul. Arabská (výtah z nást.)",
+          "description": "ul. Evropská, ul. Arabská (výtah z nást.)",
           "vestibule": "Sídliště Červený Vrch",
           "lines": "A",
           "elevator": 1,
@@ -184,8 +197,9 @@
         {
           "id": 3667,
           "label": "(Arabská ul.)",
+          "exit": "",
           "name": "Sídliště Červený Vrch, Arabská ul.",
-          "description": "ul. Evropska, ul. Arabská (schody)",
+          "description": "ul. Evropská, ul. Arabská (schody)",
           "vestibule": "Sídliště Červený Vrch",
           "lines": "A",
           "elevator": 0,
@@ -197,6 +211,7 @@
         {
           "id": 3817,
           "label": "(Evropská ul.)",
+          "exit": "",
           "name": "Sídliště Červený Vrch, Evropská ul.",
           "description": "ul. Evropská (výtah)",
           "vestibule": "Sídliště Červený Vrch",
@@ -210,6 +225,7 @@
         {
           "id": 3852,
           "label": "(Evropská ul.)",
+          "exit": "",
           "name": "Sídliště Červený Vrch, Evropská ul.",
           "description": "ul. Evropská (schody)",
           "vestibule": "Sídliště Červený Vrch",
@@ -223,8 +239,9 @@
         {
           "id": 3666,
           "label": "(Sídliště Červený Vrch)",
+          "exit": "",
           "name": "Sídliště Červený Vrch, Africká ul.",
-          "description": "sídl. Červený Vrch, směr u. Kladenská, Africká (výtah z nást.)",
+          "description": "sídl. Červený Vrch, směr ul. Kladenská, Africká (výtah z nást.)",
           "vestibule": "Sídliště Červený Vrch",
           "lines": "A",
           "elevator": 0,
@@ -240,47 +257,9 @@
       "name": "Budějovická",
       "entrances": [
         {
-          "id": 3768,
-          "label": "",
-          "name": "DBK",
-          "description": "DBK, podlaží -2",
-          "vestibule": "Antala Staška",
-          "lines": "C",
-          "elevator": 0,
-          "closedFrom": null,
-          "closedTo": null,
-          "lat": 50.043982,
-          "lon": 14.449314
-        },
-        {
-          "id": 3767,
-          "label": "",
-          "name": "ul. Budějovická",
-          "description": "uliční úroveň ul. Budějovická",
-          "vestibule": "Antala Staška",
-          "lines": "C",
-          "elevator": 0,
-          "closedFrom": null,
-          "closedTo": null,
-          "lat": 50.044017,
-          "lon": 14.450126
-        },
-        {
-          "id": 3534,
-          "label": "",
-          "name": "ul. Budějovická, DBK",
-          "description": "uprostřed prostranství, uliční úroveň ul. Budějovická, DBK",
-          "vestibule": "Antala Staška",
-          "lines": "C",
-          "elevator": 0,
-          "closedFrom": null,
-          "closedTo": null,
-          "lat": 50.044166,
-          "lon": 14.449139
-        },
-        {
           "id": 3827,
           "label": "(-)",
+          "exit": "",
           "name": "ul. Antala Staška, Úřad MČ Praha 4",
           "description": "ul. Budějovická, poliklinika, úřad MČ Praha 4, BUS IKEM, Kunratice, Podolská vodárna, Nemocnice Krč, Pankrác",
           "vestibule": "Antala Staška",
@@ -294,6 +273,7 @@
         {
           "id": 3591,
           "label": "(BUS Pankrác)",
+          "exit": "",
           "name": "ul. Antala Staška, BUS Zelený pruh",
           "description": "ul. A. Staška, u DBK, BUS Pankrác, Nusle, Pražského povstání, Zelený pruh",
           "vestibule": "Antala Staška",
@@ -305,8 +285,23 @@
           "lon": 14.449824
         },
         {
+          "id": 3768,
+          "label": "(DBK)",
+          "exit": "",
+          "name": "DBK",
+          "description": "DBK, podlaží -2",
+          "vestibule": "Antala Staška",
+          "lines": "C",
+          "elevator": 0,
+          "closedFrom": null,
+          "closedTo": null,
+          "lat": 50.043982,
+          "lon": 14.449314
+        },
+        {
           "id": 3592,
           "label": "(IKEM)",
+          "exit": "",
           "name": "ul. Antala Staška, Úřad MČ Praha 4",
           "description": "ul. A. Staška, u polikliniky, úřad MČ Praha 4, BUS IKEM, Kunratice, Podolská vodárna, Nemocnice Krč, Pankrác",
           "vestibule": "Antala Staška",
@@ -320,6 +315,7 @@
         {
           "id": 3769,
           "label": "(Lidl)",
+          "exit": "",
           "name": "Lidl",
           "description": "Lidl, výtah na uliční úroveň v provozní době",
           "vestibule": "Antala Staška",
@@ -331,8 +327,37 @@
           "lon": 14.449
         },
         {
+          "id": 3534,
+          "label": "(ul. Budějovická, DBK)",
+          "exit": "",
+          "name": "ul. Budějovická, DBK",
+          "description": "uprostřed prostranství, uliční úroveň ul. Budějovická, DBK",
+          "vestibule": "Antala Staška",
+          "lines": "C",
+          "elevator": 0,
+          "closedFrom": null,
+          "closedTo": null,
+          "lat": 50.044166,
+          "lon": 14.449139
+        },
+        {
+          "id": 3767,
+          "label": "(ul. Budějovická)",
+          "exit": "",
+          "name": "ul. Budějovická",
+          "description": "uliční úroveň ul. Budějovická",
+          "vestibule": "Antala Staška",
+          "lines": "C",
+          "elevator": 0,
+          "closedFrom": null,
+          "closedTo": null,
+          "lat": 50.044017,
+          "lon": 14.450126
+        },
+        {
           "id": 3590,
           "label": "(BUS Brumlovka)",
+          "exit": "",
           "name": "ul. Olbrachtova, BUS Brumlovka",
           "description": "ul. Olbrachtova, směr Brumlovka, BUS BB Centrum, Sídliště Spořilov, příměstské linky PID",
           "vestibule": "Olbrachtova",
@@ -346,6 +371,7 @@
         {
           "id": 3826,
           "label": "(BUS Dvorce)",
+          "exit": "",
           "name": "ul. Olbrachtova, BUS Dvorce",
           "description": "ul. Olbrachtova, směr Zelený pruh, BUS Dvorce, Barrandov, Braník, Smíchov",
           "vestibule": "Olbrachtova",
@@ -359,6 +385,7 @@
         {
           "id": 3598,
           "label": "(Pacovská ul.)",
+          "exit": "",
           "name": "Budějovická ul., Pacovská ul.",
           "description": "ul. Pacovská, ul. Budějovická",
           "vestibule": "Olbrachtova",
@@ -376,11 +403,26 @@
       "name": "Černý Most",
       "entrances": [
         {
+          "id": 3813,
+          "label": "E2",
+          "exit": "E2",
+          "name": "E2 Chlumecká, P+R",
+          "description": "E2 ul. Chlumecká, P+R, ul. Skorkovská, Obchodní zóna",
+          "vestibule": "",
+          "lines": "B",
+          "elevator": 1,
+          "closedFrom": null,
+          "closedTo": null,
+          "lat": 50.109168,
+          "lon": 14.577557
+        },
+        {
           "id": 3782,
           "label": "(Výtah/Lift)",
+          "exit": "",
           "name": "E1 Výtah/Lift",
           "description": "E1 výtah BUS terminal",
-          "vestibule": "",
+          "vestibule": "Černý Most",
           "lines": "B",
           "elevator": 1,
           "closedFrom": null,
@@ -391,9 +433,10 @@
         {
           "id": 3705,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 BUS Terminal",
           "description": "E1 BUS Terminal, linky PID + IKEA, Dálková doprava",
-          "vestibule": "",
+          "vestibule": "Černý Most",
           "lines": "B",
           "elevator": 0,
           "closedFrom": null,
@@ -404,9 +447,10 @@
         {
           "id": 3706,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 BUS Terminal",
           "description": "E1 BUS Terminal, linky PID + IKEA, Dálková doprava",
-          "vestibule": "",
+          "vestibule": "Černý Most",
           "lines": "B",
           "elevator": 0,
           "closedFrom": null,
@@ -417,9 +461,10 @@
         {
           "id": 3781,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 BUS Terminal",
-          "description": "E1 sídliště Černý Most, Centrum Černý Most, ul Bryksova, ul. Kučerova",
-          "vestibule": "",
+          "description": "E1 sídliště Černý Most, Centrum Černý Most, ul. Bryksova, ul. Kučerova",
+          "vestibule": "Černý Most",
           "lines": "B",
           "elevator": 0,
           "closedFrom": null,
@@ -430,9 +475,10 @@
         {
           "id": 3708,
           "label": "E2",
+          "exit": "E2",
           "name": "Příjezd BUS",
           "description": "ul. Chlumecká, nástup vpředu sm. ZL, příjezd BUS",
-          "vestibule": "",
+          "vestibule": "Černý Most",
           "lines": "B",
           "elevator": 0,
           "closedFrom": null,
@@ -443,9 +489,10 @@
         {
           "id": 3707,
           "label": "E2",
+          "exit": "E2",
           "name": "Příjezd BUS",
           "description": "ul. Chlumecká, nástup střed sm. ZL, příjezd BUS",
-          "vestibule": "",
+          "vestibule": "Černý Most",
           "lines": "B",
           "elevator": 0,
           "closedFrom": null,
@@ -456,28 +503,16 @@
         {
           "id": 3709,
           "label": "E2",
+          "exit": "E2",
           "name": "Příjezd BUS",
           "description": "ul. Chlumecká, nástup vzadu sm. ZL, BUS invalidní",
-          "vestibule": "",
+          "vestibule": "Černý Most",
           "lines": "B",
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.109165,
           "lon": 14.577532
-        },
-        {
-          "id": 3813,
-          "label": "E2",
-          "name": "E2 Chlumecká, P+R",
-          "description": "E2 ul. Chlumecká, P+R, ul Skorkovská, Obchodní zóna",
-          "vestibule": "",
-          "lines": "B",
-          "elevator": 1,
-          "closedFrom": null,
-          "closedTo": null,
-          "lat": 50.109168,
-          "lon": 14.577557
         }
       ]
     },
@@ -488,6 +523,7 @@
         {
           "id": 3636,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Ocelářská, O2 Arena, OC Galerie Harfa, BUS Terminal",
           "description": "E1 O2 Arena, BUS sm. Střížkov, Prosek, Klíčov, Vinoř, Brandýs n. L.-St. B., Ďáblice, PID sm. Brandýs n. L., Vysočanská, Letňany",
           "vestibule": "Českomoravská",
@@ -501,6 +537,7 @@
         {
           "id": 3634,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 ul. Sokolovská, Finanční úřad",
           "description": "E2 ul. Drahobejlova, FÚ pro Prahu 3, 9, poliklinika Vysočany",
           "vestibule": "Českomoravská",
@@ -514,6 +551,7 @@
         {
           "id": 3635,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 ul. Drahobejlova, Sokolovská, TRAM",
           "description": "E3 ul. Drahobejlova, ul. U skládky, poliklinika Vysočany, TRAM v Sokolovské ul.",
           "vestibule": "Českomoravská",
@@ -533,6 +571,7 @@
         {
           "id": 3565,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 ul. Šolínova",
           "description": "E2 Šolínova ul., ČVUT, BUS sm. Ruzyně, BUS směr Stadion Strahov",
           "vestibule": "Šolínova",
@@ -546,6 +585,7 @@
         {
           "id": 3566,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 ul. Evropská, TRAM Bořislavka",
           "description": "E3 TRAM z centra, sm. Divoká Šárka",
           "vestibule": "Šolínova",
@@ -559,6 +599,7 @@
         {
           "id": 3567,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 ul. Evropská, TRAM Smíchov",
           "description": "E4 TRAM do centra, sm. Vítězné nám.",
           "vestibule": "Šolínova",
@@ -572,6 +613,7 @@
         {
           "id": 3563,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 ul. Banskobystrická",
           "description": "E5 2x výtah ul. Banskobystrická, Evropská do centra (nástupiště - vestibul Vítězné nám.)",
           "vestibule": "Šolínova",
@@ -585,6 +627,7 @@
         {
           "id": 3564,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 ul. Evropská, Banskobystrická",
           "description": "E5 Evropská ul. do centra, hotel Diplomat",
           "vestibule": "Šolínova",
@@ -598,6 +641,7 @@
         {
           "id": 3569,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 Park Vítězství",
           "description": "E1 výstup z podchodu mezi vestibuly sm. ul. Evropská, TRAM ZC, DC (přechod 200 m), TAXI v ul. Šolínova, BUS směr Roztoky",
           "vestibule": "Vítězné náměstí",
@@ -611,6 +655,7 @@
         {
           "id": 3568,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 Výtah, Park Vítězství",
           "description": "E1 2x výtah ul. Evropská, TRAM ZC, DC (přechod 200 m), TAXI v ul. Šolínova, BUS směr Roztoky",
           "vestibule": "Vítězné náměstí",
@@ -624,6 +669,7 @@
         {
           "id": 3836,
           "label": "E6",
+          "exit": "E6",
           "name": "E6 Vítězné náměstí, TRAM",
           "description": "E6 Vítězné náměstí, hotel DAP, TRAM, BUS zast. Kafkova",
           "vestibule": "Vítězné náměstí",
@@ -637,6 +683,7 @@
         {
           "id": 3570,
           "label": "E7",
+          "exit": "E7",
           "name": "E7 Jugosl. partyzánů, BUS",
           "description": "E7 park před ČVUT, sm. ul. Jug. partyzánů, BUS směr Suchdol, PID",
           "vestibule": "Vítězné náměstí",
@@ -656,9 +703,10 @@
         {
           "id": 3806,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Černokostelecká",
           "description": "E1 TRAM, BUS, PID, Černokostelecká ul., parkoviště P+R, předprodej kuponů",
-          "vestibule": "",
+          "vestibule": "Depo Hostivař",
           "lines": "A",
           "elevator": 0,
           "closedFrom": null,
@@ -675,6 +723,7 @@
         {
           "id": 3800,
           "label": "(Obchodní centrum)",
+          "exit": "",
           "name": "OC Atrium Flora",
           "description": "OC Atrium, podlaží 1",
           "vestibule": "Flora",
@@ -688,6 +737,7 @@
         {
           "id": 3527,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 BUS Vysočany, Prosek",
           "description": "E1 Jičínská ul., BUS sm. Žižkov, Florenc, Vysočany, Prosek, Olšanské náměstí, přes ulici BUS sm. Vršovice, Spořilov",
           "vestibule": "Flora",
@@ -701,6 +751,7 @@
         {
           "id": 3531,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 ul. Jičínská, Slezská",
           "description": "E2 Jičínská ul.",
           "vestibule": "Flora",
@@ -714,6 +765,7 @@
         {
           "id": 3797,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 ul. Vinohradská, Chrudimská",
           "description": "E3 Vinohradská ul., Chrudimská ul.",
           "vestibule": "Flora",
@@ -727,6 +779,7 @@
         {
           "id": 3530,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 TRAM Žižkov, Ohrada",
           "description": "E4 TRAM sm. Želivského, Strašnice, Palmovka, Ohrada, Kobylisy, Vysočany",
           "vestibule": "Flora",
@@ -740,6 +793,7 @@
         {
           "id": 3529,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 TRAM centrum, Muzeum",
           "description": "E5 TRAM sm. Nám. Míru, Nusle, Karlovo náměstí, Anděl, Motol, Řepy",
           "vestibule": "Flora",
@@ -753,6 +807,7 @@
         {
           "id": 3528,
           "label": "E6",
+          "exit": "E6",
           "name": "E6 ul. Vinohradská, Olšanské hřbitovy",
           "description": "E6 Vinohradská ul., Olšanské hřbitovy",
           "vestibule": "Flora",
@@ -772,8 +827,9 @@
         {
           "id": 3606,
           "label": "E1 (B)",
+          "exit": "E1",
           "name": "E1 trasa B, ul. Sokolovská, Ke Štvanici",
-          "description": "E1 (B) ul. Sokolovská, Ke Štvanici, TRAM centrum, Karlín, BUS Žižkov, Staroměstká",
+          "description": "E1 (B) ul. Sokolovská, Ke Štvanici, TRAM centrum, Karlín, BUS Žižkov, Staroměstská",
           "vestibule": "Florenc 'B'",
           "lines": "B",
           "elevator": 0,
@@ -785,6 +841,7 @@
         {
           "id": 3607,
           "label": "E2 (B)",
+          "exit": "E2",
           "name": "E2 výtah trasa B, ul. Na Florenci",
           "description": "E2 (B) výtah v ul. Na Florenci",
           "vestibule": "Florenc 'B'",
@@ -798,6 +855,7 @@
         {
           "id": 3787,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 BUS Terminál Florenc",
           "description": "E2 BUS Terminál Florenc, NOVÁ ODBAVOVACÍ HALA 1",
           "vestibule": "Florenc 'C' - Křižíkova",
@@ -811,8 +869,9 @@
         {
           "id": 3615,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 ul. Křižíkova, Hudební divadlo Karlín",
-          "description": "E3 BUS Terminlá FlorenC, HALA 2 KŘIŽÍKOVA",
+          "description": "E3 BUS Terminál Florenc, HALA 2 KŘIŽÍKOVA",
           "vestibule": "Florenc 'C' - Křižíkova",
           "lines": "B,C",
           "elevator": 0,
@@ -824,6 +883,7 @@
         {
           "id": 3609,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 ul. Křižíkova, BUS Staroměstská",
           "description": "E4 ul. Křižíkova, BUS Staroměstská, Nem. Na Františku",
           "vestibule": "Florenc 'C' - Křižíkova",
@@ -837,8 +897,9 @@
         {
           "id": 3753,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 ul. Ke Štvanici, Těšnov",
-          "description": "E5 ul. Ke Štvanici, Těšnov, Muzeum hl. m. Prahy, BUS, Žižkov, Malašice, Flora, Ohrada, Vinohrady",
+          "description": "E5 ul. Ke Štvanici, Těšnov, Muzeum hl. m. Prahy, BUS, Žižkov, Malešice, Flora, Ohrada, Vinohrady",
           "vestibule": "Florenc 'C' - Křižíkova",
           "lines": "B,C",
           "elevator": 1,
@@ -850,6 +911,7 @@
         {
           "id": 3608,
           "label": "E6",
+          "exit": "E6",
           "name": "E6 ul. Na Florenci, ul. Na Poříčí",
           "description": "E6 ul. Na Florenci, ul. Na Poříčí, BUS Vinohrady, Vršovice, Masarykovo nádr.",
           "vestibule": "Florenc 'C' - Křižíkova",
@@ -863,8 +925,9 @@
         {
           "id": 3613,
           "label": "E1 (C)",
+          "exit": "E1",
           "name": "E1 trasa C, ul. Sokolovská, Na Poříčí",
-          "description": "E1 (C) ul. Sokolovská, Na Poříčí, TRAM Karlín, Palmovka, centrum, Nám. Republiky, Staroměstká",
+          "description": "E1 (C) ul. Sokolovská, Na Poříčí, TRAM Karlín, Palmovka, centrum, Nám. Republiky, Staroměstská",
           "vestibule": "Florenc 'C' - Těšnov",
           "lines": "C",
           "elevator": 0,
@@ -882,8 +945,9 @@
         {
           "id": 3835,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Arkalycká",
-          "description": "E1 ul. Arkalická, Mendelova, Hlavatého, Bajkonurská, nám. Kosmonautů, BUS Petrovice, Hostivař, Horní měcholupy, Dubeč, Uhříněves, Černý Most",
+          "description": "E1 ul. Arkalycká, Mendelova, Hlavatého, Bajkonurská, nám. Kosmonautů, BUS Petrovice, Hostivař, Horní Měcholupy, Dubeč, Uhříněves, Černý Most",
           "vestibule": "Opatovská",
           "lines": "C",
           "elevator": 1,
@@ -895,6 +959,7 @@
         {
           "id": 3770,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Kupeckého",
           "description": "E1 ul. Kupeckého, BUS Vršovice, Žižkov, Metodějova, Spořilov, Příměstské linky PID",
           "vestibule": "Opatovská",
@@ -908,6 +973,7 @@
         {
           "id": 3698,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 BUS Terminal",
           "description": "E2 směr výjezd z BUS terminálu, BUS Modrá škola, Chodov, Uhříněves, Modřany, Zbraslav, příměstské linky PID",
           "vestibule": "Terminál BUS",
@@ -921,6 +987,7 @@
         {
           "id": 3699,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 ul. Opatovská",
           "description": "E3 směr proti vjezdu do BUS terminálu, BUS Opatov, Bohdalec, Vršovice, Želivského, Flora, Žižkov, Prosek, Vysočany",
           "vestibule": "Terminál BUS",
@@ -940,6 +1007,7 @@
         {
           "id": 3860,
           "label": "(-)",
+          "exit": "",
           "name": "vstup směr Letňany",
           "description": "(-) vstup jih směr Letňany",
           "vestibule": "Praha hl. n.",
@@ -953,6 +1021,7 @@
         {
           "id": 3670,
           "label": "(-)",
+          "exit": "",
           "name": "vstup směr Háje",
           "description": "(-) vstup jih směr Háje",
           "vestibule": "Praha hl. n.",
@@ -966,6 +1035,7 @@
         {
           "id": 3855,
           "label": "(-)",
+          "exit": "",
           "name": "vstup směr Letňany",
           "description": "vstup sever směr Letňany",
           "vestibule": "Praha hl. n.",
@@ -979,6 +1049,7 @@
         {
           "id": 3854,
           "label": "(-)",
+          "exit": "",
           "name": "vstup směr Háje",
           "description": "vstup sever směr Háje",
           "vestibule": "Praha hl. n.",
@@ -992,6 +1063,7 @@
         {
           "id": 3856,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 výtah",
           "description": "E1 výtah směr Háje",
           "vestibule": "Praha hl. n.",
@@ -1005,6 +1077,7 @@
         {
           "id": 3764,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 výtah",
           "description": "E1 výtah směr Háje",
           "vestibule": "Praha hl. n.",
@@ -1018,6 +1091,7 @@
         {
           "id": 3858,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 směr TRAM Hlavní nádraží",
           "description": "E2 výstup sever ze směru Háje",
           "vestibule": "Praha hl. n.",
@@ -1031,6 +1105,7 @@
         {
           "id": 3857,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 směr TRAM Hlavní nádraží",
           "description": "E2 výstup sever ze směru Letňany",
           "vestibule": "Praha hl. n.",
@@ -1044,6 +1119,7 @@
         {
           "id": 3763,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 směr Václavské náměstí",
           "description": "E3 výstup jih ze směru Háje",
           "vestibule": "Praha hl. n.",
@@ -1057,6 +1133,7 @@
         {
           "id": 3859,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 směr Václavské náměstí",
           "description": "E3 výstup jih ze směru Letňany",
           "vestibule": "Praha hl. n.",
@@ -1076,6 +1153,7 @@
         {
           "id": 3533,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 BUS Třeboradice",
           "description": "E1 rampa, ul. Poděbradská, BUS sm. Letňany, Třeboradice",
           "vestibule": "Hloubětín",
@@ -1089,6 +1167,7 @@
         {
           "id": 3646,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Poděbradská",
           "description": "E1, schody, ul. Poděbradská",
           "vestibule": "Hloubětín",
@@ -1102,6 +1181,7 @@
         {
           "id": 3647,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 ul. Poděbradská",
           "description": "E2 TRAM sm. Palmovka, Želivského, Vltavská, Letná, Vinohrady, Anděl",
           "vestibule": "Hloubětín",
@@ -1115,6 +1195,7 @@
         {
           "id": 3648,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 ul. Poděbradská",
           "description": "E3 TRAM sm. Sídliště Hloubětín, Lehovec",
           "vestibule": "Hloubětín",
@@ -1128,6 +1209,7 @@
         {
           "id": 3649,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 sídliště Hloubětín",
           "description": "E4 BUS sm. Lehovec, Satalice, Kyje, Hostavice, Jahodnice, Černý Most",
           "vestibule": "Hloubětín",
@@ -1141,6 +1223,7 @@
         {
           "id": 3669,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 sídliště Hloubětín",
           "description": "E4 BUS sm. Lehovec (rampa), Satalice, Kyje, Hostavice, Jahodnice, Černý Most",
           "vestibule": "Hloubětín",
@@ -1154,6 +1237,7 @@
         {
           "id": 3532,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 Mochovská ul.",
           "description": "E5 ul. Mochovská, obch. centrum",
           "vestibule": "Hloubětín",
@@ -1173,6 +1257,7 @@
         {
           "id": 3755,
           "label": "(Dálková doprava)",
+          "exit": "",
           "name": "BUS, Dálková doprava",
           "description": "ul. M. Horákové, BUS z centra",
           "vestibule": "Hradčanská",
@@ -1186,6 +1271,7 @@
         {
           "id": 3756,
           "label": "(Letná)",
+          "exit": "",
           "name": "ul. Milady Horákové",
           "description": "ul. M. Horákové, sm. žel. přejezd",
           "vestibule": "Hradčanská",
@@ -1199,6 +1285,7 @@
         {
           "id": 3758,
           "label": "(Praha-Dejvice)",
+          "exit": "",
           "name": "Praha-Dejvice, BUS Hanspaulka",
           "description": "ul. Dejvická",
           "vestibule": "Hradčanská",
@@ -1212,6 +1299,7 @@
         {
           "id": 3810,
           "label": "(Pražský hrad)",
+          "exit": "",
           "name": "Pražský hrad",
           "description": "ul. M. Horákové, sm. ul. Pod baštami",
           "vestibule": "Hradčanská",
@@ -1225,6 +1313,7 @@
         {
           "id": 3799,
           "label": "(TRAM Holešovice)",
+          "exit": "",
           "name": "TRAM Holešovice, centrum, Letná",
           "description": "ul. M. Horákové, TRAM směr Špejchar, Malostranská",
           "vestibule": "Hradčanská",
@@ -1238,6 +1327,7 @@
         {
           "id": 3754,
           "label": "(TRAM Petřiny)",
+          "exit": "",
           "name": "TRAM Petřiny, Střešovice, Břevnov",
           "description": "ul. M. Horákové, TRAM směr Dejvická, Petřiny",
           "vestibule": "Hradčanská",
@@ -1251,6 +1341,7 @@
         {
           "id": 3678,
           "label": "(ul. Badeniho)",
+          "exit": "",
           "name": "ul. Badeniho",
           "description": "ul. M. Horákové, sm. ul. K Brusce, BUS sm. centrum",
           "vestibule": "Hradčanská",
@@ -1264,6 +1355,7 @@
         {
           "id": 3757,
           "label": "(Výtah/Lift)",
+          "exit": "",
           "name": "výtah do podchodu",
           "description": "výtah, ul. M. Horákové",
           "vestibule": "Hradčanská",
@@ -1283,6 +1375,7 @@
         {
           "id": 3589,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 Poliklinika Lípa, BUS",
           "description": "E1 sm. MÚ P13, sídl. NB, poliklinika LÍPA, OC, Petržílkova ul.",
           "vestibule": "Hůrka",
@@ -1296,6 +1389,7 @@
         {
           "id": 3587,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 Sluneční nám., Petržílkova ul.",
           "description": "E2 sm. Sluneční nám., Petržílkova ul., BUS náhradní doprava",
           "vestibule": "Hůrka",
@@ -1309,6 +1403,7 @@
         {
           "id": 3588,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 Sluneční nám.",
           "description": "E3 sm. ul. V Hůrkách, park",
           "vestibule": "Hůrka",
@@ -1328,6 +1423,7 @@
         {
           "id": 3771,
           "label": "(Obchodní centrum)",
+          "exit": "",
           "name": "OC Westfield Chodov",
           "description": "Centrum Chodov západ, podlaží -1",
           "vestibule": "Chodov",
@@ -1341,6 +1437,7 @@
         {
           "id": 3772,
           "label": "(Obchodní centrum)",
+          "exit": "",
           "name": "OC Westfield Chodov",
           "description": "Centrum Chodov východ, podlaží -1",
           "vestibule": "Chodov",
@@ -1354,6 +1451,7 @@
         {
           "id": 3838,
           "label": "(P+R)",
+          "exit": "",
           "name": "Parkoviště P+R",
           "description": "P+R Chodov, podlaží -1",
           "vestibule": "Chodov",
@@ -1367,6 +1465,7 @@
         {
           "id": 3537,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 Výtah/Lift",
           "description": "E1 2x výtah - sídliště, poliklinika, KC Zahrada, obchody, BUS směr Koleje JM, Písnice, Libuš, Lhotka, Braník, Smíchovské nádraží",
           "vestibule": "Chodov",
@@ -1380,8 +1479,9 @@
         {
           "id": 3832,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Roztylská, Hráského",
-          "description": "E1 ul. Ryztylská, Hráského, Kunratický les, BUS na Jelenách, Koleje Jižní Město",
+          "description": "E1 ul. Roztylská, Hráského, Kunratický les, BUS na Jelenách, Koleje Jižní Město",
           "vestibule": "Chodov",
           "lines": "C",
           "elevator": 0,
@@ -1393,6 +1493,7 @@
         {
           "id": 3536,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 ul. Roztylská",
           "description": "E2 ul. Roztylská, V Parku, Ryšavého, Kaplanova, Pod Chodovem, BUS Roztyly, Spořilov, Bohdalec, U Kunratického lesa, Volha, Městský archiv",
           "vestibule": "Chodov",
@@ -1406,6 +1507,7 @@
         {
           "id": 3535,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 Výtah/Lift",
           "description": "E2 2x výtah - BUS směr Roztyly, Bohdalec, Vršovice, Náměstí Míru, Florenc, Malešice, Prosek, Bohnice",
           "vestibule": "Chodov",
@@ -1419,6 +1521,7 @@
         {
           "id": 3786,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 ulice K Dubu",
           "description": "E3 směr přechod nad dálnicí, Starochodovská ul., Chodovská tvrz",
           "vestibule": "Chodov",
@@ -1438,6 +1541,7 @@
         {
           "id": 3680,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Lublaňská, Tylovo nám.",
           "description": "E1 ul. Lublaňská, Tylovo nám., Nástupiště TRAM směr nám. Míru, Vršovice, Strašnice, Flora, Palmovka, Nusle",
           "vestibule": "I. P. Pavlova",
@@ -1451,6 +1555,7 @@
         {
           "id": 3681,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 ul. Jugoslávská, TRAM Náměstí Míru",
           "description": "E2 ul. Jugoslávská, Tylovo nám., Nástupiště TRAM směr nám. Míru, Vršovice, Strašnice, Flora, Palmovka, Nusle",
           "vestibule": "I. P. Pavlova",
@@ -1464,6 +1569,7 @@
         {
           "id": 3682,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 Nám. I. P. Pavlova, TRAM Karlovo nám.",
           "description": "E3 Nám. I. P. Pavlova, ul. Bělehradská, Legerova, Vocelova, Mikovcova, Nástupiště TRAM směr Karlovo nám., Anděl, Řepy, Újezd, Národní divadlo, Václavské nám., TRAM v ul. Bělehradská",
           "vestibule": "I. P. Pavlova",
@@ -1477,6 +1583,7 @@
         {
           "id": 3679,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 ul. Ječná, ul. Sokolská",
           "description": "E4 ul. Ječná, Sokolská, Centrální předprodej MHD - Na Bojišti 5, BUS Ke Karlovu, Apolinářská, H VFN",
           "vestibule": "I. P. Pavlova",
@@ -1490,6 +1597,7 @@
         {
           "id": 3760,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 ul. Legerova, ul. Rumunská",
           "description": "E5 Osobní výtah do ulice Legerovy, ul. Ječná, ul. Jugoslávská, Nám. I. P. Pavlova, ul. Rumunská",
           "vestibule": "Výtah",
@@ -1509,6 +1617,7 @@
         {
           "id": 3595,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Sokolovská",
           "description": "E1 ul. Sokolovská, sídliště Invalidovna, TRAM centrum, Florenc, Palmovka, Kobylisy",
           "vestibule": "Invalidovna",
@@ -1528,7 +1637,8 @@
         {
           "id": 3861,
           "label": "E1",
-          "name": "E1",
+          "exit": "E1",
+          "name": "E1 ul. U Kříže, BUS",
           "description": "E1 k podchodu BUS, ul. U Kříže",
           "vestibule": "Jinonice",
           "lines": "B",
@@ -1541,7 +1651,8 @@
         {
           "id": 3829,
           "label": "E2",
-          "name": "E2",
+          "exit": "E2",
+          "name": "E2 BUS, Radlická ul.",
           "description": "E2 schody BUS sm. Dejvická, Strahov, Košíře, Malvazinky, Radlická ul.",
           "vestibule": "Jinonice",
           "lines": "B",
@@ -1560,6 +1671,7 @@
         {
           "id": 3683,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 nám. Jiřího z Poděbrad, ul. Slavíkova",
           "description": "E1 nám. Jiřího z Poděbrad, ul. Slavíkova, Kubelíkova, Žižkovská televizní věž",
           "vestibule": "Jiřího z Poděbrad",
@@ -1573,6 +1685,7 @@
         {
           "id": 3685,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 ul. Vinohradská, Mánesova",
           "description": "E2 ul. Vinohradská, Mánesova, Třebízského, Riegrovy sady",
           "vestibule": "Jiřího z Poděbrad",
@@ -1586,8 +1699,9 @@
         {
           "id": 3686,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 sady Svatopluka Čecha, ul. Šumavská",
-          "description": "E3 sady Svatopluka Čecha, ul. Šumavská, TRAM Flora, Želivského Žižkov, Strašnice",
+          "description": "E3 sady Svatopluka Čecha, ul. Šumavská, TRAM Flora, Želivského, Žižkov, Strašnice",
           "vestibule": "Jiřího z Poděbrad",
           "lines": "A",
           "elevator": 0,
@@ -1599,6 +1713,7 @@
         {
           "id": 3794,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 ul. Vinohradská, Slezská",
           "description": "E4 ul. Vinohradská, Slezská, Korunní, Vinohradská vodárna",
           "vestibule": "Jiřího z Poděbrad",
@@ -1612,8 +1727,9 @@
         {
           "id": 3684,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 nám. Jiřího z Poděbrad, ul. Vinohradská",
-          "description": "E5 nám. Jiřího z Poděbrad, ul. Vinohradská, TRAM Muzeum, I. P. Pavlova, Musle, Spořilov, Vršovice",
+          "description": "E5 nám. Jiřího z Poděbrad, ul. Vinohradská, TRAM Muzeum, I. P. Pavlova, Nusle, Spořilov, Vršovice",
           "vestibule": "Jiřího z Poděbrad",
           "lines": "A",
           "elevator": 0,
@@ -1625,8 +1741,9 @@
         {
           "id": 3853,
           "label": "E6",
+          "exit": "E6",
           "name": "E6 Výtah/Lift",
-          "description": "E6 nám. Jiřího z Poděbrad, ul. Vinohradská, TRAM Muzeum, I. P. Pavlova, Musle, Spořilov, Vršovice",
+          "description": "E6 nám. Jiřího z Poděbrad, ul. Vinohradská, TRAM Muzeum, I. P. Pavlova, Nusle, Spořilov, Vršovice",
           "vestibule": "Výtah",
           "lines": "A",
           "elevator": 1,
@@ -1644,6 +1761,7 @@
         {
           "id": 3847,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 Michelská ul., BUS Novodvorská",
           "description": "E1 Michelská ul., nádraží Kačerov, BUS směr Krč, IKEM, Braník, Písnice, Libuš, Lhotka, podchodem směr Spořilov, Nusle, Vršovice",
           "vestibule": "Kačerov",
@@ -1657,6 +1775,7 @@
         {
           "id": 3811,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 BUS Michle, Vršovice, VLAK",
           "description": "E2 Michelská ul., nádraží Kačerov, BUS směr Krč, IKEM, Braník, Písnice, Libuš, Lhotka, podchodem směr Spořilov, Nusle, Vršovice",
           "vestibule": "Kačerov",
@@ -1670,6 +1789,7 @@
         {
           "id": 3846,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 ul. Budějovická",
           "description": "E3 Michelská ul., nádraží Kačerov, BUS směr Krč, IKEM, Braník, Písnice, Libuš, Lhotka, podchodem směr Spořilov, Nusle, Vršovice",
           "vestibule": "Kačerov",
@@ -1689,6 +1809,7 @@
         {
           "id": 3691,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Vyšehradská, Na Moráni",
           "description": "E1 směr ul. Na Moráni, BUS Strahov, H VFN Apolinářská",
           "vestibule": "Karlovo náměstí",
@@ -1702,6 +1823,7 @@
         {
           "id": 3690,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 Karlovo nám., TRAM Václavské nám",
           "description": "E2 Karlovo nám., park, výstup směr VFN",
           "vestibule": "Karlovo náměstí",
@@ -1715,6 +1837,7 @@
         {
           "id": 3812,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 Karlovo nám., ul. Ječná",
           "description": "E3 Karlovo nám., park, výstup směr Novoměstská Radnice",
           "vestibule": "Karlovo náměstí",
@@ -1728,6 +1851,7 @@
         {
           "id": 3694,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 ul. Spálená",
           "description": "E4 Resslova x Spálená",
           "vestibule": "Karlovo náměstí",
@@ -1741,6 +1865,7 @@
         {
           "id": 3692,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 ul. Resslova",
           "description": "E5 ul. Resslova, směr Jiráskovo náměstí, Tančící dům",
           "vestibule": "Karlovo náměstí",
@@ -1754,6 +1879,7 @@
         {
           "id": 3689,
           "label": "E6",
+          "exit": "E6",
           "name": "E6 ul. Gorazdova",
           "description": "E6 ul. Gorazdova, Trojanova, Resslova, Jiráskovo n., Tančící dům",
           "vestibule": "Palackého náměstí",
@@ -1767,8 +1893,9 @@
         {
           "id": 3693,
           "label": "E7",
+          "exit": "E7",
           "name": "E7 ul. Na Moráni",
-          "description": "E7 Palackého nám., TRAM Anděl, Smíchov, Výtoň, Braník, Modřany, BUS Arbesovo n. Strahov",
+          "description": "E7 Palackého nám., TRAM Anděl, Smíchov, Výtoň, Braník, Modřany, BUS Arbesovo n., Strahov",
           "vestibule": "Palackého náměstí",
           "lines": "B",
           "elevator": 0,
@@ -1780,6 +1907,7 @@
         {
           "id": 3688,
           "label": "E8",
+          "exit": "E8",
           "name": "E8 Palackého náměstí",
           "description": "E8 Rašínovo náb., Zítkovy sady, Palackého nám., Palackého most, TRAM Národní divadlo, Staroměstská, Nusle, Václavské nám., I. P. Pavlova",
           "vestibule": "Palackého náměstí",
@@ -1793,6 +1921,7 @@
         {
           "id": 3687,
           "label": "E9",
+          "exit": "E9",
           "name": "E9 Zítkovy sady",
           "description": "E9 Zítkovy sady, nám. Pod Emauzy, ul. Podskalská, ul. Pod Slovany",
           "vestibule": "Palackého náměstí",
@@ -1806,6 +1935,7 @@
         {
           "id": 3839,
           "label": "E10",
+          "exit": "E10",
           "name": "E10 Výtah/Lift",
           "description": "E10 Výtah ulice Václavská, Trojanova, BUS VFN, Apolinářská, Kateřinská, I. P. Pavlova",
           "vestibule": "Výtah",
@@ -1825,6 +1955,7 @@
         {
           "id": 3601,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Pod Sídlištěm",
           "description": "E1 Kobyliské nám., BUS PID, ul. Pod Sídlištěm",
           "vestibule": "Kobyliské náměstí",
@@ -1838,6 +1969,7 @@
         {
           "id": 3602,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 Kobyliské náměstí",
           "description": "E2 Kobyliské nám., Čimická ul., Horňátecká ul.",
           "vestibule": "Kobyliské náměstí",
@@ -1851,6 +1983,7 @@
         {
           "id": 3603,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 Kobyliské náměstí",
           "description": "E3 ul. Uzavřená, směr Trojská ul., BUS noční, ul. Nad Šutkou, Salesiánské centrum, PSSZ",
           "vestibule": "Kobyliské náměstí",
@@ -1864,6 +1997,7 @@
         {
           "id": 3604,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 ul. Nad Šutkou",
           "description": "E4 Kobyliské nám., ul. Nad Šutkou, BUS noční",
           "vestibule": "Kobyliské náměstí",
@@ -1877,6 +2011,7 @@
         {
           "id": 3605,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 Kobyliské náměstí",
           "description": "E5 Kobyliské nám., výtah, ul. Pod Sídlištěm",
           "vestibule": "Kobyliské náměstí",
@@ -1890,6 +2025,7 @@
         {
           "id": 3599,
           "label": "E6",
+          "exit": "E6",
           "name": "E6 ul. Klapkova",
           "description": "E6 Klapkova ul., kostel U žebříku, obchodní vybavenost, TRAM sm. Ládví, Palmovka, Trojská, Kobylisy",
           "vestibule": "Střelničná",
@@ -1903,6 +2039,7 @@
         {
           "id": 3828,
           "label": "E7",
+          "exit": "E7",
           "name": "E7 ul. Pod Sídlištěm",
           "description": "E7 BUS sm. Ládví, Prosek, Šimůnkova, Vysočanská, Hostivař, ul. Pod Sídlištěm",
           "vestibule": "Střelničná",
@@ -1916,6 +2053,7 @@
         {
           "id": 3596,
           "label": "E8",
+          "exit": "E8",
           "name": "E8 Katastrální úřad",
           "description": "E8 Katastrál. úřad, ul. Pod Sídlištěm, BUS sm. Bohnice, Čimice, Poliklinika Mazurská, Dolní Chabry, Odolena Voda",
           "vestibule": "Střelničná",
@@ -1929,6 +2067,7 @@
         {
           "id": 3597,
           "label": "E8",
+          "exit": "E8",
           "name": "E8 ul. Klapkova",
           "description": "E8 Klapkova ul., TRAM sm. Voz. Kobylisy, zast. Střelničná, Střelničná ul.",
           "vestibule": "Střelničná",
@@ -1942,6 +2081,7 @@
         {
           "id": 3600,
           "label": "E9",
+          "exit": "E9",
           "name": "E9 Výtah/Lift",
           "description": "E9 Výtah k BUS sm. Ládví, Prosek, Šimůnkova, Vysočanská, Hostivař, ul. Pod Sídlištěm",
           "vestibule": "Výtah",
@@ -1961,6 +2101,7 @@
         {
           "id": 3538,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Kolbenova",
           "description": "E1 ul. Kolbenova, TRAM sm. Lehovec, Palmovka",
           "vestibule": "Kolbenova",
@@ -1980,6 +2121,7 @@
         {
           "id": 3780,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Křižíkova, Thámova",
           "description": "E1 ul. Křižíkova, Thámova, FORUM KARLÍN",
           "vestibule": "Křižíkova",
@@ -1993,6 +2135,7 @@
         {
           "id": 3620,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 ul. Sokolovská, Rohanské nábřeží",
           "description": "E2 ul. Sokolovská, Rohanské nábřeží, TRAM Karlínské náměstí, centrum, Florenc, Václavské náměstí",
           "vestibule": "Křižíkova",
@@ -2006,6 +2149,7 @@
         {
           "id": 3619,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 ul. Sokolovská, Karlínské náměstí",
           "description": "E3 ul. Sokolovská, Karlínské náměstí, TRAM Urxova, Palmovka, Hloubětín, Bulovka, Kobylisy",
           "vestibule": "Křižíkova",
@@ -2025,6 +2169,7 @@
         {
           "id": 3543,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Střelničná, BUS Ďáblice, Prosek",
           "description": "E1 Střelničná ul., BUS směr Prosek, Ďáblice, Líbeznice, Neratovice, Na Slovance, Bulovka",
           "vestibule": "Ládví",
@@ -2038,6 +2183,7 @@
         {
           "id": 3557,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 ul. Střelničná, ul. Davídkova",
           "description": "E2 Střelničná ul., P+R, Davídkova ul.",
           "vestibule": "Ládví",
@@ -2051,6 +2197,7 @@
         {
           "id": 3833,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 TRAM Štěpničná, Sídliště Ďáblice",
           "description": "E3 TRAM sm. Štěpničná, Sídliště Ďáblice",
           "vestibule": "Ládví",
@@ -2064,6 +2211,7 @@
         {
           "id": 3542,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 TRAM Kobylisy, Bulovka",
           "description": "E4 TRAM sm. Bulovka, Palmovka, Ohrada, Vinohrady, centrum, Smíchov",
           "vestibule": "Ládví",
@@ -2077,6 +2225,7 @@
         {
           "id": 3541,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 BUS Kobylisy, Bohnice",
           "description": "E5 BUS směr Bohnice, Střelničná ul.",
           "vestibule": "Ládví",
@@ -2090,6 +2239,7 @@
         {
           "id": 3540,
           "label": "E6",
+          "exit": "E6",
           "name": "E6 ul. Burešova, ul. Hlaváčova",
           "description": "E6 Prostranství před multikinem a OC, sídliště Ládví, OD Ládví, KD Ládví",
           "vestibule": "Ládví",
@@ -2103,6 +2253,7 @@
         {
           "id": 3539,
           "label": "E7",
+          "exit": "E7",
           "name": "E7 ul. Střelničná, ul. Opálkova",
           "description": "E7 Obchodní centrum, směr Střelničná ul., Opálkova ul., Kyselova ul.",
           "vestibule": "Ládví",
@@ -2116,6 +2267,7 @@
         {
           "id": 3558,
           "label": "E8",
+          "exit": "E8",
           "name": "E8 ulice Střelničná",
           "description": "E8 Výtah - BUS sm. Bohnice, TRAM, Střelničná ul., obchodní pasáž (vestibul)",
           "vestibule": "Ládví",
@@ -2135,6 +2287,7 @@
         {
           "id": 3628,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 BUS Kbely, Vinoř",
           "description": "E1 Beladova ul., směr Kbely, Vinoř, Brandýs, Letecké muzeum",
           "vestibule": "Letňany",
@@ -2148,6 +2301,7 @@
         {
           "id": 3723,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 Beladova ul.",
           "description": "E2 Beladova ul., výstup do polí",
           "vestibule": "Letňany",
@@ -2161,6 +2315,7 @@
         {
           "id": 3724,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 BUS Letňany, Čakovice",
           "description": "E3 BUS Letňany, Čakovice, Třeboradice, Miškovice, Satalice, Černý Most",
           "vestibule": "Letňany",
@@ -2174,6 +2329,7 @@
         {
           "id": 3630,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 BUS Prosek, Palmovka",
           "description": "E4 BUS směr Hloubětín, Kyje, Prosek, Českolipská, Palmovka",
           "vestibule": "Letňany",
@@ -2187,6 +2343,7 @@
         {
           "id": 3727,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 manipulační stání",
           "description": "E5 Manipulační stání BUS",
           "vestibule": "Letňany",
@@ -2200,6 +2357,7 @@
         {
           "id": 3726,
           "label": "E6",
+          "exit": "E6",
           "name": "E6 příměstské linky PID",
           "description": "E6 PID Neratovice, Kostelec n. L., Přezletice, Jenštejn, Svémyslice",
           "vestibule": "Letňany",
@@ -2213,6 +2371,7 @@
         {
           "id": 3725,
           "label": "E7",
+          "exit": "E7",
           "name": "E7 Parkoviště P+R",
           "description": "E7 Listova ul., BUS PID, vstup na P+R",
           "vestibule": "Letňany",
@@ -2226,6 +2385,7 @@
         {
           "id": 3629,
           "label": "E8",
+          "exit": "E8",
           "name": "E8 Listova ul.",
           "description": "E8 Listova ul., směr sídliště Prosek",
           "vestibule": "Letňany",
@@ -2245,6 +2405,7 @@
         {
           "id": 3728,
           "label": "(-)",
+          "exit": "",
           "name": "Parkoviště",
           "description": "Přístup z parkoviště",
           "vestibule": "Luka",
@@ -2258,6 +2419,7 @@
         {
           "id": 3849,
           "label": "(Obchodní centrum)",
+          "exit": "",
           "name": "Kettnerova ul., Obchodní centrum",
           "description": "sm. sídliště, Kettnerova ul.",
           "vestibule": "Luka",
@@ -2271,6 +2433,7 @@
         {
           "id": 3729,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 BUS Břevnov, Motol, Řepy",
           "description": "E1 BUS sm. Břevnov, Motol, Vel. / Malá Ohrada, sm. supermarket",
           "vestibule": "Luka",
@@ -2284,6 +2447,7 @@
         {
           "id": 3805,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 Kettnerova ul., Obchodní centrum",
           "description": "E2 sm. sídliště, Kettnerova ul.",
           "vestibule": "Luka",
@@ -2297,6 +2461,7 @@
         {
           "id": 3848,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 Kettnerova ul., Obchodní centrum",
           "description": "E3 sm. sídliště, Kettnerova ul.",
           "vestibule": "Luka",
@@ -2316,6 +2481,7 @@
         {
           "id": 3696,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 Obchodní centrum, Archeologická ul.",
           "description": "E1 sm. OC Lužiny, Billa, Archeologická ul.",
           "vestibule": "Lužiny",
@@ -2329,6 +2495,7 @@
         {
           "id": 3697,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 Tržiště, Zázvorkova ul.",
           "description": "E2 sm. Zázvorkova ul., tržiště",
           "vestibule": "Lužiny",
@@ -2342,6 +2509,7 @@
         {
           "id": 3695,
           "label": "(Výtah/Lift)",
+          "exit": "",
           "name": "Výtah/Lift",
           "description": "Výtah",
           "vestibule": "Výtah",
@@ -2361,8 +2529,9 @@
         {
           "id": 3739,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Klárov, Valdštejnská",
-          "description": "E1 ul. Klárov, Valdštejnská, Pražský hrad, Staré zámecké schody, Valdštejská jízdárna, TRAM Pražský hrad, Letná, Pohořelec, Újezd, Anděl, Národní divadlo, BUS Nem. pod Petřínem",
+          "description": "E1 ul. Klárov, Valdštejnská, Pražský hrad, Staré zámecké schody, Valdštejnská jízdárna, TRAM Pražský hrad, Letná, Pohořelec, Újezd, Anděl, Národní divadlo, BUS Nem. pod Petřínem",
           "vestibule": "Malostranská",
           "lines": "A",
           "elevator": 0,
@@ -2380,8 +2549,9 @@
         {
           "id": 3809,
           "label": "E2 (A)",
+          "exit": "E2",
           "name": "E2 ul. 28. října, Jungmannovo nám.",
-          "description": "E2 (A) ul. 28. října, Jungmanovo nám., ul Národní, Perlová",
+          "description": "E2 (A) ul. 28. října, Jungmannovo nám., ul. Národní, Perlová",
           "vestibule": "Můstek 'A'",
           "lines": "A,B",
           "elevator": 0,
@@ -2393,8 +2563,9 @@
         {
           "id": 3671,
           "label": "E3 (A)",
+          "exit": "E3",
           "name": "E3 ul. 28. října, Jungmannovo nám.",
-          "description": "E3 (A) ul. 28. října, Jungmanovo nám., ul Národní, Škodův palác",
+          "description": "E3 (A) ul. 28. října, Jungmannovo nám., ul. Národní, Škodův palác",
           "vestibule": "Můstek 'A'",
           "lines": "A,B",
           "elevator": 0,
@@ -2406,6 +2577,7 @@
         {
           "id": 3804,
           "label": "E4 (A)",
+          "exit": "E4",
           "name": "E4 Václavské nám., ul. Vodičkova",
           "description": "E4 (A) Václavské náměstí sm. Vodičkova",
           "vestibule": "Můstek 'A'",
@@ -2419,6 +2591,7 @@
         {
           "id": 3720,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 Václavské nám., ul. Jindřišská",
           "description": "E5 palác Koruna, Václavské nám.",
           "vestibule": "Můstek 'A'",
@@ -2432,6 +2605,7 @@
         {
           "id": 3721,
           "label": "E6",
+          "exit": "E6",
           "name": "E6 ul. Na Příkopě, Panská",
           "description": "E6 ul. Na Příkopě, sm. Panská",
           "vestibule": "Můstek 'A'",
@@ -2445,6 +2619,7 @@
         {
           "id": 3722,
           "label": "E7",
+          "exit": "E7",
           "name": "E7 ul. Na Příkopě, Havířská",
           "description": "E7 Ul. Na Příkopě, Havířská, Hybernská",
           "vestibule": "Můstek 'A'",
@@ -2458,6 +2633,7 @@
         {
           "id": 3842,
           "label": "E8",
+          "exit": "E8",
           "name": "E8 ul. Provaznická, Na Můstku",
           "description": "E8 Ul. Provaznická, Na Můstku, Rytířská ul., Stavovské divadlo",
           "vestibule": "Můstek 'A'",
@@ -2471,6 +2647,7 @@
         {
           "id": 3736,
           "label": "E8",
+          "exit": "E8",
           "name": "E8 ul. Provaznická, Na Můstku",
           "description": "E8 Ul. Provaznická, Na Můstku, Rytířská ul., Stavovské divadlo",
           "vestibule": "Můstek 'A'",
@@ -2484,8 +2661,9 @@
         {
           "id": 3581,
           "label": "E2 (B)",
+          "exit": "E2",
           "name": "E2 ul. Národní, Perlová",
-          "description": "E2 (B) ul. Národní, Perlová, Uhelný trh, ul 28. října",
+          "description": "E2 (B) ul. Národní, Perlová, Uhelný trh, ul. 28. října",
           "vestibule": "Můstek 'B'",
           "lines": "B",
           "elevator": 0,
@@ -2497,6 +2675,7 @@
         {
           "id": 3582,
           "label": "E3 (B)",
+          "exit": "E3",
           "name": "E3 ul. Národní, Spálená",
           "description": "E3 (B) ul. Národní, Na Pernštýně, Spálená, Jungmannova",
           "vestibule": "Můstek 'B'",
@@ -2510,6 +2689,7 @@
         {
           "id": 3580,
           "label": "E4 (B)",
+          "exit": "E4",
           "name": "E4 Jungmannovo nám., Václavské nám.",
           "description": "E4 (B) Jungmannovo nám., Václavské nám., Františkánská zahrada",
           "vestibule": "Můstek 'B'",
@@ -2523,6 +2703,7 @@
         {
           "id": 3579,
           "label": "E9",
+          "exit": "E9",
           "name": "E9 Václavské nám., ul. Na Příkopě, 28. října",
           "description": "E9 Václavské nám., sm. Můstek, ul. Vodičkova",
           "vestibule": "Václavské nám.",
@@ -2536,6 +2717,7 @@
         {
           "id": 3578,
           "label": "E10",
+          "exit": "E10",
           "name": "E10 ul. Vodičkova, TRAM Karlovo nám.",
           "description": "E10 Vodičkova ul., TRAM směr Lazarská",
           "vestibule": "Václavské nám.",
@@ -2549,6 +2731,7 @@
         {
           "id": 3610,
           "label": "E11",
+          "exit": "E11",
           "name": "E11 ul. Vodičkova, TRAM Masarykovo nádraží",
           "description": "E11 Vodičkova ul., TRAM sm. Hlavní nádraží",
           "vestibule": "Václavské nám.",
@@ -2562,6 +2745,7 @@
         {
           "id": 3577,
           "label": "E12",
+          "exit": "E12",
           "name": "E12 Václavské nám., ul. Štěpánská",
           "description": "E12 Václavské nám., knihkupectví Academia, sm. Vodičkova ul.",
           "vestibule": "Václavské nám.",
@@ -2575,7 +2759,8 @@
         {
           "id": 3676,
           "label": "E13",
-          "name": "E14 Václavské nám.",
+          "exit": "E13",
+          "name": "E13 Václavské nám.",
           "description": "E13 Václavské nám., levý střed (pohled na západ)",
           "vestibule": "Václavské nám.",
           "lines": "A,B",
@@ -2588,7 +2773,8 @@
         {
           "id": 3675,
           "label": "E14",
-          "name": "E13 Václavské nám.",
+          "exit": "E14",
+          "name": "E14 Václavské nám.",
           "description": "E14 Václavské nám., pravý střed (pohled na západ)",
           "vestibule": "Václavské nám.",
           "lines": "A,B",
@@ -2601,6 +2787,7 @@
         {
           "id": 3674,
           "label": "E15",
+          "exit": "E15",
           "name": "E15 Václavské nám., ul. Opletalova",
           "description": "E15 Václavské nám., Debenhams, sm. Jindřišská ul.",
           "vestibule": "Václavské nám.",
@@ -2614,6 +2801,7 @@
         {
           "id": 3673,
           "label": "E16",
+          "exit": "E16",
           "name": "E16 ul. Jindřišská, Senovážné nám.",
           "description": "E16 Jindřišská ul., sm. od Václavského nám., Debenhams",
           "vestibule": "Václavské nám.",
@@ -2627,6 +2815,7 @@
         {
           "id": 3672,
           "label": "E17",
+          "exit": "E17",
           "name": "E17 ul. Jindřišská, Panská",
           "description": "E17 ul. Jindřišská, Panská, sm. Václavské nám.",
           "vestibule": "Václavské nám.",
@@ -2640,6 +2829,7 @@
         {
           "id": 3759,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 výtah trasa A/B, Můstek",
           "description": "E1 2x výtah sm. Václavské nám.",
           "vestibule": "Výtah",
@@ -2659,6 +2849,7 @@
         {
           "id": 3744,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 Václavské nám., ul. Washingtonova",
           "description": "E1 Václavské nám., ul. Washingtonova, Wilsonova, Opletalova",
           "vestibule": "Muzeum",
@@ -2672,8 +2863,9 @@
         {
           "id": 3743,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 Václavské nám., Krakovská",
-          "description": "E2 Václavské nám. ul. Krakovská, Ve Smečkách, Vodičkova",
+          "description": "E2 Václavské nám., ul. Krakovská, Ve Smečkách, Vodičkova",
           "vestibule": "Muzeum",
           "lines": "A,C",
           "elevator": 0,
@@ -2685,6 +2877,7 @@
         {
           "id": 3742,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 Mezibranská",
           "description": "E3 ul. Mezibranská, Čelakovského sady, ul. Žitná",
           "vestibule": "Muzeum",
@@ -2698,6 +2891,7 @@
         {
           "id": 3745,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 ul. Vinohradská",
           "description": "E4 ul. Vinohradská, Legerova, Národní muzeum, TRAM Vinohrady, Nusle",
           "vestibule": "Muzeum",
@@ -2711,6 +2905,7 @@
         {
           "id": 3746,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 ul. Wilsonova, Státní opera",
           "description": "E5 ul. Wilsonova, Nová budova Národního muzea, Státní opera",
           "vestibule": "Muzeum",
@@ -2724,6 +2919,7 @@
         {
           "id": 3747,
           "label": "E7",
+          "exit": "E7",
           "name": "E7 výtah trasa A, Vinohradská ul.",
           "description": "E7 Výtah Vinohradská ul., sm. podchod Legerova, TRAM",
           "vestibule": "Výtah Muzeum 'A'",
@@ -2737,6 +2933,7 @@
         {
           "id": 3710,
           "label": "E6",
+          "exit": "E6",
           "name": "E6 výtah trasa C, Wilsonova ul.",
           "description": "E6 Výtah Wilsonova ul., BUS noční",
           "vestibule": "Výtah Muzeum 'C'",
@@ -2756,6 +2953,7 @@
         {
           "id": 3524,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Plynární, TRAM Výstaviště",
           "description": "E1 ul. Plynární, TRAM sm. Výstaviště, BUS výstup",
           "vestibule": "Plynární",
@@ -2769,6 +2967,7 @@
         {
           "id": 3525,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 TRAM Ortenovo nám.",
           "description": "E2 TRAM sm. Dělnická",
           "vestibule": "Plynární",
@@ -2782,6 +2981,7 @@
         {
           "id": 3526,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 ul. Argentinská, Jankovcova",
           "description": "E3 ul. Argentinská, Jankovcova, odjezd BUS P+R",
           "vestibule": "Plynární",
@@ -2795,6 +2995,7 @@
         {
           "id": 3522,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 ul. Vrbenského, BUS Terminal",
           "description": "E4 ul. Vrbenského, Bondyho, Jankovcova, Barikádníků",
           "vestibule": "Vlaky",
@@ -2808,6 +3009,7 @@
         {
           "id": 3523,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 Praha - Holešovice, Railway Station",
           "description": "E5 sm. podchod k nást. a hale ČD",
           "vestibule": "Vlaky",
@@ -2821,8 +3023,9 @@
         {
           "id": 3831,
           "label": "E6",
+          "exit": "E6",
           "name": "E6 ul. Partyzánská, Trojský most",
-          "description": "E6 ul. Partyzánská, trojský most, TRAM Troja, Kobylisy, Výstaviště, Strossmayerovo nám.",
+          "description": "E6 ul. Partyzánská, Trojský most, TRAM Troja, Kobylisy, Výstaviště, Strossmayerovo nám.",
           "vestibule": "Vlaky",
           "lines": "C",
           "elevator": 2,
@@ -2840,6 +3043,7 @@
         {
           "id": 3822,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 Vokovická ul., BUS Nové Vokovice",
           "description": "E1 ul. Vokovická, BUS Nové Vokovice",
           "vestibule": "Nádraží Veleslavín",
@@ -2853,6 +3057,7 @@
         {
           "id": 3821,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 Evropská ul.",
           "description": "E2 ul. Evropská",
           "vestibule": "Nádraží Veleslavín",
@@ -2866,6 +3071,7 @@
         {
           "id": 3668,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 Vozovna Vokovice, Divoká Šárka",
           "description": "E3 nástupiště B, TRAM Vozovna Vokovice, Divoká Šárka, Dědina",
           "vestibule": "Nádraží Veleslavín",
@@ -2879,6 +3085,7 @@
         {
           "id": 3819,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 ulice Evropská, ulice José Martího, Ústřední knihovna UK",
           "description": "E4 ul. Evropská, příj. BUS letiště, region (BUS terminál), Ústřední knihovna UK",
           "vestibule": "Nádraží Veleslavín",
@@ -2892,6 +3099,7 @@
         {
           "id": 3823,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 Letiště/Airport",
           "description": "E5 Letiště, nástupiště 1,2,3 Buštěhrad, Kladno, Smečno, Slaný, eSko",
           "vestibule": "Nádraží Veleslavín",
@@ -2905,6 +3113,7 @@
         {
           "id": 3818,
           "label": "E6",
+          "exit": "E6",
           "name": "E6 TRAM Dejvická, centrum",
           "description": "E6 ul. Evropská, TRAM Č. Vrch, Dejvická, centrum",
           "vestibule": "Nádraží Veleslavín",
@@ -2918,6 +3127,7 @@
         {
           "id": 3820,
           "label": "E7",
+          "exit": "E7",
           "name": "E7 TRAM Dejvická, centrum",
           "description": "E7 výtah z nástupiště, TRAM Červený Vrch, Dejvická, centrum",
           "vestibule": "Nádraží Veleslavín",
@@ -2937,6 +3147,7 @@
         {
           "id": 3654,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 Vinohradská, Slezská",
           "description": "E1 ul. Vinohradská, Slezská ul., Divadlo Na Vinohradech, Národní dům na Vinohradech, Divadlo u Hasičů",
           "vestibule": "Náměstí Míru",
@@ -2950,6 +3161,7 @@
         {
           "id": 3796,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 nám. Míru, TRAM",
           "description": "E2 Nám. Míru, TRAM I. P. Pavlova, Anděl, Vršovice, Žižkov, BUS Vršovice, Bohdalec",
           "vestibule": "Náměstí Míru",
@@ -2963,6 +3175,7 @@
         {
           "id": 3652,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 Francouzská ul., Uruguayská",
           "description": "E3 ul. Francouzská, Uruguayská, Americká, BUS Florenc",
           "vestibule": "Náměstí Míru",
@@ -2976,8 +3189,9 @@
         {
           "id": 3653,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 ul. Korunní, Šumavská",
-          "description": "E4 ul. Koruní, Šumavská, Blanická, Moravská",
+          "description": "E4 ul. Korunní, Šumavská, Blanická, Moravská",
           "vestibule": "Náměstí Míru",
           "lines": "A",
           "elevator": 0,
@@ -2995,6 +3209,7 @@
         {
           "id": 3632,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Havlíčkova, Hybernská",
           "description": "E1 TRAM Žižkova, Vinohrady, Václavské nám.",
           "vestibule": "Masarykovo nádr.",
@@ -3008,6 +3223,7 @@
         {
           "id": 3633,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 ul. Havlíčkova, Masarykovo n.",
           "description": "E2 ul. Havlíčkova, Masarykovo n., TRAM Florenc, Palmovka, Vltavská, Holešovice",
           "vestibule": "Masarykovo nádr.",
@@ -3021,6 +3237,7 @@
         {
           "id": 3631,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 ul. Na Florenci",
           "description": "E3 ul. Na Florenci sm. Florenc, zpět ul. Havlíčkova, Divadlo Archa, Florentinum",
           "vestibule": "Masarykovo nádr.",
@@ -3034,6 +3251,7 @@
         {
           "id": 3793,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 ul. V Celnici",
           "description": "E4 ul. V Celnici, Na Poříčí, OD Bílá labuť, divadlo Archa",
           "vestibule": "Masarykovo nádr.",
@@ -3047,6 +3265,7 @@
         {
           "id": 3774,
           "label": "(Obchodní centrum)",
+          "exit": "",
           "name": "OC Palladium",
           "description": "OC Palladium, podlaží -2",
           "vestibule": "Náměstí Republiky",
@@ -3060,6 +3279,7 @@
         {
           "id": 3773,
           "label": "(Obchodní centrum)",
+          "exit": "",
           "name": "OC Palladium",
           "description": "OC Palladium, podlaží -2",
           "vestibule": "Náměstí Republiky",
@@ -3073,8 +3293,9 @@
         {
           "id": 3738,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 Nám. Republiky, ul. Revoluční",
-          "description": "E5 nám. Republiky, ul. Revoluční, TRAM Holešovice, Letná, BUS Staroměstká",
+          "description": "E5 nám. Republiky, ul. Revoluční, TRAM Holešovice, Letná, BUS Staroměstská",
           "vestibule": "Náměstí Republiky",
           "lines": "B",
           "elevator": 0,
@@ -3086,6 +3307,7 @@
         {
           "id": 3737,
           "label": "E6",
+          "exit": "E6",
           "name": "E6 ul. Na Příkopě, Obecní dům",
           "description": "E6 ul. Na Příkopě, Obecní dům, Prašná brána, Staroměstské náměstí",
           "vestibule": "Náměstí Republiky",
@@ -3099,6 +3321,7 @@
         {
           "id": 3655,
           "label": "E7",
+          "exit": "E7",
           "name": "E7 ul. V Celnici, Na Poříčí",
           "description": "E7 nám. Republiky, ul. V Celnici, Na Poříčí, Hybernská, Senovážná",
           "vestibule": "Náměstí Republiky",
@@ -3118,6 +3341,7 @@
         {
           "id": 3775,
           "label": "(Obchodní centrum)",
+          "exit": "",
           "name": "OC Quadrio",
           "description": "OC Quadrio, podlaží -2",
           "vestibule": "Národní třída",
@@ -3131,8 +3355,9 @@
         {
           "id": 3645,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Spálená",
-          "description": "E1 TRAM Nároní divadlo, Malostranská, Újezd, I. P. Pavlova",
+          "description": "E1 TRAM Národní divadlo, Malostranská, Újezd, I. P. Pavlova",
           "vestibule": "Národní třída",
           "lines": "B",
           "elevator": 0,
@@ -3144,6 +3369,7 @@
         {
           "id": 3644,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 Výtah/Lift",
           "description": "E2 výtahy v ulici M. Rettigové, přestup TRAM Lazarská",
           "vestibule": "Výtah",
@@ -3161,21 +3387,9 @@
       "name": "Nemocnice Motol",
       "entrances": [
         {
-          "id": 3656,
-          "label": "E6",
-          "name": "E6 BUS Řepy, Zličín",
-          "description": "E6 vstup na nástupiště směr Hostivař",
-          "vestibule": "",
-          "lines": "A",
-          "elevator": 0,
-          "closedFrom": null,
-          "closedTo": null,
-          "lat": 50.075069,
-          "lon": 14.340858
-        },
-        {
           "id": 3815,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 BUS Řepy, Zličín",
           "description": "E1 BUS Řepy, Zličín, Luka, Nové Butovice, Anděl, Řeporyje, Beroun (rampa)",
           "vestibule": "Nemocnice Motol",
@@ -3189,6 +3403,7 @@
         {
           "id": 3659,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 BUS Vypich, Nem. Na Homolce",
           "description": "E2 BUS Vypich, Střešovice, nem. Na Homolce (rampa)",
           "vestibule": "Nemocnice Motol",
@@ -3202,6 +3417,7 @@
         {
           "id": 3660,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 FN Motol",
           "description": "E3 Nemocnice Motol, lékárna",
           "vestibule": "Nemocnice Motol",
@@ -3215,6 +3431,7 @@
         {
           "id": 3658,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 BUS Vypich, Břevnov",
           "description": "E4 BUS Vypich, Břevnov, Nemocnice Na Homolce, Hostivice",
           "vestibule": "Nemocnice Motol",
@@ -3228,6 +3445,7 @@
         {
           "id": 3657,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 Kukulova ul.",
           "description": "E5 ul. Kukulova",
           "vestibule": "Nemocnice Motol",
@@ -3237,6 +3455,20 @@
           "closedTo": null,
           "lat": 50.07497,
           "lon": 14.340766
+        },
+        {
+          "id": 3656,
+          "label": "E6",
+          "exit": "E6",
+          "name": "E6 vstup na nástupiště",
+          "description": "E6 vstup na nástupiště směr Hostivař",
+          "vestibule": "Nemocnice Motol",
+          "lines": "A",
+          "elevator": 0,
+          "closedFrom": null,
+          "closedTo": null,
+          "lat": 50.075069,
+          "lon": 14.340858
         }
       ]
     },
@@ -3247,6 +3479,7 @@
         {
           "id": 3555,
           "label": "(ul. Petržílkova)",
+          "exit": "",
           "name": "Petržílkova ul., Bucharova ul.",
           "description": "výstup vpravo prostranství před vestibulem, sm. Petržílkova ul., Bucharova ul.",
           "vestibule": "Bucharova",
@@ -3260,6 +3493,7 @@
         {
           "id": 3554,
           "label": "(ul. Seydlerova)",
+          "exit": "",
           "name": "ul. Seydlerova, Parkoviště P+R",
           "description": "výstup vlevo sm. Seydlerova ul., Fingerova ul., sídliště Nové Butovice, Ovčí hájek, P+R, poliklinika Lípa",
           "vestibule": "Bucharova",
@@ -3273,6 +3507,7 @@
         {
           "id": 3556,
           "label": "(zájezdová doprava)",
+          "exit": "",
           "name": "zájezdová doprava",
           "description": "výstup vpravo dozadu sm. Petržílkova ul. DC, BUS noční, výstupní zast. PID, TAXI",
           "vestibule": "Bucharova",
@@ -3286,6 +3521,7 @@
         {
           "id": 3545,
           "label": "(Nemocnice Motol)",
+          "exit": "",
           "name": "BUS Vypich, Bavorská",
           "description": "příjezd BUS, odjezd BUS sm. Vypich, Bavorská, Bucharova, Luka",
           "vestibule": "Terminál BUS",
@@ -3299,6 +3535,7 @@
         {
           "id": 3544,
           "label": "(Velká - Malá Ohrada)",
+          "exit": "",
           "name": "BUS Anděl, Velká Ohrada",
           "description": "odjezd BUS sm. Motol, Petřiny, Anděl, Velká Ohrada, Nemocnice na Homolce",
           "vestibule": "Terminál BUS",
@@ -3318,6 +3555,7 @@
         {
           "id": 3576,
           "label": "(Starochodovská ul.)",
+          "exit": "",
           "name": "Starochodovská ul.",
           "description": "směr park, Starochodovská ul.",
           "vestibule": "Opatov",
@@ -3331,6 +3569,7 @@
         {
           "id": 3521,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 BUS Litochlebské náměstí",
           "description": "E1 BUS Litochlebské nám., Chodovec, Spořilov, Na Košíku, Hostivař",
           "vestibule": "Opatov",
@@ -3344,6 +3583,7 @@
         {
           "id": 3830,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 BUS Příměstské linky PID",
           "description": "E2 BUS Šeberov, Hrnčíře, Háje Jižní Město, Volha, příměstské linky PID, výstup BUS z centra",
           "vestibule": "Opatov",
@@ -3357,6 +3597,7 @@
         {
           "id": 3824,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 Rampa/Ramp",
           "description": "E3 BUS Šeberov, Hrnčíře, Háje Jižní Město, Volha, příměstské linky PID",
           "vestibule": "Opatov",
@@ -3370,6 +3611,7 @@
         {
           "id": 3612,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 Výtah/Lift",
           "description": "E4 BUS Litochlebské nám., Chodovec, Spořilov, Na Košíku, Hostivař",
           "vestibule": "Opatov",
@@ -3383,6 +3625,7 @@
         {
           "id": 3611,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 Centrální park",
           "description": "E5 Centrální park, ul. Krejpského, ul. Mikulova, ul. Bachova",
           "vestibule": "Opatov",
@@ -3402,6 +3645,7 @@
         {
           "id": 3704,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 BUS Prosek, ul. Na Žertvách",
           "description": "E1 ul. Na Žertvách, Balabenka, TRAM sm. Žižkov, centrum",
           "vestibule": "Nám. B. Hrabala",
@@ -3415,6 +3659,7 @@
         {
           "id": 3642,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 BUS Terminal",
           "description": "E2 BUS sm. Prosek, Letňany, Čakovice, Spojovací, Dolní Počernice",
           "vestibule": "Nám. B. Hrabala",
@@ -3428,6 +3673,7 @@
         {
           "id": 3643,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 ul. Na Hrázi",
           "description": "E3 ul. Na Hrázi, předprodej jízdenek",
           "vestibule": "Nám. B. Hrabala",
@@ -3441,6 +3687,7 @@
         {
           "id": 3808,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 BUS Terminal",
           "description": "E4 BUS Terminal",
           "vestibule": "Nám. B. Hrabala",
@@ -3454,6 +3701,7 @@
         {
           "id": 3638,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 ul. Zenklova",
           "description": "E5 Zenklova ul., Divadlo Pod Palmovkou, TRAM sm. Libeň, Bulovka, Kobylisy, Sídl. Ďáblice",
           "vestibule": "TRAM",
@@ -3467,6 +3715,7 @@
         {
           "id": 3639,
           "label": "E6",
+          "exit": "E6",
           "name": "E6 Libeňský most",
           "description": "E6 TRAM sm. Libeňský most, Holešovice, Letná, Pražská tržnice",
           "vestibule": "TRAM",
@@ -3480,6 +3729,7 @@
         {
           "id": 3762,
           "label": "E7",
+          "exit": "E7",
           "name": "E7 Výtah, Lift",
           "description": "E7 ul. Zenklova, ul. Libeňský most (výtah do vestibulu)",
           "vestibule": "TRAM",
@@ -3493,6 +3743,7 @@
         {
           "id": 3640,
           "label": "E8",
+          "exit": "E8",
           "name": "E8 ul. Sokolovská",
           "description": "E8 sm. Sokolovská ul., TRAM sm. Žižkov, Karlín, Florenc, Ohrada, centrum",
           "vestibule": "TRAM",
@@ -3506,6 +3757,7 @@
         {
           "id": 3641,
           "label": "E9",
+          "exit": "E9",
           "name": "E9 ul. Na Žertvách",
           "description": "E9 ul. Na Žertvách, TRAM sm. Vysočany, Lehovec, Hloubětín",
           "vestibule": "TRAM",
@@ -3525,6 +3777,7 @@
         {
           "id": 3776,
           "label": "(Obchodní centrum)",
+          "exit": "",
           "name": "Arkády",
           "description": "OC Arkády",
           "vestibule": "Pankrác",
@@ -3538,6 +3791,7 @@
         {
           "id": 3740,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Budějovická",
           "description": "E1 ul. Na Pankráci, ul. Na Strži, hotel Panorama, BUS směr Budějovická, Zelený pruh",
           "vestibule": "Pankrác",
@@ -3551,6 +3805,7 @@
         {
           "id": 3741,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 ul. Na Pankráci",
           "description": "E2 ul. Hvězdova, BUS směr Pražského povstání, Krč, Kunratice, Jezerka, Nusle",
           "vestibule": "Pankrác",
@@ -3564,6 +3819,7 @@
         {
           "id": 3837,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 Výtah/Lift",
           "description": "E3 prostranství před OC, ul. Na Strži, hotel Panorama",
           "vestibule": "Výtah",
@@ -3583,6 +3839,7 @@
         {
           "id": 3798,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 Brunclíkova",
           "description": "E2 ul. Brunclíkova, ul. Nad Alejí, stadion Markéta (schody)",
           "vestibule": "Brunclíkova",
@@ -3596,6 +3853,7 @@
         {
           "id": 3851,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 Výtah/Lift",
           "description": "E2 ul. Brunclíkova, ul. Nad Alejí, stadion Markéta (výtah)",
           "vestibule": "Brunclíkova",
@@ -3609,6 +3867,7 @@
         {
           "id": 3661,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Na Petřinách",
           "description": "E1 ul. Na Petřinách, BUS Liboc, letiště, Vypich, Sídliště Na Dědině, TRAM Sídliště Petřiny, Vojenská nemocnice, Střešovice, centrum",
           "vestibule": "Petřiny",
@@ -3628,6 +3887,7 @@
         {
           "id": 3551,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Lomnického",
           "description": "E1 ul. Na Dolinách, Kischova ul., Lomnického ul.",
           "vestibule": "Pražského povstání",
@@ -3641,6 +3901,7 @@
         {
           "id": 3552,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 ul. Děkanská vinice I",
           "description": "E2 ul. Děkanská Vinice, BUS Kavčí Hory, Pankrác, Budějovická",
           "vestibule": "Pražského povstání",
@@ -3654,6 +3915,7 @@
         {
           "id": 3788,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 náměstí Hrdinů",
           "description": "E3 Křižovatka u ČSOB, ul. Na Pankráci, Vrchní soud, tř. 5. května",
           "vestibule": "Pražského povstání",
@@ -3673,6 +3935,7 @@
         {
           "id": 3548,
           "label": "E1",
+          "exit": "E1",
           "name": "Vysočanská ul., BUS Kobylisy, Bohnice",
           "description": "Výtah z nást. směr Letňany, Vysočanská ul., BUS sm. Kobylisy, Bohnice, Ďáblice, Čimice, Střížkov",
           "vestibule": "Prosek",
@@ -3686,6 +3949,7 @@
         {
           "id": 3549,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 BUS Kobylisy, Bohnice",
           "description": "E1 Vysočanská ul., BUS sm. Kobylisy, Bohnice, Ďáblice, Čimice, Střížkov",
           "vestibule": "Prosek",
@@ -3699,6 +3963,7 @@
         {
           "id": 3801,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 BUS Vysočanská, Hostivař",
           "description": "E2 Vysočanská ul., Litoměřická ul., BUS sm. Vysočanská, Hostivař, Klíčov, Skalka",
           "vestibule": "Prosek",
@@ -3712,6 +3977,7 @@
         {
           "id": 3594,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 BUS Vysočanská, Hostivař",
           "description": "E2 Vysočanská ul., Litoměřická ul., BUS sm. Vysočanská, Hostivař, Klíčov, Skalka",
           "vestibule": "Prosek",
@@ -3725,6 +3991,7 @@
         {
           "id": 3844,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 BUS Letňany, Čakovice",
           "description": "E3 Prosecká ul., BUS sm. Letňany, Čakovice, Miškovice, Kbely, Brandýs n. L.-St. B.",
           "vestibule": "Prosek",
@@ -3738,6 +4005,7 @@
         {
           "id": 3546,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 BUS Letňany, Čakovice",
           "description": "E3 Prosecká ul., BUS sm. Letňany, Čakovice, Miškovice, Kbely, Brandýs n. L.-St. B.",
           "vestibule": "Prosek",
@@ -3751,6 +4019,7 @@
         {
           "id": 3845,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 BUS Palmovka, Libeň",
           "description": "E4 Prosecká ul., BUS sm. Malešice, Hrdlořezy, Palmovka, Libeň",
           "vestibule": "Prosek",
@@ -3764,6 +4033,7 @@
         {
           "id": 3547,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 BUS Palmovka, Libeň",
           "description": "E4 Prosecká ul., BUS sm. Malešice, Hrdlořezy, Palmovka, Libeň",
           "vestibule": "Prosek",
@@ -3777,6 +4047,7 @@
         {
           "id": 3593,
           "label": "E5",
+          "exit": "E5",
           "name": "Vysočanská ul., obchodní centrum",
           "description": "Výtah z nást. směr Háje, Vysočanská ul., obchodní centrum, Jablonecká ul., Park Přátelství",
           "vestibule": "Prosek",
@@ -3790,6 +4061,7 @@
         {
           "id": 3550,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 obchodní centrum, Jablonecká ul.",
           "description": "E5 obchodní centrum, Jablonecká ul., park Přátelství",
           "vestibule": "Prosek",
@@ -3809,6 +4081,7 @@
         {
           "id": 3627,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 TRAM Anděl, sportovní hala",
           "description": "E1 prostranství před ČSOB, Radlická ul., sportovní hala, plavecký bazén, smyčka TRAM sm. Anděl, centrum",
           "vestibule": "Radlická",
@@ -3828,6 +4101,7 @@
         {
           "id": 3621,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Cíglerova, P+R, BUS Kyje, Hostivař",
           "description": "Cíglerova ul. - západ, sm. Zličín, ul. Bratří Venclíků, BUS Sídliště Černý Most, Satalice, Kyje, Letňany, Hostivař",
           "vestibule": "Rajská zahrada",
@@ -3841,6 +4115,7 @@
         {
           "id": 3622,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Cíglerova, P+R, BUS Kyje, Hostivař",
           "description": "Cíglerova ul. - západ, sm. Černý Most",
           "vestibule": "Rajská zahrada",
@@ -3854,6 +4129,7 @@
         {
           "id": 3623,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Cíglerova, P+R, BUS Kyje, Hostivař",
           "description": "Cíglerova ul. - východ, sm. Černý Most, pěší trasa ke stanici ČM, parkoviště, Bouřilova ul.",
           "vestibule": "Rajská zahrada",
@@ -3867,6 +4143,7 @@
         {
           "id": 3803,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Cíglerova, P+R, BUS Kyje, Hostivař",
           "description": "Cíglerova ul. - východ, sm. Zličín, pěší trasa ke stanici ČM, parkoviště, Bouřilova ul.",
           "vestibule": "Rajská zahrada",
@@ -3880,6 +4157,7 @@
         {
           "id": 3626,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 ul. Chlumecká, VLAK",
           "description": "Chlumecká ul. ze sm. Zličín",
           "vestibule": "Rajská zahrada",
@@ -3893,6 +4171,7 @@
         {
           "id": 3625,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 ul. Chlumecká, VLAK",
           "description": "Chlumecká ul. ze sm. Zličín, podchod",
           "vestibule": "Rajská zahrada",
@@ -3906,6 +4185,7 @@
         {
           "id": 3624,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 pochozí část tubusu metra - Černý Most",
           "description": "Chlumecká ul. ze sm. Zličín, tubus metra (pěší zóna)",
           "vestibule": "Rajská zahrada",
@@ -3925,6 +4205,7 @@
         {
           "id": 3834,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Komárkova, Gregorova, Michelský les",
           "description": "E1 směr Michelský les, Ryšavého ul., Horní Roztyly, Kunratický les",
           "vestibule": "Roztyly",
@@ -3938,6 +4219,7 @@
         {
           "id": 3553,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 BUS Terminal",
           "description": "E2 BUS terminál, BUS Chodov, Spořilov, Bohdalec, Vinohrady, dálková doprava, rekreační doprava, kupony MHD, jízdenky",
           "vestibule": "Roztyly",
@@ -3957,6 +4239,7 @@
         {
           "id": 3752,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Na Padesátém, P+R",
           "description": "E1 ČSÚ, BUS sm. Chodov, Zahradní Město, Na Košíku, Opatov, parkoviště P+R",
           "vestibule": "Skalka",
@@ -3970,6 +4253,7 @@
         {
           "id": 3843,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Na Padesátém, P+R",
           "description": "E1 ČSÚ, BUS sm. Chodov, Zahradní Město, Na Košíku, Opatov, parkoviště P+R",
           "vestibule": "Skalka",
@@ -3983,6 +4267,7 @@
         {
           "id": 3700,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 ul. Žernovská",
           "description": "E2 ul. Žernovská, ul. Tehovská",
           "vestibule": "Skalka",
@@ -3996,6 +4281,7 @@
         {
           "id": 3701,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 ul. Vyžlovská",
           "description": "E3 ul. Vyžlovská",
           "vestibule": "Skalka",
@@ -4009,6 +4295,7 @@
         {
           "id": 3777,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 ul. Goyova",
           "description": "E4 sídliště Skalka, BUS sm. Kobylisy, Strašnická, Malešice, Žižkov, Libeň, Vysočany, Prosek, Letňany, Nádraží Hostivař, Měcholupy",
           "vestibule": "Skalka",
@@ -4022,6 +4309,7 @@
         {
           "id": 3702,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 ul. Na Padesátém, Goyova",
           "description": "E4 BUS sm. Kobylisy, Strašnická, Malešice, Žižkov, Libeň, Vysočany, Prosek, Letňany, Nádraží Hostivař, Měcholupy, Petrovice, Dubeč",
           "vestibule": "Skalka",
@@ -4035,6 +4323,7 @@
         {
           "id": 3703,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 Výtah/Lift",
           "description": "E5 Výtah k BUS sm. Jižní Město, Zahradní Město, Na Košíku, Opatov, BB podchodem Kobylisy, Malešice, Žižkov, Petrovice, Dubeč",
           "vestibule": "Výtah",
@@ -4054,6 +4343,7 @@
         {
           "id": 3717,
           "label": "(-)",
+          "exit": "",
           "name": "BUS PID",
           "description": "ul. Nádražní, BUS noční",
           "vestibule": "Praha-Smíchov, TRAM",
@@ -4067,6 +4357,7 @@
         {
           "id": 3716,
           "label": "(centrum)",
+          "exit": "",
           "name": "TRAM",
           "description": "ul. Nádražní, TRAM sm. Dejvice, Holešovice, Kobylisy, Barrandov",
           "vestibule": "Praha-Smíchov, TRAM",
@@ -4079,7 +4370,8 @@
         },
         {
           "id": 3715,
-          "label": "(Mníšek pod Brby)",
+          "label": "(Mníšek pod Brdy)",
+          "exit": "",
           "name": "Praha-Smíchov, odjezd, BUS PID",
           "description": "odbavovací hala ČD - severní vstup",
           "vestibule": "Praha-Smíchov, TRAM",
@@ -4093,6 +4385,7 @@
         {
           "id": 3714,
           "label": "(Odbavovací hala)",
+          "exit": "",
           "name": "Praha-Smíchov, odjezd",
           "description": "ul. Nádražní, TRAM ZC, PID sm. Jíloviště, Mníšek p. Brdy, odbavovací hala ČD - jižní vstup",
           "vestibule": "Praha-Smíchov, TRAM",
@@ -4106,6 +4399,7 @@
         {
           "id": 3718,
           "label": "(ul. Nádražní)",
+          "exit": "",
           "name": "TRAM, Pošta",
           "description": "2x plošina, TRAM smyčka",
           "vestibule": "Praha-Smíchov, TRAM",
@@ -4119,6 +4413,7 @@
         {
           "id": 3711,
           "label": "(BUS Chuchle)",
+          "exit": "",
           "name": "BUS Radotín, Modřany, Krč",
           "description": "ul. Nádražní, BUS sm. Lhotka, Modřany, Zbraslav, Radotín, Chuchle",
           "vestibule": "Terminál BUS DP",
@@ -4132,6 +4427,7 @@
         {
           "id": 3814,
           "label": "(centrum)",
+          "exit": "",
           "name": "TRAM centrum, Nádražní ul.",
           "description": "ul. Nádražní sm. DC, TRAM DC, ZC",
           "vestibule": "Terminál BUS DP",
@@ -4145,6 +4441,7 @@
         {
           "id": 3712,
           "label": "(Příjezd vlaků)",
+          "exit": "",
           "name": "Terminál BUS",
           "description": "BUS - přes odstavnou plochu, BUS výstupní, odstavná plocha BUS",
           "vestibule": "Terminál BUS DP",
@@ -4158,6 +4455,7 @@
         {
           "id": 3713,
           "label": "(Příjezd vlaků)",
+          "exit": "",
           "name": "Příjezd vlaků",
           "description": "ČD - 1. a 2. nástupiště",
           "vestibule": "Terminál BUS DP",
@@ -4177,6 +4475,7 @@
         {
           "id": 3614,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 nám. Jana Palacha, Rudolfinum",
           "description": "E1 nám. J. Palacha, Rudolfinum, ul. 17. listopadu, BUS Florenc",
           "vestibule": "Staroměstská",
@@ -4190,6 +4489,7 @@
         {
           "id": 3802,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 ul. Křižovnická, Karlův Most",
           "description": "E2 ul. Křižovnická, Karlův most, Klementinum, Národní divadlo, TRAM",
           "vestibule": "Staroměstská",
@@ -4203,6 +4503,7 @@
         {
           "id": 3616,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 Staroměstské nám., ul. Kaprova",
           "description": "E3 Staroměstské nám., ul. Kaprova, Mariánské náměstí, Josefov",
           "vestibule": "Staroměstská",
@@ -4222,6 +4523,7 @@
         {
           "id": 3825,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 ul. Jeremiášova, BUS Luka",
           "description": "E2 BUS sm. Nové Butovice",
           "vestibule": "Jeremiášova (BUS)",
@@ -4235,6 +4537,7 @@
         {
           "id": 3584,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 ul. Jeremiášova, BUS Luka, Velká Ohrada",
           "description": "E2 Nová výstavba",
           "vestibule": "Jeremiášova (BUS)",
@@ -4248,6 +4551,7 @@
         {
           "id": 3585,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 ul. Jeremiášova, BUS Sídliště Řepy",
           "description": "E3 BUS sm. Ciolkovského",
           "vestibule": "Jeremiášova (BUS)",
@@ -4261,6 +4565,7 @@
         {
           "id": 3583,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 Šostakovičovo náměstí",
           "description": "E4 Sídliště Stodůlky, pošta",
           "vestibule": "Jeremiášova (BUS)",
@@ -4274,6 +4579,7 @@
         {
           "id": 3765,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 Výtah/Lift",
           "description": "E5 Výtah z nástupiště",
           "vestibule": "Výtah",
@@ -4287,6 +4593,7 @@
         {
           "id": 3766,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 náměstí Junkových",
           "description": "E1 Západní město, Britská čtvrť",
           "vestibule": "Západní město",
@@ -4306,6 +4613,7 @@
         {
           "id": 3791,
           "label": "(Mrštíkova ul.)",
+          "exit": "",
           "name": "Mrštíkova ul., Starostrašnická ul.",
           "description": "ul. Starostrašnická, Mrštíkova, TRAM sm. Vinohradská",
           "vestibule": "Strašnická",
@@ -4319,6 +4627,7 @@
         {
           "id": 3618,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. V Olšinách, Průběžná",
           "description": "E1 Starostrašnická ul., TRAM sm. Vršovice, Nusle, Žižkov, centrum, Vinohrady, BUS sm. Želivského, podchodem sm. Dubečská",
           "vestibule": "Strašnická",
@@ -4332,6 +4641,7 @@
         {
           "id": 3617,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 ul. Starostrašnická",
           "description": "E2 ul. V Olšinách, ul. Bečvářova, podchodem BUS Skalka",
           "vestibule": "Strašnická",
@@ -4351,6 +4661,7 @@
         {
           "id": 3575,
           "label": "(BUS Prosek)",
+          "exit": "",
           "name": "BUS Prosek, Žižkov",
           "description": "Vysočanská ul., Teplická ul., Hotel DUO, BUS sm. Prosek, Žižkov, Skalka, Háje, Opatov, Spojovací, Vysočany, Sídliště Prosek",
           "vestibule": "Střížkov",
@@ -4364,6 +4675,7 @@
         {
           "id": 3783,
           "label": "(Českolipská ul.)",
+          "exit": "",
           "name": "BUS Českolipská, Bulovka",
           "description": "Park Přátelství, ul. Lovosická, BUS sm. Českolipská, Letňany, Bulovka, Klíčov, Polikl. Prosek",
           "vestibule": "Střížkov",
@@ -4377,6 +4689,7 @@
         {
           "id": 3574,
           "label": "(Českolipská)",
+          "exit": "",
           "name": "BUS Českolipská, Bulovka",
           "description": "Park Přátelství, ul. Lovosická, BUS sm. Českolipská, Letňany, Bulovka, Klíčov, Polikl. Prosek",
           "vestibule": "Střížkov",
@@ -4390,6 +4703,7 @@
         {
           "id": 3571,
           "label": "(Ďáblice, Teplická ul.)",
+          "exit": "",
           "name": "BUS Ďáblice, Kobylisy",
           "description": "Vysočanská ul., Teplická ul., Hotel DUO, BUS sm. Ďáblice, Kobylisy, Čimice, Bohnice",
           "vestibule": "Střížkov",
@@ -4403,6 +4717,7 @@
         {
           "id": 3784,
           "label": "(Park Přátelství)",
+          "exit": "",
           "name": "Park Přátelství, Jablonecká ul.",
           "description": "Park Přátelství, sm. ul. Jablonecká, ul. Jiřetínská",
           "vestibule": "Střížkov",
@@ -4416,6 +4731,7 @@
         {
           "id": 3572,
           "label": "(Park Přátelství)",
+          "exit": "",
           "name": "Park Přátelství, Jablonecká ul.",
           "description": "Park Přátelství, sm. ul. Jablonecká, ul. Jiřetínská",
           "vestibule": "Střížkov",
@@ -4429,6 +4745,7 @@
         {
           "id": 3573,
           "label": "(Výtah/Lift Park)",
+          "exit": "",
           "name": "Park Přátelství",
           "description": "Výtah Park Přátelství, metro sm. Háje",
           "vestibule": "Střížkov",
@@ -4442,6 +4759,7 @@
         {
           "id": 3785,
           "label": "(Výtah/Lift)",
+          "exit": "",
           "name": "BUS Prosek, Žižkov",
           "description": "Vysočanská ul., Teplická ul., Hotel DUO, BUS sm. Prosek, Žižkov, Skalka, Háje, Opatov, Spojovací, Vysočany, Sídliště Prosek",
           "vestibule": "Střížkov",
@@ -4461,6 +4779,7 @@
         {
           "id": 3789,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 Bubenské nábřeží, ul. Antonínská",
           "description": "E1 volné prostranství, TRAM oba směry (Pražská tržnice, Libeň, Palmovka, Žižkov, Strossmayerovo nám., centrum, Smíchov)",
           "vestibule": "Vltavská",
@@ -4474,6 +4793,7 @@
         {
           "id": 3562,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 ul. Antonínská",
           "description": "E2 sm. Strossmayerovo nám., TRAM sm. Letná, Dejvice, Petřiny, Vypich, centrum, Smíchov, Těšnov",
           "vestibule": "Vltavská",
@@ -4487,6 +4807,7 @@
         {
           "id": 3559,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 nábř. Kapitána Jaroše",
           "description": "E3 TRAM sm. Pražská tržnice, Palmovka - vzadu, Hlávkův most, Štvanice, Těšnov",
           "vestibule": "Vltavská",
@@ -4500,6 +4821,7 @@
         {
           "id": 3560,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 Bubenské nábřeží",
           "description": "E4 TRAM sm. Pražská tržnice, Holešovice, Libeň, Palmovka, Ohrada, BUS noční",
           "vestibule": "Vltavská",
@@ -4513,6 +4835,7 @@
         {
           "id": 3677,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 Výtah/Lift",
           "description": "E4 Výtah, TRAM sm. Holešovice, Libeň, Palmovka, Ohrada, Pražská tržnice, bezbariérový přejezd pro opačný směr",
           "vestibule": "Vltavská",
@@ -4526,6 +4849,7 @@
         {
           "id": 3561,
           "label": "E5",
+          "exit": "E5",
           "name": "E5 Bubenské nábřeží",
           "description": "E5 TRAM sm. Letná, Dejvice, Petřiny, Vypich, centrum, Smíchov, Těšnov, vlak Praha - Bubny",
           "vestibule": "Vltavská",
@@ -4539,6 +4863,7 @@
         {
           "id": 3778,
           "label": "E6",
+          "exit": "E6",
           "name": "E6 vlaková zastávka Praha-Bubny Vltavská",
           "description": "E6 železniční zastávka Praha-Bubny Vltavská",
           "vestibule": "Vltavská",
@@ -4558,6 +4883,7 @@
         {
           "id": 3792,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 ul. Sokolovská",
           "description": "E3 Sokolovská ul., TRAM sm. Palmovka, centrum, Hloubětín, Lehovec, vlak",
           "vestibule": "Nádraží Vysočany",
@@ -4571,6 +4897,7 @@
         {
           "id": 3779,
           "label": "(Obchodní centrum)",
+          "exit": "",
           "name": "OC Fénix",
           "description": "OC Fénix, podlaží -1",
           "vestibule": "Náměstí OSN",
@@ -4584,6 +4911,7 @@
         {
           "id": 3841,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 Výtah/Lift",
           "description": "E1 výtah, BUS sm. Letňany, Čakovice, Prosek, Kobylisy, Klíčov, Brandýs n. L.-St. B.",
           "vestibule": "Náměstí OSN",
@@ -4597,6 +4925,7 @@
         {
           "id": 3650,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 Náměstí OSN",
           "description": "E1 BUS sm. Letňany, Čakovice, Prosek, Kobylisy, Klíčov, Brandýs n. L.-St. B.",
           "vestibule": "Náměstí OSN",
@@ -4610,6 +4939,7 @@
         {
           "id": 3651,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 ul. Freyova",
           "description": "E2 Náměstí OSN, BUS sm. Vršovice, Vinohrady, Žižkov, Malešice, Harfa",
           "vestibule": "Náměstí OSN",
@@ -4623,6 +4953,7 @@
         {
           "id": 3840,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 Výtah/Lift",
           "description": "E2 výtah, Náměstí OSN, BUS sm. Vršovice, Vinohrady, Žižkov, Malešice, Harfa",
           "vestibule": "Náměstí OSN",
@@ -4642,6 +4973,7 @@
         {
           "id": 3637,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 Hotel Corinthia, Kongresová ul.",
           "description": "E1 Hotel Corinthia, Kongresová ul.",
           "vestibule": "Hotel Corinthia",
@@ -4655,6 +4987,7 @@
         {
           "id": 3807,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 Vyšehrad, Holiday Inn",
           "description": "E2 Vyšehrad, Holiday Inn, Kongresové centrum",
           "vestibule": "Kongresové centrum",
@@ -4674,6 +5007,7 @@
         {
           "id": 3586,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 BUS Terminál",
           "description": "E1 BUS terminál, s výtahem",
           "vestibule": "Zličín",
@@ -4693,6 +5027,7 @@
         {
           "id": 3748,
           "label": "E1",
+          "exit": "E1",
           "name": "E1 ul. Izraelská, Hotel Don Giovanni",
           "description": "E1 ul. Izraelská, Vinohradská, hotel Don Giovanni, Rádio Svobodná Evropa",
           "vestibule": "Želivského",
@@ -4706,6 +5041,7 @@
         {
           "id": 3795,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 BUS výstup",
           "description": "E2 Židovský hřbitov, ul. Izraelská, J. Želivského, BUS výstupní",
           "vestibule": "Želivského",
@@ -4719,8 +5055,9 @@
         {
           "id": 3719,
           "label": "E2",
+          "exit": "E2",
           "name": "E2 ul. Izraelská, BUS Malešice",
-          "description": "E2 ul. Izraelská, BUS Malešice, Třebešín, Strašnice, Třebešín, Pankrác, Zahradní Město",
+          "description": "E2 ul. Izraelská, BUS Malešice, Třebešín, Strašnice, Pankrác, Zahradní Město",
           "vestibule": "Želivského",
           "lines": "A",
           "elevator": 0,
@@ -4732,6 +5069,7 @@
         {
           "id": 3790,
           "label": "E3",
+          "exit": "E3",
           "name": "E3 ul. Jana Želivského, Olšanské hřbitovy",
           "description": "E3 ul. J. Želivského, sm. Olšanské hřbitovy, Židovské hřbitovy",
           "vestibule": "Želivského",
@@ -4745,6 +5083,7 @@
         {
           "id": 3751,
           "label": "E4",
+          "exit": "E4",
           "name": "E4 ul. Votická, ul. Vinohradská",
           "description": "E4 ul. Votická, Vinohradská",
           "vestibule": "Želivského",
@@ -4758,8 +5097,9 @@
         {
           "id": 3750,
           "label": "E5",
-          "name": "E5 ul. VInohradská, TRAM Strašnice",
-          "description": "E5 ul. VInohradská, H FN Král. Vinohrady, TRAM Strašnice, Vinice, Nádraží Hostivař",
+          "exit": "E5",
+          "name": "E5 ul. Vinohradská, TRAM Strašnice",
+          "description": "E5 ul. Vinohradská, H FN Král. Vinohrady, TRAM Strašnice, Vinice, Nádraží Hostivař",
           "vestibule": "Želivského",
           "lines": "A",
           "elevator": 0,
@@ -4771,6 +5111,7 @@
         {
           "id": 3749,
           "label": "E6",
+          "exit": "E6",
           "name": "E6 ul. Vinohradská, TRAM Žižkov",
           "description": "E6 ul. Vinohradská, TRAM Žižkov, Olšanská, Vinohrady, centrum, BUS Vršovice, Michle",
           "vestibule": "Želivského",
