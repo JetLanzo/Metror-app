@@ -6,6 +6,7 @@
  *   npx tsx update-data.ts --inspect                  (stáhne z DEFAULT_SOURCE, jen vypíše strukturu)
  *   npx tsx update-data.ts                            (stáhne, převede, zkontroluje, uloží)
  *   npx tsx update-data.ts vstupy.geojson             (použije lokální soubor místo stažení)
+ *   npx tsx update-data.ts vstupy.geojson --report    (navíc vypíše každou úpravu textu)
  *
  * Výsledek se uloží do src/data/stanice.json a zároveň se zkopíruje do aplikace
  * (../app/assets/stanice.json), takže ho není nutné kopírovat ručně.
@@ -87,6 +88,56 @@ function checkResponse(geo: any): any {
   return geo;
 }
 
+// ---------- 4a) ČIŠTĚNÍ TEXTŮ ----------
+// Automatické opravy formálních chyb (mezery, interpunkce). Opravy obsahu, např. překlepy
+// v názvech ulic, sem nepatří – ty řeší ruční tabulka oprav podle objectid.
+// Pravidla se použijí v tomto pořadí na každý textový údaj kromě linek.
+type CleanRule = { name: string; pattern: RegExp; replace: string };
+const CLEAN_RULES: CleanRule[] = [
+  { name: "mezery na začátku nebo konci", pattern: /^\s+|\s+$/g, replace: "" },
+  { name: "více mezer za sebou", pattern: /\s{2,}/g, replace: " " },
+  { name: "zdvojené označení (E1 E1)", pattern: /^(E\d+) \1(?= |$)/, replace: "$1" },
+  { name: "mezera před čárkou nebo tečkou", pattern: /(?<=\S) +(?=[,.])/g, replace: "" },
+  // jen před písmenem, aby zůstalo např. „nástupiště 1,2,3“
+  { name: "chybějící mezera za čárkou", pattern: /,(?=\p{L})/gu, replace: ", " },
+  // jen před velkým písmenem: „I.P.Pavlova“ → „I. P. Pavlova“, „n. L.-St. B.“ zůstane
+  { name: "chybějící mezera za tečkou", pattern: /\.(?=\p{Lu})/gu, replace: ". " },
+];
+
+type CleanChange = { id: unknown; field: string; before: string; after: string };
+const cleanChanges: CleanChange[] = []; // seznam všech úprav (pro výpis --report)
+const ruleCounts = new Map<string, number>(); // kolikrát se které pravidlo použilo
+
+function clean(value: unknown, id: unknown, field: string): string {
+  const before = String(value ?? "");
+  let result = before;
+  for (const rule of CLEAN_RULES) {
+    const next = result.replace(rule.pattern, rule.replace);
+    if (next !== result) {
+      ruleCounts.set(rule.name, (ruleCounts.get(rule.name) ?? 0) + 1);
+      result = next;
+    }
+  }
+  if (result !== before) cleanChanges.push({ id, field, before, after: result });
+  return result;
+}
+
+function printCleanSummary(detailed: boolean): void {
+  const records = new Set(cleanChanges.map((c) => c.id)).size;
+  console.log(`Čištění textů: ${cleanChanges.length} úprav v ${records} záznamech`);
+  for (const rule of CLEAN_RULES) {
+    const n = ruleCounts.get(rule.name);
+    if (n) console.log(`  ${rule.name}: ${n}`);
+  }
+  if (detailed) {
+    for (const c of cleanChanges) {
+      console.log(`  [${c.id}] ${c.field}: "${c.before}" → "${c.after}"`);
+    }
+  } else if (cleanChanges.length) {
+    console.log("  (podrobný seznam úprav vypíše přepínač --report)");
+  }
+}
+
 // ---------- 4) PŘEVOD NA STRUKTURU PRO APLIKACI ----------
 const text = (v: unknown) => String(v ?? "").trim();
 const orNull = (v: unknown) => (v === null || v === undefined || v === "" ? null : String(v));
@@ -100,7 +151,7 @@ function transform(geo: any): Station[] {
     const p = f.properties ?? {};
     const [lon, lat] = f.geometry?.coordinates ?? [];
     const stationId = Number(p[F.stationId]);
-    const stationName = text(p[F.station]);
+    const stationName = clean(p[F.station], p[F.id], "stanice");
     if (!stationName || Number.isNaN(stationId) || typeof lon !== "number" || typeof lat !== "number") {
       skipped++;
       continue;
@@ -108,10 +159,10 @@ function transform(geo: any): Station[] {
     const station = byStation.get(stationId) ?? { id: stationId, name: stationName, entrances: [] };
     station.entrances.push({
       id: p[F.id] ?? null,
-      label: text(p[F.label]),
-      name: text(p[F.name]),
-      description: text(p[F.description]),
-      vestibule: text(p[F.vestibule]),
+      label: clean(p[F.label], p[F.id], "označení"),
+      name: clean(p[F.name], p[F.id], "název"),
+      description: clean(p[F.description], p[F.id], "popis"),
+      vestibule: clean(p[F.vestibule], p[F.id], "vestibul"),
       lines: text(p[F.lines]),
       elevator: p[F.elevator] ?? null,
       closedFrom: orNull(p[F.closedFrom]),
@@ -241,6 +292,7 @@ async function main() {
   }
 
   const stations = transform(geo);
+  printCleanSummary(process.argv.includes("--report"));
   validate(stations);
 
   const previous = await loadPrevious();
