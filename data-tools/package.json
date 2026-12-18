@@ -9,7 +9,9 @@
   "scripts": {
     "build": "tsc",
     "inspect": "tsx update-data.ts vstupy.geojson --inspect",
-    "update-data": "tsx update-data.ts vstupy.geojson"
+    "update-data": "tsx update-data.ts vstupy.geojson",
+    "update-data:live": "tsx update-data.ts",
+    "najdi": "tsx najdi-stanici.ts"
   },
   "devDependencies": {
     "@types/node": "^22.20.5",
