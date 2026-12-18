@@ -1,8 +1,8 @@
 /**
  * Test MapLibre (krok 3, výstup 1): mapa Prahy + výstupy vybrané stanice ze stanice.json.
  *
- * Před spuštěním zkopírujte soubor stanice.json (výstup update-data.ts) do složky
- * assets/ v projektu aplikace, tj. app/assets/stanice.json.
+ * Soubor assets/stanice.json vytváří a sem kopíruje skript data-tools/update-data.ts
+ * (stačí ve složce data-tools spustit: npm run update-data).
  *
  * Kód vychází z dokumentace MapLibre React Native v11 (Map, Camera, GeoJSONSource, Layer).
  * Nebyl sestaven ani spuštěn, takže při chybě porovnejte s dokumentací:

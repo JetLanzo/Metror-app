@@ -3,6 +3,5 @@ dist/
 *.tsbuildinfo
 .expo/
 *.log
-data/
 .env
 .env.*

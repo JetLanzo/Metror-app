@@ -6,9 +6,13 @@
  *   npx tsx update-data.ts --inspect                  (stáhne z DEFAULT_SOURCE, jen vypíše strukturu)
  *   npx tsx update-data.ts                            (stáhne, převede, zkontroluje, uloží)
  *   npx tsx update-data.ts vstupy.geojson             (použije lokální soubor místo stažení)
+ *
+ * Výsledek se uloží do src/data/stanice.json a zároveň se zkopíruje do aplikace
+ * (../app/assets/stanice.json), takže ho není nutné kopírovat ručně.
  */
 import { readFile, writeFile, mkdir } from "node:fs/promises";
-import { dirname } from "node:path";
+import { dirname, join, relative } from "node:path";
+import { fileURLToPath } from "node:url";
 
 // ---------- 1) NASTAVENÍ ----------
 // Výchozí zdroj: přímá služba IPR Praha (ArcGIS FeatureServer, vrstva 0), souřadnice ve WGS84
@@ -16,7 +20,12 @@ const DEFAULT_SOURCE =
   "https://mp.iprpraha.cz/arcgis/rest/services/Hosted/DOP_CUR_DOP_PID_VSTUPY_B/FeatureServer/0/query?outFields=*&where=1%3D1&outSR=4326&f=geojson";
 const SOURCE =
   process.argv.slice(2).find((a) => !a.startsWith("--")) ?? process.env.METRO_SOURCE ?? DEFAULT_SOURCE;
-const OUT_FILE = "src/data/stanice.json";
+// Cesty se počítají od složky se skriptem, takže nezáleží na tom, odkud se skript spustí
+const HERE = dirname(fileURLToPath(import.meta.url));
+const OUT_FILE = join(HERE, "src/data/stanice.json");
+const APP_FILE = join(HERE, "../app/assets/stanice.json"); // kopie, kterou načítá aplikace
+const show = (file: string) => relative(process.cwd(), file) || file; // kratší cesta pro výpis
+const MAX_LISTED = 15; // kolik změn nejvýše vypsat u každé skupiny
 
 // Sloupce ve zdrojovém souboru (zjištěno z dodaného GeoJSON)
 const F = {
@@ -154,18 +163,69 @@ function validate(stations: Station[]): void {
 }
 
 // ---------- 6) POROVNÁNÍ S PŘEDCHOZÍ VERZÍ ----------
-const keys = (st: Station[]) =>
-  new Set(
-    st.flatMap((s) =>
-      s.entrances.map((e) => `${s.name} | ${e.description} | ${e.lat.toFixed(5)},${e.lon.toFixed(5)}`),
-    ),
-  );
+// Porovnává se celý obsah každého výstupu (všechna pole), takže se pozná i oprava
+// textu nebo označení, nejen přidaný či odebraný výstup. Výstupy se párují podle objectid.
+type Diff = { added: string[]; removed: string[]; changed: string[] };
+
+function entranceMap(stations: Station[]): Map<string, { label: string; json: string }> {
+  const map = new Map<string, { label: string; json: string }>();
+  for (const s of stations) {
+    for (const e of s.entrances) {
+      const key = e.id !== null ? String(e.id) : `${s.id}:${e.lat},${e.lon}`;
+      map.set(key, {
+        label: `${s.name}, ${e.label || "bez označení"} (id ${e.id ?? "?"})`,
+        json: JSON.stringify({ station: s.name, ...e }),
+      });
+    }
+  }
+  return map;
+}
+
+function compare(before: Station[], after: Station[]): Diff {
+  const old = entranceMap(before);
+  const now = entranceMap(after);
+  const diff: Diff = { added: [], removed: [], changed: [] };
+  for (const [key, e] of now) {
+    const prev = old.get(key);
+    if (!prev) diff.added.push(e.label);
+    else if (prev.json !== e.json) diff.changed.push(e.label);
+  }
+  for (const [key, e] of old) if (!now.has(key)) diff.removed.push(e.label);
+  return diff;
+}
+
+function printList(title: string, items: string[]): void {
+  if (!items.length) return;
+  console.log(`  ${title}: ${items.length}`);
+  items.slice(0, MAX_LISTED).forEach((i) => console.log(`    ${i}`));
+  if (items.length > MAX_LISTED) console.log(`    … a dalších ${items.length - MAX_LISTED}`);
+}
 
 async function loadPrevious(): Promise<Station[]> {
   try {
     return JSON.parse(await readFile(OUT_FILE, "utf8")).stations ?? [];
   } catch {
     return [];
+  }
+}
+
+// Zkopíruje výsledný soubor do aplikace, pokud se tamní verze liší
+async function syncAppCopy(content: string): Promise<void> {
+  let current = "";
+  try {
+    current = await readFile(APP_FILE, "utf8");
+  } catch {
+    // soubor v aplikaci zatím neexistuje
+  }
+  if (current === content) {
+    console.log(`Kopie v aplikaci je aktuální (${show(APP_FILE)}).`);
+    return;
+  }
+  try {
+    await writeFile(APP_FILE, content);
+    console.log(`Zkopírováno do aplikace: ${show(APP_FILE)}`);
+  } catch {
+    console.warn(`Upozornění: složka aplikace nenalezena, kopie se nevytvořila (${show(APP_FILE)}).`);
   }
 }
 
@@ -183,28 +243,35 @@ async function main() {
   const stations = transform(geo);
   validate(stations);
 
-  const before = keys(await loadPrevious());
-  const after = keys(stations);
-  const added = [...after].filter((k) => !before.has(k));
-  const removed = [...before].filter((k) => !after.has(k));
+  const previous = await loadPrevious();
+  let content: string;
 
-  if (!added.length && !removed.length) {
-    console.log("Data se nezměnila, nic se neukládá.");
-    return;
+  // Celkové porovnání zachytí i změny, které se netýkají jednotlivých výstupů
+  // (např. nové pole u stanice nebo jiné pořadí)
+  if (JSON.stringify(previous) === JSON.stringify(stations)) {
+    console.log(`Data se nezměnila, ${show(OUT_FILE)} zůstává beze změny.`);
+    content = await readFile(OUT_FILE, "utf8");
+  } else {
+    content = JSON.stringify({ updatedAt: new Date().toISOString(), source: SOURCE, stations }, null, 2);
+    await mkdir(dirname(OUT_FILE), { recursive: true });
+    await writeFile(OUT_FILE, content);
+
+    const total = stations.reduce((n, s) => n + s.entrances.length, 0);
+    console.log(`Uloženo do ${show(OUT_FILE)}: ${stations.length} stanic, ${total} výstupů.`);
+    if (!previous.length) {
+      console.log("  (první uložení, předchozí verze neexistovala)");
+    } else {
+      const diff = compare(previous, stations);
+      printList("přidáno", diff.added);
+      printList("odebráno", diff.removed);
+      printList("změněno", diff.changed);
+      if (!diff.added.length && !diff.removed.length && !diff.changed.length) {
+        console.log("  Výstupy jsou stejné, změnila se jen struktura nebo pořadí.");
+      }
+    }
   }
 
-  await mkdir(dirname(OUT_FILE), { recursive: true });
-  await writeFile(
-    OUT_FILE,
-    JSON.stringify({ updatedAt: new Date().toISOString(), source: SOURCE, stations }, null, 2),
-  );
-
-  const total = stations.reduce((n, s) => n + s.entrances.length, 0);
-  console.log(`Uloženo: ${stations.length} stanic, ${total} výstupů.`);
-  if (before.size) {
-    added.forEach((k) => console.log("  + přidáno:", k));
-    removed.forEach((k) => console.log("  - odebráno:", k));
-  }
+  await syncAppCopy(content);
 }
 
 main().catch((err) => {
