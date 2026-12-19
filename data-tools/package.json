@@ -10,7 +10,8 @@
     "build": "tsc",
     "inspect": "tsx update-data.ts vstupy.geojson --inspect",
     "update-data": "tsx update-data.ts vstupy.geojson",
-    "update-data:live": "tsx update-data.ts",
+    "update-data:live": "tsx update-data.ts --osm-update",
+    "update-osm": "tsx update-data.ts vstupy.geojson --osm-update",
     "najdi": "tsx najdi-stanici.ts"
   },
   "devDependencies": {
@@ -20,5 +21,8 @@
   },
   "description": "",
   "main": "index.js",
-  "keywords": []
+  "keywords": [],
+  "dependencies": {
+    "expo": "^58.1.4"
+  }
 }

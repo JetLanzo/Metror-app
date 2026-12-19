@@ -1,12 +1,26 @@
 {
-  "generatedAt": "2026-12-18T17:39:59.296Z",
+  "generatedAt": "2026-12-19T11:35:34.679Z",
   "dataUpdatedAt": "2026-07-14T07:49:41.024Z",
   "source": "vstupy.geojson",
   "attribution": {
-    "data": "IPR Praha – Pražská integrovaná doprava – vstupy do metra",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "datasetUrl": "https://lkod.cz/catalog/praha/datasets/https%3A%2F%2Fapi.lkod.cz%2Flod%2F03bdf7d6-a255-4e22-83f9-4b17b6822602%2Fcatalog%2F11068fe3-0a50-4df8-a703-0458a12478d0"
+    "license": "ODbL 1.0",
+    "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "sources": [
+      {
+        "name": "IPR Praha – Pražská integrovaná doprava – vstupy do metra",
+        "usedFor": "popisy, označení a ostatní údaje o výstupech",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://lkod.cz/catalog/praha/datasets/https%3A%2F%2Fapi.lkod.cz%2Flod%2F03bdf7d6-a255-4e22-83f9-4b17b6822602%2Fcatalog%2F11068fe3-0a50-4df8-a703-0458a12478d0"
+      },
+      {
+        "name": "© přispěvatelé OpenStreetMap",
+        "usedFor": "polohy výstupů (kde jsou v OSM)",
+        "license": "ODbL 1.0",
+        "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "url": "https://www.openstreetmap.org/copyright"
+      }
+    ]
   },
   "stations": [
     {
@@ -16,14 +30,14 @@
         "B"
       ],
       "center": {
-        "lat": 50.069181,
-        "lon": 14.403951
+        "lat": 50.069184,
+        "lon": 14.40395
       },
       "bounds": [
-        14.40331,
-        50.06822,
-        14.40466,
-        50.071244
+        14.403303,
+        50.068221,
+        14.404666,
+        50.071235
       ],
       "entrances": [
         {
@@ -40,8 +54,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.071244,
-          "lon": 14.403917
+          "lat": 50.071235,
+          "lon": 14.403917,
+          "positionSource": "osm",
+          "iprLat": 50.071244,
+          "iprLon": 14.403917,
+          "osmDistance": 1
         },
         {
           "id": 3730,
@@ -57,8 +75,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.068749,
-          "lon": 14.403361
+          "lat": 50.068753,
+          "lon": 14.403363,
+          "positionSource": "osm",
+          "iprLat": 50.068749,
+          "iprLon": 14.403361,
+          "osmDistance": 0.5
         },
         {
           "id": 3734,
@@ -74,8 +96,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.06822,
-          "lon": 14.40331
+          "lat": 50.068221,
+          "lon": 14.403303,
+          "positionSource": "osm",
+          "iprLat": 50.06822,
+          "iprLon": 14.40331,
+          "osmDistance": 0.5
         },
         {
           "id": 3733,
@@ -91,8 +117,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.06836,
-          "lon": 14.40419
+          "lat": 50.068357,
+          "lon": 14.404193,
+          "positionSource": "osm",
+          "iprLat": 50.06836,
+          "iprLon": 14.40419,
+          "osmDistance": 0.4
         },
         {
           "id": 3732,
@@ -108,8 +138,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.068546,
-          "lon": 14.404131
+          "lat": 50.068552,
+          "lon": 14.404125,
+          "positionSource": "osm",
+          "iprLat": 50.068546,
+          "iprLon": 14.404131,
+          "osmDistance": 0.8
         },
         {
           "id": 3731,
@@ -125,8 +159,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.06866,
-          "lon": 14.404088
+          "lat": 50.068675,
+          "lon": 14.404083,
+          "positionSource": "osm",
+          "iprLat": 50.06866,
+          "iprLon": 14.404088,
+          "osmDistance": 1.7
         },
         {
           "id": 3761,
@@ -142,8 +180,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07049,
-          "lon": 14.40466
+          "lat": 50.070494,
+          "lon": 14.404666,
+          "positionSource": "osm",
+          "iprLat": 50.07049,
+          "iprLon": 14.40466,
+          "osmDistance": 0.6
         }
       ]
     },
@@ -154,14 +196,14 @@
         "A"
       ],
       "center": {
-        "lat": 50.098409,
-        "lon": 14.363364
+        "lat": 50.098412,
+        "lon": 14.36337
       },
       "bounds": [
-        14.36201,
-        50.098149,
-        14.364763,
-        50.098732
+        14.362001,
+        50.098157,
+        14.364773,
+        50.098733
       ],
       "entrances": [
         {
@@ -178,8 +220,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.098732,
-          "lon": 14.364521
+          "lat": 50.098733,
+          "lon": 14.364537,
+          "positionSource": "osm",
+          "iprLat": 50.098732,
+          "iprLon": 14.364521,
+          "osmDistance": 1.1
         },
         {
           "id": 3663,
@@ -195,8 +241,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.098378,
-          "lon": 14.364558
+          "lat": 50.098382,
+          "lon": 14.364569,
+          "positionSource": "osm",
+          "iprLat": 50.098378,
+          "iprLon": 14.364558,
+          "osmDistance": 0.9
         },
         {
           "id": 3662,
@@ -212,8 +262,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.098149,
-          "lon": 14.364763
+          "lat": 50.098157,
+          "lon": 14.364773,
+          "positionSource": "osm",
+          "iprLat": 50.098149,
+          "iprLon": 14.364763,
+          "osmDistance": 1.1
         },
         {
           "id": 3816,
@@ -230,7 +284,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.098632,
-          "lon": 14.364524
+          "lon": 14.364539,
+          "positionSource": "osm",
+          "iprLat": 50.098632,
+          "iprLon": 14.364524,
+          "osmDistance": 1.1
         },
         {
           "id": 3664,
@@ -246,8 +304,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.098536,
-          "lon": 14.364394
+          "lat": 50.098537,
+          "lon": 14.364413,
+          "positionSource": "osm",
+          "iprLat": 50.098536,
+          "iprLon": 14.364394,
+          "osmDistance": 1.4
         },
         {
           "id": 3850,
@@ -263,8 +325,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.09853,
-          "lon": 14.36201
+          "lat": 50.098525,
+          "lon": 14.362001,
+          "positionSource": "osm",
+          "iprLat": 50.09853,
+          "iprLon": 14.36201,
+          "osmDistance": 0.8
         },
         {
           "id": 3667,
@@ -280,8 +346,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.098551,
-          "lon": 14.362198
+          "lat": 50.098546,
+          "lon": 14.362208,
+          "positionSource": "osm",
+          "iprLat": 50.098551,
+          "iprLon": 14.362198,
+          "osmDistance": 0.9
         },
         {
           "id": 3817,
@@ -297,8 +367,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.098194,
-          "lon": 14.362098
+          "lat": 50.098197,
+          "lon": 14.362097,
+          "positionSource": "osm",
+          "iprLat": 50.098194,
+          "iprLon": 14.362098,
+          "osmDistance": 0.3
         },
         {
           "id": 3852,
@@ -315,7 +389,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.098211,
-          "lon": 14.362313
+          "lon": 14.362313,
+          "positionSource": "osm",
+          "iprLat": 50.098211,
+          "iprLon": 14.362313,
+          "osmDistance": 0
         },
         {
           "id": 3666,
@@ -331,8 +409,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.098178,
-          "lon": 14.362263
+          "lat": 50.098202,
+          "lon": 14.362252,
+          "positionSource": "osm",
+          "iprLat": 50.098178,
+          "iprLon": 14.362263,
+          "osmDistance": 2.8
         }
       ]
     },
@@ -343,14 +425,14 @@
         "C"
       ],
       "center": {
-        "lat": 50.04411,
-        "lon": 14.449204
+        "lat": 50.044129,
+        "lon": 14.44919
       },
       "bounds": [
-        14.44775,
-        50.043193,
-        14.450861,
-        50.044999
+        14.447693,
+        50.043171,
+        14.450843,
+        50.04505
       ],
       "entrances": [
         {
@@ -367,8 +449,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.043666,
-          "lon": 14.450861
+          "lat": 50.043665,
+          "lon": 14.450843,
+          "positionSource": "osm",
+          "iprLat": 50.043666,
+          "iprLon": 14.450861,
+          "osmDistance": 1.3
         },
         {
           "id": 3591,
@@ -384,8 +470,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.043388,
-          "lon": 14.449824
+          "lat": 50.043364,
+          "lon": 14.449801,
+          "positionSource": "osm",
+          "iprLat": 50.043388,
+          "iprLon": 14.449824,
+          "osmDistance": 3.1
         },
         {
           "id": 3768,
@@ -402,7 +492,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.043982,
-          "lon": 14.449314
+          "lon": 14.449314,
+          "positionSource": "ipr",
+          "iprLat": 50.043982,
+          "iprLon": 14.449314,
+          "osmDistance": null
         },
         {
           "id": 3592,
@@ -418,8 +512,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.043193,
-          "lon": 14.450139
+          "lat": 50.043171,
+          "lon": 14.450131,
+          "positionSource": "osm",
+          "iprLat": 50.043193,
+          "iprLon": 14.450139,
+          "osmDistance": 2.5
         },
         {
           "id": 3769,
@@ -435,8 +533,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.044581,
-          "lon": 14.449
+          "lat": 50.044603,
+          "lon": 14.449032,
+          "positionSource": "osm",
+          "iprLat": 50.044581,
+          "iprLon": 14.449,
+          "osmDistance": 3.3
         },
         {
           "id": 3534,
@@ -453,7 +555,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.044166,
-          "lon": 14.449139
+          "lon": 14.449139,
+          "positionSource": "ipr",
+          "iprLat": 50.044166,
+          "iprLon": 14.449139,
+          "osmDistance": null
         },
         {
           "id": 3767,
@@ -470,7 +576,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.044017,
-          "lon": 14.450126
+          "lon": 14.450126,
+          "positionSource": "ipr",
+          "iprLat": 50.044017,
+          "iprLon": 14.450126,
+          "osmDistance": null
         },
         {
           "id": 3590,
@@ -486,8 +596,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.044471,
-          "lon": 14.448083
+          "lat": 50.04448,
+          "lon": 14.448055,
+          "positionSource": "osm",
+          "iprLat": 50.044471,
+          "iprLon": 14.448083,
+          "osmDistance": 2.2
         },
         {
           "id": 3826,
@@ -503,8 +617,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.044638,
-          "lon": 14.447805
+          "lat": 50.044794,
+          "lon": 14.447693,
+          "positionSource": "osm",
+          "iprLat": 50.044638,
+          "iprLon": 14.447805,
+          "osmDistance": 19
         },
         {
           "id": 3598,
@@ -520,8 +638,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.044999,
-          "lon": 14.44775
+          "lat": 50.04505,
+          "lon": 14.447766,
+          "positionSource": "osm",
+          "iprLat": 50.044999,
+          "iprLon": 14.44775,
+          "osmDistance": 5.8
         }
       ]
     },
@@ -532,14 +654,14 @@
         "B"
       ],
       "center": {
-        "lat": 50.108988,
-        "lon": 14.577161
+        "lat": 50.108979,
+        "lon": 14.577164
       },
       "bounds": [
-        14.57626,
-        50.108764,
-        14.577621,
-        50.109168
+        14.576258,
+        50.108763,
+        14.577623,
+        50.109191
       ],
       "entrances": [
         {
@@ -556,8 +678,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.109168,
-          "lon": 14.577557
+          "lat": 50.109191,
+          "lon": 14.57755,
+          "positionSource": "osm",
+          "iprLat": 50.109168,
+          "iprLon": 14.577557,
+          "osmDistance": 2.6
         },
         {
           "id": 3782,
@@ -573,8 +699,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.108928,
-          "lon": 14.577621
+          "lat": 50.108926,
+          "lon": 14.577623,
+          "positionSource": "osm",
+          "iprLat": 50.108928,
+          "iprLon": 14.577621,
+          "osmDistance": 0.3
         },
         {
           "id": 3705,
@@ -590,8 +720,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.108764,
-          "lon": 14.576519
+          "lat": 50.108763,
+          "lon": 14.576521,
+          "positionSource": "osm",
+          "iprLat": 50.108764,
+          "iprLon": 14.576519,
+          "osmDistance": 0.2
         },
         {
           "id": 3706,
@@ -607,8 +741,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.108871,
-          "lon": 14.577333
+          "lat": 50.108868,
+          "lon": 14.577334,
+          "positionSource": "osm",
+          "iprLat": 50.108871,
+          "iprLon": 14.577333,
+          "osmDistance": 0.3
         },
         {
           "id": 3781,
@@ -624,8 +762,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.108907,
-          "lon": 14.57762
+          "lat": 50.108905,
+          "lon": 14.577618,
+          "positionSource": "osm",
+          "iprLat": 50.108907,
+          "iprLon": 14.57762,
+          "osmDistance": 0.3
         },
         {
           "id": 3708,
@@ -641,8 +783,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.10901,
-          "lon": 14.57626
+          "lat": 50.10897,
+          "lon": 14.576258,
+          "positionSource": "osm",
+          "iprLat": 50.10901,
+          "iprLon": 14.57626,
+          "osmDistance": 4.4
         },
         {
           "id": 3707,
@@ -658,8 +804,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.109089,
-          "lon": 14.576845
+          "lat": 50.109048,
+          "lon": 14.576858,
+          "positionSource": "osm",
+          "iprLat": 50.109089,
+          "iprLon": 14.576845,
+          "osmDistance": 4.6
         },
         {
           "id": 3709,
@@ -675,8 +825,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.109165,
-          "lon": 14.577532
+          "lat": 50.109158,
+          "lon": 14.57755,
+          "positionSource": "osm",
+          "iprLat": 50.109165,
+          "iprLon": 14.577532,
+          "osmDistance": 1.5
         }
       ]
     },
@@ -687,14 +841,14 @@
         "B"
       ],
       "center": {
-        "lat": 50.106528,
-        "lon": 14.492914
+        "lat": 50.106552,
+        "lon": 14.492918
       },
       "bounds": [
-        14.492792,
-        50.1064,
-        14.49299,
-        50.106605
+        14.492748,
+        50.106394,
+        14.493029,
+        50.106655
       ],
       "entrances": [
         {
@@ -711,8 +865,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.1064,
-          "lon": 14.49299
+          "lat": 50.106394,
+          "lon": 14.492976,
+          "positionSource": "osm",
+          "iprLat": 50.1064,
+          "iprLon": 14.49299,
+          "osmDistance": 1.2
         },
         {
           "id": 3634,
@@ -728,8 +886,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.10658,
-          "lon": 14.49296
+          "lat": 50.106608,
+          "lon": 14.493029,
+          "positionSource": "osm",
+          "iprLat": 50.10658,
+          "iprLon": 14.49296,
+          "osmDistance": 5.8
         },
         {
           "id": 3635,
@@ -745,8 +907,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.106605,
-          "lon": 14.492792
+          "lat": 50.106655,
+          "lon": 14.492748,
+          "positionSource": "osm",
+          "iprLat": 50.106605,
+          "iprLon": 14.492792,
+          "osmDistance": 6.4
         }
       ]
     },
@@ -757,14 +923,14 @@
         "A"
       ],
       "center": {
-        "lat": 50.100468,
-        "lon": 14.392626
+        "lat": 50.100467,
+        "lon": 14.392624
       },
       "bounds": [
-        14.391527,
-        50.100166,
-        14.394752,
-        50.100832
+        14.391533,
+        50.100164,
+        14.394729,
+        50.100818
       ],
       "entrances": [
         {
@@ -781,8 +947,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.100702,
-          "lon": 14.392008
+          "lat": 50.100695,
+          "lon": 14.39201,
+          "positionSource": "osm",
+          "iprLat": 50.100702,
+          "iprLon": 14.392008,
+          "osmDistance": 0.8
         },
         {
           "id": 3566,
@@ -798,8 +968,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.100416,
-          "lon": 14.391527
+          "lat": 50.100422,
+          "lon": 14.391533,
+          "positionSource": "osm",
+          "iprLat": 50.100416,
+          "iprLon": 14.391527,
+          "osmDistance": 0.8
         },
         {
           "id": 3567,
@@ -815,8 +989,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.100332,
-          "lon": 14.391528
+          "lat": 50.100335,
+          "lon": 14.391542,
+          "positionSource": "osm",
+          "iprLat": 50.100332,
+          "iprLon": 14.391528,
+          "osmDistance": 1.1
         },
         {
           "id": 3563,
@@ -832,8 +1010,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.100166,
-          "lon": 14.392
+          "lat": 50.100164,
+          "lon": 14.392015,
+          "positionSource": "osm",
+          "iprLat": 50.100166,
+          "iprLon": 14.392,
+          "osmDistance": 1.1
         },
         {
           "id": 3564,
@@ -849,8 +1031,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.100215,
-          "lon": 14.391653
+          "lat": 50.100212,
+          "lon": 14.391659,
+          "positionSource": "osm",
+          "iprLat": 50.100215,
+          "iprLon": 14.391653,
+          "osmDistance": 0.5
         },
         {
           "id": 3569,
@@ -866,8 +1052,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.100638,
-          "lon": 14.392804
+          "lat": 50.100642,
+          "lon": 14.392829,
+          "positionSource": "osm",
+          "iprLat": 50.100638,
+          "iprLon": 14.392804,
+          "osmDistance": 1.8
         },
         {
           "id": 3568,
@@ -883,8 +1073,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.100666,
-          "lon": 14.393166
+          "lat": 50.100664,
+          "lon": 14.393119,
+          "positionSource": "osm",
+          "iprLat": 50.100666,
+          "iprLon": 14.393166,
+          "osmDistance": 3.4
         },
         {
           "id": 3836,
@@ -900,8 +1094,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.100247,
-          "lon": 14.394752
+          "lat": 50.100251,
+          "lon": 14.394729,
+          "positionSource": "osm",
+          "iprLat": 50.100247,
+          "iprLon": 14.394752,
+          "osmDistance": 1.7
         },
         {
           "id": 3570,
@@ -917,8 +1115,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.100832,
-          "lon": 14.394194
+          "lat": 50.100818,
+          "lon": 14.39418,
+          "positionSource": "osm",
+          "iprLat": 50.100832,
+          "iprLon": 14.394194,
+          "osmDistance": 1.8
         }
       ]
     },
@@ -929,14 +1131,14 @@
         "A"
       ],
       "center": {
-        "lat": 50.075721,
-        "lon": 14.515444
+        "lat": 50.075676,
+        "lon": 14.515457
       },
       "bounds": [
-        14.515444,
-        50.075721,
-        14.515444,
-        50.075721
+        14.515457,
+        50.075676,
+        14.515457,
+        50.075676
       ],
       "entrances": [
         {
@@ -953,8 +1155,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.075721,
-          "lon": 14.515444
+          "lat": 50.075676,
+          "lon": 14.515457,
+          "positionSource": "osm",
+          "iprLat": 50.075721,
+          "iprLon": 14.515444,
+          "osmDistance": 5.1
         }
       ]
     },
@@ -965,14 +1171,14 @@
         "A"
       ],
       "center": {
-        "lat": 50.077899,
-        "lon": 14.461265
+        "lat": 50.077907,
+        "lon": 14.461271
       },
       "bounds": [
-        14.46094,
-        50.077572,
-        14.46144,
-        50.07819
+        14.460956,
+        50.07757,
+        14.461456,
+        50.078167
       ],
       "entrances": [
         {
@@ -989,8 +1195,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07808,
-          "lon": 14.4613
+          "lat": 50.078167,
+          "lon": 14.461293,
+          "positionSource": "osm",
+          "iprLat": 50.07808,
+          "iprLon": 14.4613,
+          "osmDistance": 9.6
         },
         {
           "id": 3527,
@@ -1006,8 +1216,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07819,
-          "lon": 14.46094
+          "lat": 50.078162,
+          "lon": 14.460956,
+          "positionSource": "osm",
+          "iprLat": 50.07819,
+          "iprLon": 14.46094,
+          "osmDistance": 3.3
         },
         {
           "id": 3531,
@@ -1023,8 +1237,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.077572,
-          "lon": 14.461132
+          "lat": 50.07757,
+          "lon": 14.461134,
+          "positionSource": "osm",
+          "iprLat": 50.077572,
+          "iprLon": 14.461132,
+          "osmDistance": 0.3
         },
         {
           "id": 3797,
@@ -1040,8 +1258,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.077694,
-          "lon": 14.461271
+          "lat": 50.077692,
+          "lon": 14.46127,
+          "positionSource": "osm",
+          "iprLat": 50.077694,
+          "iprLon": 14.461271,
+          "osmDistance": 0.2
         },
         {
           "id": 3530,
@@ -1058,7 +1280,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.07783,
-          "lon": 14.46144
+          "lon": 14.461456,
+          "positionSource": "osm",
+          "iprLat": 50.07783,
+          "iprLon": 14.46144,
+          "osmDistance": 1.1
         },
         {
           "id": 3529,
@@ -1074,8 +1300,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07792,
-          "lon": 14.46144
+          "lat": 50.077916,
+          "lon": 14.461451,
+          "positionSource": "osm",
+          "iprLat": 50.07792,
+          "iprLon": 14.46144,
+          "osmDistance": 0.9
         },
         {
           "id": 3528,
@@ -1091,8 +1321,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.078009,
-          "lon": 14.461335
+          "lat": 50.078012,
+          "lon": 14.461335,
+          "positionSource": "osm",
+          "iprLat": 50.078009,
+          "iprLon": 14.461335,
+          "osmDistance": 0.3
         }
       ]
     },
@@ -1104,13 +1338,13 @@
         "C"
       ],
       "center": {
-        "lat": 50.090269,
-        "lon": 14.439077
+        "lat": 50.090266,
+        "lon": 14.439069
       },
       "bounds": [
-        14.437389,
-        50.08959,
-        14.43972,
+        14.437398,
+        50.089593,
+        14.439747,
         50.09119
       ],
       "entrances": [
@@ -1129,7 +1363,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.09119,
-          "lon": 14.43947
+          "lon": 14.43936,
+          "positionSource": "osm",
+          "iprLat": 50.09119,
+          "iprLon": 14.43947,
+          "osmDistance": 7.9
         },
         {
           "id": 3607,
@@ -1145,8 +1383,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.09036,
-          "lon": 14.437389
+          "lat": 50.090334,
+          "lon": 14.437398,
+          "positionSource": "osm",
+          "iprLat": 50.09036,
+          "iprLon": 14.437389,
+          "osmDistance": 2.9
         },
         {
           "id": 3787,
@@ -1162,8 +1404,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08959,
-          "lon": 14.4394
+          "lat": 50.089593,
+          "lon": 14.43939,
+          "positionSource": "osm",
+          "iprLat": 50.08959,
+          "iprLon": 14.4394,
+          "osmDistance": 0.8
         },
         {
           "id": 3615,
@@ -1179,8 +1425,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08987,
-          "lon": 14.43955
+          "lat": 50.089864,
+          "lon": 14.439562,
+          "positionSource": "osm",
+          "iprLat": 50.08987,
+          "iprLon": 14.43955,
+          "osmDistance": 1.1
         },
         {
           "id": 3609,
@@ -1196,8 +1446,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.0901,
-          "lon": 14.43972
+          "lat": 50.090128,
+          "lon": 14.439747,
+          "positionSource": "osm",
+          "iprLat": 50.0901,
+          "iprLon": 14.43972,
+          "osmDistance": 3.6
         },
         {
           "id": 3753,
@@ -1213,8 +1467,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.09032,
-          "lon": 14.43892
+          "lat": 50.090303,
+          "lon": 14.438915,
+          "positionSource": "osm",
+          "iprLat": 50.09032,
+          "iprLon": 14.43892,
+          "osmDistance": 1.9
         },
         {
           "id": 3608,
@@ -1230,8 +1488,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.089638,
-          "lon": 14.4385
+          "lat": 50.089629,
+          "lon": 14.438516,
+          "positionSource": "osm",
+          "iprLat": 50.089638,
+          "iprLon": 14.4385,
+          "osmDistance": 1.5
         },
         {
           "id": 3613,
@@ -1247,8 +1509,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.09108,
-          "lon": 14.43967
+          "lat": 50.091084,
+          "lon": 14.439668,
+          "positionSource": "osm",
+          "iprLat": 50.09108,
+          "iprLon": 14.43967,
+          "osmDistance": 0.5
         }
       ]
     },
@@ -1259,14 +1525,14 @@
         "C"
       ],
       "center": {
-        "lat": 50.030771,
-        "lon": 14.527358
+        "lat": 50.030765,
+        "lon": 14.527327
       },
       "bounds": [
-        14.526213,
-        50.030504,
-        14.528306,
-        50.031035
+        14.525912,
+        50.03046,
+        14.528367,
+        50.031046
       ],
       "entrances": [
         {
@@ -1283,8 +1549,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.031,
-          "lon": 14.528306
+          "lat": 50.031005,
+          "lon": 14.528367,
+          "positionSource": "osm",
+          "iprLat": 50.031,
+          "iprLon": 14.528306,
+          "osmDistance": 4.4
         },
         {
           "id": 3770,
@@ -1300,8 +1570,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.031035,
-          "lon": 14.528198
+          "lat": 50.031046,
+          "lon": 14.528316,
+          "positionSource": "osm",
+          "iprLat": 50.031035,
+          "iprLon": 14.528198,
+          "osmDistance": 8.5
         },
         {
           "id": 3698,
@@ -1317,8 +1591,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.030504,
-          "lon": 14.526213
+          "lat": 50.03046,
+          "lon": 14.525912,
+          "positionSource": "osm",
+          "iprLat": 50.030504,
+          "iprLon": 14.526213,
+          "osmDistance": 22.1
         },
         {
           "id": 3699,
@@ -1334,8 +1612,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.030544,
-          "lon": 14.526713
+          "lat": 50.03055,
+          "lon": 14.526711,
+          "positionSource": "osm",
+          "iprLat": 50.030544,
+          "iprLon": 14.526713,
+          "osmDistance": 0.7
         }
       ]
     },
@@ -1346,13 +1628,13 @@
         "C"
       ],
       "center": {
-        "lat": 50.083608,
-        "lon": 14.434192
+        "lat": 50.083612,
+        "lon": 14.434176
       },
       "bounds": [
-        14.433798,
-        50.08316,
-        14.434482,
+        14.433736,
+        50.083159,
+        14.43448,
         50.083938
       ],
       "entrances": [
@@ -1370,8 +1652,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08316,
-          "lon": 14.433989
+          "lat": 50.083159,
+          "lon": 14.433989,
+          "positionSource": "osm",
+          "iprLat": 50.08316,
+          "iprLon": 14.433989,
+          "osmDistance": 0.1
         },
         {
           "id": 3670,
@@ -1387,8 +1673,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.083222,
-          "lon": 14.433798
+          "lat": 50.083236,
+          "lon": 14.433736,
+          "positionSource": "osm",
+          "iprLat": 50.083222,
+          "iprLon": 14.433798,
+          "osmDistance": 4.7
         },
         {
           "id": 3855,
@@ -1405,7 +1695,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.083836,
-          "lon": 14.434482
+          "lon": 14.43448,
+          "positionSource": "osm",
+          "iprLat": 50.083836,
+          "iprLon": 14.434482,
+          "osmDistance": 0.1
         },
         {
           "id": 3854,
@@ -1421,8 +1715,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.083899,
-          "lon": 14.434271
+          "lat": 50.083912,
+          "lon": 14.434226,
+          "positionSource": "osm",
+          "iprLat": 50.083899,
+          "iprLon": 14.434271,
+          "osmDistance": 3.5
         },
         {
           "id": 3856,
@@ -1439,7 +1737,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.083896,
-          "lon": 14.434477
+          "lon": 14.434477,
+          "positionSource": "ipr",
+          "iprLat": 50.083896,
+          "iprLon": 14.434477,
+          "osmDistance": null
         },
         {
           "id": 3764,
@@ -1456,7 +1758,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.083938,
-          "lon": 14.434347
+          "lon": 14.434347,
+          "positionSource": "ipr",
+          "iprLat": 50.083938,
+          "iprLon": 14.434347,
+          "osmDistance": null
         },
         {
           "id": 3858,
@@ -1473,7 +1779,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.083689,
-          "lon": 14.434445
+          "lon": 14.434445,
+          "positionSource": "ipr",
+          "iprLat": 50.083689,
+          "iprLon": 14.434445,
+          "osmDistance": null
         },
         {
           "id": 3857,
@@ -1489,8 +1799,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.083795,
-          "lon": 14.434138
+          "lat": 50.083812,
+          "lon": 14.434083,
+          "positionSource": "osm",
+          "iprLat": 50.083795,
+          "iprLon": 14.434138,
+          "osmDistance": 4.4
         },
         {
           "id": 3763,
@@ -1507,7 +1821,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.083273,
-          "lon": 14.434141
+          "lon": 14.434141,
+          "positionSource": "ipr",
+          "iprLat": 50.083273,
+          "iprLon": 14.434141,
+          "osmDistance": null
         },
         {
           "id": 3859,
@@ -1524,7 +1842,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.083368,
-          "lon": 14.433833
+          "lon": 14.433833,
+          "positionSource": "ipr",
+          "iprLat": 50.083368,
+          "iprLon": 14.433833,
+          "osmDistance": null
         }
       ]
     },
@@ -1535,14 +1857,14 @@
         "B"
       ],
       "center": {
-        "lat": 50.106281,
-        "lon": 14.537603
+        "lat": 50.106287,
+        "lon": 14.537606
       },
       "bounds": [
-        14.53724,
+        14.537258,
         50.106,
-        14.53793,
-        50.10669
+        14.537939,
+        50.106701
       ],
       "entrances": [
         {
@@ -1559,8 +1881,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.10642,
-          "lon": 14.53724
+          "lat": 50.106414,
+          "lon": 14.537258,
+          "positionSource": "osm",
+          "iprLat": 50.10642,
+          "iprLon": 14.53724,
+          "osmDistance": 1.4
         },
         {
           "id": 3646,
@@ -1576,8 +1902,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.10645,
-          "lon": 14.53793
+          "lat": 50.106456,
+          "lon": 14.537939,
+          "positionSource": "osm",
+          "iprLat": 50.10645,
+          "iprLon": 14.53793,
+          "osmDistance": 0.9
         },
         {
           "id": 3647,
@@ -1593,8 +1923,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.10624,
-          "lon": 14.53757
+          "lat": 50.106243,
+          "lon": 14.537586,
+          "positionSource": "osm",
+          "iprLat": 50.10624,
+          "iprLon": 14.53757,
+          "osmDistance": 1.2
         },
         {
           "id": 3648,
@@ -1610,8 +1944,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.10617,
-          "lon": 14.53761
+          "lat": 50.106173,
+          "lon": 14.537597,
+          "positionSource": "osm",
+          "iprLat": 50.10617,
+          "iprLon": 14.53761,
+          "osmDistance": 1
         },
         {
           "id": 3649,
@@ -1628,7 +1966,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.106,
-          "lon": 14.53778
+          "lon": 14.53778,
+          "positionSource": "ipr",
+          "iprLat": 50.106,
+          "iprLon": 14.53778,
+          "osmDistance": null
         },
         {
           "id": 3669,
@@ -1644,8 +1986,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.106,
-          "lon": 14.53742
+          "lat": 50.106024,
+          "lon": 14.537399,
+          "positionSource": "osm",
+          "iprLat": 50.106,
+          "iprLon": 14.53742,
+          "osmDistance": 3
         },
         {
           "id": 3532,
@@ -1661,8 +2007,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.10669,
-          "lon": 14.53767
+          "lat": 50.106701,
+          "lon": 14.537683,
+          "positionSource": "osm",
+          "iprLat": 50.10669,
+          "iprLon": 14.53767,
+          "osmDistance": 1.5
         }
       ]
     },
@@ -1673,14 +2023,14 @@
         "A"
       ],
       "center": {
-        "lat": 50.097329,
-        "lon": 14.404345
+        "lat": 50.09734,
+        "lon": 14.404344
       },
       "bounds": [
-        14.403957,
-        50.096999,
-        14.405361,
-        50.097787
+        14.403962,
+        50.097007,
+        14.405343,
+        50.097823
       ],
       "entrances": [
         {
@@ -1697,8 +2047,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.097397,
-          "lon": 14.403957
+          "lat": 50.097405,
+          "lon": 14.403962,
+          "positionSource": "osm",
+          "iprLat": 50.097397,
+          "iprLon": 14.403957,
+          "osmDistance": 1
         },
         {
           "id": 3756,
@@ -1714,8 +2068,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.097501,
-          "lon": 14.404521
+          "lat": 50.097511,
+          "lon": 14.404535,
+          "positionSource": "osm",
+          "iprLat": 50.097501,
+          "iprLon": 14.404521,
+          "osmDistance": 1.5
         },
         {
           "id": 3758,
@@ -1731,8 +2089,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.097787,
-          "lon": 14.40413
+          "lat": 50.097823,
+          "lon": 14.404112,
+          "positionSource": "osm",
+          "iprLat": 50.097787,
+          "iprLon": 14.40413,
+          "osmDistance": 4.2
         },
         {
           "id": 3810,
@@ -1748,8 +2110,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.096999,
-          "lon": 14.404416
+          "lat": 50.097007,
+          "lon": 14.404437,
+          "positionSource": "osm",
+          "iprLat": 50.096999,
+          "iprLon": 14.404416,
+          "osmDistance": 1.7
         },
         {
           "id": 3799,
@@ -1765,8 +2131,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.097123,
-          "lon": 14.404122
+          "lat": 50.097125,
+          "lon": 14.404119,
+          "positionSource": "osm",
+          "iprLat": 50.097123,
+          "iprLon": 14.404122,
+          "osmDistance": 0.3
         },
         {
           "id": 3754,
@@ -1782,8 +2152,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.09726,
-          "lon": 14.404062
+          "lat": 50.097262,
+          "lon": 14.404057,
+          "positionSource": "osm",
+          "iprLat": 50.09726,
+          "iprLon": 14.404062,
+          "osmDistance": 0.4
         },
         {
           "id": 3678,
@@ -1799,8 +2173,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.097166,
-          "lon": 14.405361
+          "lat": 50.097185,
+          "lon": 14.405343,
+          "positionSource": "osm",
+          "iprLat": 50.097166,
+          "iprLon": 14.405361,
+          "osmDistance": 2.5
         },
         {
           "id": 3757,
@@ -1816,8 +2194,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.097397,
-          "lon": 14.404191
+          "lat": 50.097401,
+          "lon": 14.404185,
+          "positionSource": "osm",
+          "iprLat": 50.097397,
+          "iprLon": 14.404191,
+          "osmDistance": 0.6
         }
       ]
     },
@@ -1829,13 +2211,13 @@
       ],
       "center": {
         "lat": 50.049918,
-        "lon": 14.341732
+        "lon": 14.341733
       },
       "bounds": [
-        14.34149,
+        14.341489,
         50.049865,
-        14.341902,
-        50.049986
+        14.341904,
+        50.049987
       ],
       "entrances": [
         {
@@ -1852,8 +2234,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.049986,
-          "lon": 14.341804
+          "lat": 50.049987,
+          "lon": 14.341805,
+          "positionSource": "osm",
+          "iprLat": 50.049986,
+          "iprLon": 14.341804,
+          "osmDistance": 0.1
         },
         {
           "id": 3587,
@@ -1869,8 +2255,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.049903,
-          "lon": 14.34149
+          "lat": 50.049902,
+          "lon": 14.341489,
+          "positionSource": "osm",
+          "iprLat": 50.049903,
+          "iprLon": 14.34149,
+          "osmDistance": 0.1
         },
         {
           "id": 3588,
@@ -1887,7 +2277,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.049865,
-          "lon": 14.341902
+          "lon": 14.341904,
+          "positionSource": "osm",
+          "iprLat": 50.049865,
+          "iprLon": 14.341902,
+          "osmDistance": 0.1
         }
       ]
     },
@@ -1898,14 +2292,14 @@
         "C"
       ],
       "center": {
-        "lat": 50.031099,
-        "lon": 14.491688
+        "lat": 50.031116,
+        "lon": 14.491646
       },
       "bounds": [
-        14.49116,
-        50.03081,
-        14.492256,
-        50.03143
+        14.491151,
+        50.030816,
+        14.492275,
+        50.031504
       ],
       "entrances": [
         {
@@ -1922,8 +2316,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.03084,
-          "lon": 14.49121
+          "lat": 50.030816,
+          "lon": 14.491274,
+          "positionSource": "osm",
+          "iprLat": 50.03084,
+          "iprLon": 14.49121,
+          "osmDistance": 5.3
         },
         {
           "id": 3772,
@@ -1939,8 +2337,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.03143,
-          "lon": 14.49195
+          "lat": 50.031504,
+          "lon": 14.491616,
+          "positionSource": "osm",
+          "iprLat": 50.03143,
+          "iprLon": 14.49195,
+          "osmDistance": 25.2
         },
         {
           "id": 3838,
@@ -1956,8 +2358,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.03143,
-          "lon": 14.49202
+          "lat": 50.031426,
+          "lon": 14.491967,
+          "positionSource": "osm",
+          "iprLat": 50.03143,
+          "iprLon": 14.49202,
+          "osmDistance": 3.8
         },
         {
           "id": 3537,
@@ -1973,8 +2379,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.03081,
-          "lon": 14.49128
+          "lat": 50.030854,
+          "lon": 14.491229,
+          "positionSource": "osm",
+          "iprLat": 50.03081,
+          "iprLon": 14.49128,
+          "osmDistance": 6.1
         },
         {
           "id": 3832,
@@ -1990,8 +2400,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.03097,
-          "lon": 14.49116
+          "lat": 50.030996,
+          "lon": 14.491151,
+          "positionSource": "osm",
+          "iprLat": 50.03097,
+          "iprLon": 14.49116,
+          "osmDistance": 2.9
         },
         {
           "id": 3536,
@@ -2007,8 +2421,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.031,
-          "lon": 14.49175
+          "lat": 50.031023,
+          "lon": 14.491772,
+          "positionSource": "osm",
+          "iprLat": 50.031,
+          "iprLon": 14.49175,
+          "osmDistance": 3
         },
         {
           "id": 3535,
@@ -2024,8 +2442,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.03106,
-          "lon": 14.49188
+          "lat": 50.031059,
+          "lon": 14.491884,
+          "positionSource": "osm",
+          "iprLat": 50.03106,
+          "iprLon": 14.49188,
+          "osmDistance": 0.3
         },
         {
           "id": 3786,
@@ -2041,8 +2463,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.031254,
-          "lon": 14.492256
+          "lat": 50.031247,
+          "lon": 14.492275,
+          "positionSource": "osm",
+          "iprLat": 50.031254,
+          "iprLon": 14.492256,
+          "osmDistance": 1.6
         }
       ]
     },
@@ -2053,14 +2479,14 @@
         "C"
       ],
       "center": {
-        "lat": 50.075172,
-        "lon": 14.430391
+        "lat": 50.075175,
+        "lon": 14.430384
       },
       "bounds": [
-        14.42992,
-        50.0741,
-        14.43058,
-        50.075589
+        14.429909,
+        50.074118,
+        14.430589,
+        50.075602
       ],
       "entrances": [
         {
@@ -2078,7 +2504,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.07534,
-          "lon": 14.430447
+          "lon": 14.430444,
+          "positionSource": "osm",
+          "iprLat": 50.07534,
+          "iprLon": 14.430447,
+          "osmDistance": 0.2
         },
         {
           "id": 3681,
@@ -2094,8 +2524,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07547,
-          "lon": 14.43058
+          "lat": 50.075466,
+          "lon": 14.430589,
+          "positionSource": "osm",
+          "iprLat": 50.07547,
+          "iprLon": 14.43058,
+          "osmDistance": 0.8
         },
         {
           "id": 3682,
@@ -2111,8 +2545,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.075589,
-          "lon": 14.43052
+          "lat": 50.075602,
+          "lon": 14.430475,
+          "positionSource": "osm",
+          "iprLat": 50.075589,
+          "iprLon": 14.43052,
+          "osmDistance": 3.5
         },
         {
           "id": 3679,
@@ -2128,8 +2566,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07536,
-          "lon": 14.42992
+          "lat": 50.075347,
+          "lon": 14.429909,
+          "positionSource": "osm",
+          "iprLat": 50.07536,
+          "iprLon": 14.42992,
+          "osmDistance": 1.6
         },
         {
           "id": 3760,
@@ -2145,8 +2587,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.0741,
-          "lon": 14.43049
+          "lat": 50.074118,
+          "lon": 14.430502,
+          "positionSource": "osm",
+          "iprLat": 50.0741,
+          "iprLon": 14.43049,
+          "osmDistance": 2.2
         }
       ]
     },
@@ -2157,14 +2603,14 @@
         "B"
       ],
       "center": {
-        "lat": 50.09729,
-        "lon": 14.46453
+        "lat": 50.097277,
+        "lon": 14.464545
       },
       "bounds": [
-        14.46453,
-        50.09729,
-        14.46453,
-        50.09729
+        14.464545,
+        50.097277,
+        14.464545,
+        50.097277
       ],
       "entrances": [
         {
@@ -2181,8 +2627,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.09729,
-          "lon": 14.46453
+          "lat": 50.097277,
+          "lon": 14.464545,
+          "positionSource": "osm",
+          "iprLat": 50.09729,
+          "iprLon": 14.46453,
+          "osmDistance": 1.8
         }
       ]
     },
@@ -2193,14 +2643,14 @@
         "B"
       ],
       "center": {
-        "lat": 50.054492,
-        "lon": 14.371036
+        "lat": 50.054566,
+        "lon": 14.371078
       },
       "bounds": [
-        14.371025,
-        50.054443,
-        14.371048,
-        50.054541
+        14.371018,
+        50.054441,
+        14.371139,
+        50.054692
       ],
       "entrances": [
         {
@@ -2217,13 +2667,17 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.054443,
-          "lon": 14.371025
+          "lat": 50.054441,
+          "lon": 14.371018,
+          "positionSource": "osm",
+          "iprLat": 50.054443,
+          "iprLon": 14.371025,
+          "osmDistance": 0.5
         },
         {
           "id": 3829,
-          "code": 1,
-          "ref": "U685S1E1",
+          "code": 2,
+          "ref": "U685S1E2",
           "label": "E2",
           "exit": "E2",
           "type": "street",
@@ -2234,8 +2688,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.054541,
-          "lon": 14.371048
+          "lat": 50.054692,
+          "lon": 14.371139,
+          "positionSource": "osm",
+          "iprLat": 50.054541,
+          "iprLon": 14.371048,
+          "osmDistance": 17.9
         }
       ]
     },
@@ -2246,14 +2704,14 @@
         "A"
       ],
       "center": {
-        "lat": 50.077287,
-        "lon": 14.449356
+        "lat": 50.077278,
+        "lon": 14.449352
       },
       "bounds": [
-        14.448579,
-        50.076999,
-        14.451002,
-        50.077666
+        14.448578,
+        50.077007,
+        14.450992,
+        50.077649
       ],
       "entrances": [
         {
@@ -2270,8 +2728,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.077666,
-          "lon": 14.448972
+          "lat": 50.077649,
+          "lon": 14.448968,
+          "positionSource": "osm",
+          "iprLat": 50.077666,
+          "iprLon": 14.448972,
+          "osmDistance": 1.9
         },
         {
           "id": 3685,
@@ -2287,8 +2749,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.077239,
-          "lon": 14.448579
+          "lat": 50.077237,
+          "lon": 14.448578,
+          "positionSource": "osm",
+          "iprLat": 50.077239,
+          "iprLon": 14.448579,
+          "osmDistance": 0.2
         },
         {
           "id": 3686,
@@ -2304,8 +2770,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.076999,
-          "lon": 14.448833
+          "lat": 50.077007,
+          "lon": 14.448828,
+          "positionSource": "osm",
+          "iprLat": 50.076999,
+          "iprLon": 14.448833,
+          "osmDistance": 1
         },
         {
           "id": 3794,
@@ -2321,8 +2791,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.077082,
-          "lon": 14.44925
+          "lat": 50.077054,
+          "lon": 14.449268,
+          "positionSource": "osm",
+          "iprLat": 50.077082,
+          "iprLon": 14.44925,
+          "osmDistance": 3.4
         },
         {
           "id": 3684,
@@ -2338,8 +2812,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.077277,
-          "lon": 14.4495
+          "lat": 50.07728,
+          "lon": 14.44948,
+          "positionSource": "osm",
+          "iprLat": 50.077277,
+          "iprLon": 14.4495,
+          "osmDistance": 1.5
         },
         {
           "id": 3853,
@@ -2355,8 +2833,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.077457,
-          "lon": 14.451002
+          "lat": 50.077439,
+          "lon": 14.450992,
+          "positionSource": "osm",
+          "iprLat": 50.077457,
+          "iprLon": 14.451002,
+          "osmDistance": 2.1
         }
       ]
     },
@@ -2367,14 +2849,14 @@
         "C"
       ],
       "center": {
-        "lat": 50.041844,
-        "lon": 14.460517
+        "lat": 50.041871,
+        "lon": 14.460525
       },
       "bounds": [
-        14.460393,
-        50.041794,
-        14.4606,
-        50.04188
+        14.460451,
+        50.041801,
+        14.460595,
+        50.041929
       ],
       "entrances": [
         {
@@ -2391,8 +2873,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.041794,
-          "lon": 14.4606
+          "lat": 50.041801,
+          "lon": 14.46053,
+          "positionSource": "osm",
+          "iprLat": 50.041794,
+          "iprLon": 14.4606,
+          "osmDistance": 5.1
         },
         {
           "id": 3811,
@@ -2408,8 +2894,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.041857,
-          "lon": 14.460559
+          "lat": 50.041882,
+          "lon": 14.460595,
+          "positionSource": "osm",
+          "iprLat": 50.041857,
+          "iprLon": 14.460559,
+          "osmDistance": 3.8
         },
         {
           "id": 3846,
@@ -2425,8 +2915,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.04188,
-          "lon": 14.460393
+          "lat": 50.041929,
+          "lon": 14.460451,
+          "positionSource": "osm",
+          "iprLat": 50.04188,
+          "iprLon": 14.460393,
+          "osmDistance": 6.8
         }
       ]
     },
@@ -2437,14 +2931,14 @@
         "B"
       ],
       "center": {
-        "lat": 50.0746,
-        "lon": 14.417198
+        "lat": 50.074599,
+        "lon": 14.417192
       },
       "bounds": [
-        14.414555,
-        50.072693,
-        14.41953,
-        50.07604
+        14.414544,
+        50.072687,
+        14.419544,
+        50.076043
       ],
       "entrances": [
         {
@@ -2461,8 +2955,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07525,
-          "lon": 14.41877
+          "lat": 50.07528,
+          "lon": 14.418783,
+          "positionSource": "osm",
+          "iprLat": 50.07525,
+          "iprLon": 14.41877,
+          "osmDistance": 3.4
         },
         {
           "id": 3690,
@@ -2478,8 +2976,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07547,
-          "lon": 14.41921
+          "lat": 50.075467,
+          "lon": 14.41921,
+          "positionSource": "osm",
+          "iprLat": 50.07547,
+          "iprLon": 14.41921,
+          "osmDistance": 0.3
         },
         {
           "id": 3812,
@@ -2495,8 +2997,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07603,
-          "lon": 14.41953
+          "lat": 50.076039,
+          "lon": 14.419544,
+          "positionSource": "osm",
+          "iprLat": 50.07603,
+          "iprLon": 14.41953,
+          "osmDistance": 1.4
         },
         {
           "id": 3694,
@@ -2512,8 +3018,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07604,
-          "lon": 14.41895
+          "lat": 50.076043,
+          "lon": 14.418934,
+          "positionSource": "osm",
+          "iprLat": 50.07604,
+          "iprLon": 14.41895,
+          "osmDistance": 1.2
         },
         {
           "id": 3692,
@@ -2529,8 +3039,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07571,
-          "lon": 14.41841
+          "lat": 50.075705,
+          "lon": 14.41842,
+          "positionSource": "osm",
+          "iprLat": 50.07571,
+          "iprLon": 14.41841,
+          "osmDistance": 0.9
         },
         {
           "id": 3689,
@@ -2546,8 +3060,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07375,
-          "lon": 14.4152
+          "lat": 50.073719,
+          "lon": 14.415182,
+          "positionSource": "osm",
+          "iprLat": 50.07375,
+          "iprLon": 14.4152,
+          "osmDistance": 3.7
         },
         {
           "id": 3693,
@@ -2563,8 +3081,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.073332,
-          "lon": 14.414555
+          "lat": 50.073327,
+          "lon": 14.414545,
+          "positionSource": "osm",
+          "iprLat": 50.073332,
+          "iprLon": 14.414555,
+          "osmDistance": 0.9
         },
         {
           "id": 3688,
@@ -2580,8 +3102,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.073166,
-          "lon": 14.414555
+          "lat": 50.073161,
+          "lon": 14.414544,
+          "positionSource": "osm",
+          "iprLat": 50.073166,
+          "iprLon": 14.414555,
+          "osmDistance": 1
         },
         {
           "id": 3687,
@@ -2597,8 +3123,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.072693,
-          "lon": 14.415139
+          "lat": 50.072687,
+          "lon": 14.415108,
+          "positionSource": "osm",
+          "iprLat": 50.072693,
+          "iprLon": 14.415139,
+          "osmDistance": 2.3
         },
         {
           "id": 3839,
@@ -2615,7 +3145,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.074564,
-          "lon": 14.417657
+          "lon": 14.417653,
+          "positionSource": "osm",
+          "iprLat": 50.074564,
+          "iprLon": 14.417657,
+          "osmDistance": 0.3
         }
       ]
     },
@@ -2626,12 +3160,12 @@
         "C"
       ],
       "center": {
-        "lat": 50.124242,
-        "lon": 14.454126
+        "lat": 50.124238,
+        "lon": 14.454125
       },
       "bounds": [
-        14.451778,
-        50.123277,
+        14.451769,
+        50.123265,
         14.456222,
         50.125138
       ],
@@ -2650,8 +3184,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.12411,
-          "lon": 14.452555
+          "lat": 50.124112,
+          "lon": 14.452563,
+          "positionSource": "osm",
+          "iprLat": 50.12411,
+          "iprLon": 14.452555,
+          "osmDistance": 0.6
         },
         {
           "id": 3602,
@@ -2667,8 +3205,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.12411,
-          "lon": 14.451778
+          "lat": 50.124118,
+          "lon": 14.451769,
+          "positionSource": "osm",
+          "iprLat": 50.12411,
+          "iprLon": 14.451778,
+          "osmDistance": 1.1
         },
         {
           "id": 3603,
@@ -2684,8 +3226,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.123277,
-          "lon": 14.452305
+          "lat": 50.123265,
+          "lon": 14.452322,
+          "positionSource": "osm",
+          "iprLat": 50.123277,
+          "iprLon": 14.452305,
+          "osmDistance": 1.8
         },
         {
           "id": 3604,
@@ -2701,8 +3247,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.123443,
-          "lon": 14.452861
+          "lat": 50.123435,
+          "lon": 14.452879,
+          "positionSource": "osm",
+          "iprLat": 50.123443,
+          "iprLon": 14.452861,
+          "osmDistance": 1.6
         },
         {
           "id": 3605,
@@ -2718,8 +3268,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.123693,
-          "lon": 14.452861
+          "lat": 50.123679,
+          "lon": 14.452877,
+          "positionSource": "osm",
+          "iprLat": 50.123693,
+          "iprLon": 14.452861,
+          "osmDistance": 1.9
         },
         {
           "id": 3599,
@@ -2736,7 +3290,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.1246,
-          "lon": 14.456088
+          "lon": 14.456069,
+          "positionSource": "osm",
+          "iprLat": 50.1246,
+          "iprLon": 14.456088,
+          "osmDistance": 1.4
         },
         {
           "id": 3828,
@@ -2752,8 +3310,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.124662,
-          "lon": 14.455785
+          "lat": 50.124665,
+          "lon": 14.455785,
+          "positionSource": "osm",
+          "iprLat": 50.124662,
+          "iprLon": 14.455785,
+          "osmDistance": 0.3
         },
         {
           "id": 3596,
@@ -2770,7 +3332,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.124971,
-          "lon": 14.455694
+          "lon": 14.455694,
+          "positionSource": "ipr",
+          "iprLat": 50.124971,
+          "iprLon": 14.455694,
+          "osmDistance": 41.7
         },
         {
           "id": 3597,
@@ -2787,7 +3353,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.125138,
-          "lon": 14.456222
+          "lon": 14.456222,
+          "positionSource": "ipr",
+          "iprLat": 50.125138,
+          "iprLon": 14.456222,
+          "osmDistance": 41.8
         },
         {
           "id": 3600,
@@ -2803,8 +3373,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.124416,
-          "lon": 14.455111
+          "lat": 50.1244,
+          "lon": 14.455068,
+          "positionSource": "osm",
+          "iprLat": 50.124416,
+          "iprLon": 14.455111,
+          "osmDistance": 3.5
         }
       ]
     },
@@ -2815,14 +3389,14 @@
         "B"
       ],
       "center": {
-        "lat": 50.11043,
-        "lon": 14.515107
+        "lat": 50.110429,
+        "lon": 14.515109
       },
       "bounds": [
-        14.515107,
-        50.11043,
-        14.515107,
-        50.11043
+        14.515109,
+        50.110429,
+        14.515109,
+        50.110429
       ],
       "entrances": [
         {
@@ -2839,8 +3413,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.11043,
-          "lon": 14.515107
+          "lat": 50.110429,
+          "lon": 14.515109,
+          "positionSource": "osm",
+          "iprLat": 50.11043,
+          "iprLon": 14.515107,
+          "osmDistance": 0.2
         }
       ]
     },
@@ -2851,14 +3429,14 @@
         "B"
       ],
       "center": {
-        "lat": 50.093623,
-        "lon": 14.4517
+        "lat": 50.093572,
+        "lon": 14.451721
       },
       "bounds": [
-        14.45158,
-        50.09358,
-        14.45178,
-        50.09366
+        14.451605,
+        50.093561,
+        14.451787,
+        50.093591
       ],
       "entrances": [
         {
@@ -2875,8 +3453,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.09358,
-          "lon": 14.45178
+          "lat": 50.093563,
+          "lon": 14.451787,
+          "positionSource": "osm",
+          "iprLat": 50.09358,
+          "iprLon": 14.45178,
+          "osmDistance": 1.9
         },
         {
           "id": 3620,
@@ -2892,8 +3474,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.09366,
-          "lon": 14.45174
+          "lat": 50.093591,
+          "lon": 14.451772,
+          "positionSource": "osm",
+          "iprLat": 50.09366,
+          "iprLon": 14.45174,
+          "osmDistance": 8
         },
         {
           "id": 3619,
@@ -2909,8 +3495,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.09363,
-          "lon": 14.45158
+          "lat": 50.093561,
+          "lon": 14.451605,
+          "positionSource": "osm",
+          "iprLat": 50.09363,
+          "iprLon": 14.45158,
+          "osmDistance": 7.8
         }
       ]
     },
@@ -2921,14 +3511,14 @@
         "C"
       ],
       "center": {
-        "lat": 50.126503,
-        "lon": 14.46981
+        "lat": 50.126501,
+        "lon": 14.469816
       },
       "bounds": [
-        14.468833,
-        50.126193,
-        14.470333,
-        50.126803
+        14.468846,
+        50.12619,
+        14.470301,
+        50.126806
       ],
       "entrances": [
         {
@@ -2945,8 +3535,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.126193,
-          "lon": 14.469472
+          "lat": 50.12619,
+          "lon": 14.469549,
+          "positionSource": "osm",
+          "iprLat": 50.126193,
+          "iprLon": 14.469472,
+          "osmDistance": 5.5
         },
         {
           "id": 3557,
@@ -2962,8 +3556,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.126249,
-          "lon": 14.470333
+          "lat": 50.126251,
+          "lon": 14.470301,
+          "positionSource": "osm",
+          "iprLat": 50.126249,
+          "iprLon": 14.470333,
+          "osmDistance": 2.3
         },
         {
           "id": 3833,
@@ -2979,8 +3577,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.126388,
-          "lon": 14.470027
+          "lat": 50.126387,
+          "lon": 14.470026,
+          "positionSource": "osm",
+          "iprLat": 50.126388,
+          "iprLon": 14.470027,
+          "osmDistance": 0.1
         },
         {
           "id": 3542,
@@ -2996,8 +3598,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.126471,
-          "lon": 14.470028
+          "lat": 50.126473,
+          "lon": 14.470015,
+          "positionSource": "osm",
+          "iprLat": 50.126471,
+          "iprLon": 14.470028,
+          "osmDistance": 1
         },
         {
           "id": 3541,
@@ -3013,8 +3619,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.126638,
-          "lon": 14.470222
+          "lat": 50.126644,
+          "lon": 14.470214,
+          "positionSource": "osm",
+          "iprLat": 50.126638,
+          "iprLon": 14.470222,
+          "osmDistance": 0.9
         },
         {
           "id": 3540,
@@ -3030,8 +3640,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.126803,
-          "lon": 14.469679
+          "lat": 50.126806,
+          "lon": 14.469677,
+          "positionSource": "osm",
+          "iprLat": 50.126803,
+          "iprLon": 14.469679,
+          "osmDistance": 0.4
         },
         {
           "id": 3539,
@@ -3047,8 +3661,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.12661,
-          "lon": 14.468833
+          "lat": 50.126602,
+          "lon": 14.468846,
+          "positionSource": "osm",
+          "iprLat": 50.12661,
+          "iprLon": 14.468833,
+          "osmDistance": 1.3
         },
         {
           "id": 3558,
@@ -3064,8 +3682,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.12667,
-          "lon": 14.46989
+          "lat": 50.126652,
+          "lon": 14.469899,
+          "positionSource": "osm",
+          "iprLat": 50.12667,
+          "iprLon": 14.46989,
+          "osmDistance": 2.1
         }
       ]
     },
@@ -3076,14 +3698,14 @@
         "C"
       ],
       "center": {
-        "lat": 50.125171,
-        "lon": 14.516158
+        "lat": 50.125186,
+        "lon": 14.516145
       },
       "bounds": [
-        14.51561,
-        50.12481,
-        14.51687,
-        50.12571
+        14.515562,
+        50.124817,
+        14.516861,
+        50.125696
       ],
       "entrances": [
         {
@@ -3100,8 +3722,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.12486,
-          "lon": 14.51636
+          "lat": 50.124881,
+          "lon": 14.516356,
+          "positionSource": "osm",
+          "iprLat": 50.12486,
+          "iprLon": 14.51636,
+          "osmDistance": 2.3
         },
         {
           "id": 3723,
@@ -3117,8 +3743,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.12481,
-          "lon": 14.51678
+          "lat": 50.124817,
+          "lon": 14.516761,
+          "positionSource": "osm",
+          "iprLat": 50.12481,
+          "iprLon": 14.51678,
+          "osmDistance": 1.6
         },
         {
           "id": 3724,
@@ -3134,8 +3764,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.1252,
-          "lon": 14.51687
+          "lat": 50.125271,
+          "lon": 14.516861,
+          "positionSource": "osm",
+          "iprLat": 50.1252,
+          "iprLon": 14.51687,
+          "osmDistance": 7.9
         },
         {
           "id": 3630,
@@ -3151,8 +3785,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.12531,
-          "lon": 14.51631
+          "lat": 50.12539,
+          "lon": 14.516314,
+          "positionSource": "osm",
+          "iprLat": 50.12531,
+          "iprLon": 14.51631,
+          "osmDistance": 8.8
         },
         {
           "id": 3727,
@@ -3168,8 +3806,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.12571,
-          "lon": 14.51567
+          "lat": 50.125696,
+          "lon": 14.515673,
+          "positionSource": "osm",
+          "iprLat": 50.12571,
+          "iprLon": 14.51567,
+          "osmDistance": 1.6
         },
         {
           "id": 3726,
@@ -3185,8 +3827,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.12537,
-          "lon": 14.51577
+          "lat": 50.125306,
+          "lon": 14.515744,
+          "positionSource": "osm",
+          "iprLat": 50.12537,
+          "iprLon": 14.51577,
+          "osmDistance": 7.3
         },
         {
           "id": 3725,
@@ -3202,8 +3848,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.12516,
-          "lon": 14.51561
+          "lat": 50.125165,
+          "lon": 14.515562,
+          "positionSource": "osm",
+          "iprLat": 50.12516,
+          "iprLon": 14.51561,
+          "osmDistance": 3.5
         },
         {
           "id": 3629,
@@ -3219,8 +3869,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.12495,
-          "lon": 14.51589
+          "lat": 50.12496,
+          "lon": 14.515891,
+          "positionSource": "osm",
+          "iprLat": 50.12495,
+          "iprLon": 14.51589,
+          "osmDistance": 1.1
         }
       ]
     },
@@ -3231,14 +3885,14 @@
         "B"
       ],
       "center": {
-        "lat": 50.045241,
-        "lon": 14.322395
+        "lat": 50.045207,
+        "lon": 14.322463
       },
       "bounds": [
-        14.32214,
-        50.044985,
-        14.322784,
-        50.045362
+        14.322143,
+        50.044983,
+        14.322783,
+        50.045385
       ],
       "entrances": [
         {
@@ -3255,8 +3909,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.044985,
-          "lon": 14.322784
+          "lat": 50.044983,
+          "lon": 14.322783,
+          "positionSource": "osm",
+          "iprLat": 50.044985,
+          "iprLon": 14.322784,
+          "osmDistance": 0.2
         },
         {
           "id": 3849,
@@ -3272,8 +3930,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.045361,
-          "lon": 14.322364
+          "lat": 50.045385,
+          "lon": 14.322391,
+          "positionSource": "osm",
+          "iprLat": 50.045361,
+          "iprLon": 14.322364,
+          "osmDistance": 3.3
         },
         {
           "id": 3729,
@@ -3289,8 +3951,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.04517,
-          "lon": 14.32214
+          "lat": 50.04518,
+          "lon": 14.322143,
+          "positionSource": "osm",
+          "iprLat": 50.04517,
+          "iprLon": 14.32214,
+          "osmDistance": 1.1
         },
         {
           "id": 3805,
@@ -3306,8 +3972,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.045325,
-          "lon": 14.322382
+          "lat": 50.04517,
+          "lon": 14.322684,
+          "positionSource": "osm",
+          "iprLat": 50.045325,
+          "iprLon": 14.322382,
+          "osmDistance": 27.6
         },
         {
           "id": 3848,
@@ -3323,8 +3993,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.045362,
-          "lon": 14.322303
+          "lat": 50.045315,
+          "lon": 14.322313,
+          "positionSource": "osm",
+          "iprLat": 50.045362,
+          "iprLon": 14.322303,
+          "osmDistance": 5.2
         }
       ]
     },
@@ -3335,14 +4009,14 @@
         "B"
       ],
       "center": {
-        "lat": 50.0446,
-        "lon": 14.331593
+        "lat": 50.044591,
+        "lon": 14.331577
       },
       "bounds": [
-        14.33156,
-        50.04453,
-        14.33161,
-        50.04469
+        14.33155,
+        50.044523,
+        14.331599,
+        50.044674
       ],
       "entrances": [
         {
@@ -3359,8 +4033,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.04453,
-          "lon": 14.33161
+          "lat": 50.044523,
+          "lon": 14.331582,
+          "positionSource": "osm",
+          "iprLat": 50.04453,
+          "iprLon": 14.33161,
+          "osmDistance": 2.1
         },
         {
           "id": 3697,
@@ -3376,8 +4054,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.04469,
-          "lon": 14.33156
+          "lat": 50.044674,
+          "lon": 14.33155,
+          "positionSource": "osm",
+          "iprLat": 50.04469,
+          "iprLon": 14.33156,
+          "osmDistance": 1.9
         },
         {
           "id": 3695,
@@ -3393,8 +4075,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.04458,
-          "lon": 14.33161
+          "lat": 50.044576,
+          "lon": 14.331599,
+          "positionSource": "osm",
+          "iprLat": 50.04458,
+          "iprLon": 14.33161,
+          "osmDistance": 0.9
         }
       ]
     },
@@ -3405,14 +4091,14 @@
         "A"
       ],
       "center": {
-        "lat": 50.090805,
+        "lat": 50.090806,
         "lon": 14.409396
       },
       "bounds": [
         14.409396,
-        50.090805,
+        50.090806,
         14.409396,
-        50.090805
+        50.090806
       ],
       "entrances": [
         {
@@ -3429,8 +4115,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.090805,
-          "lon": 14.409396
+          "lat": 50.090806,
+          "lon": 14.409396,
+          "positionSource": "osm",
+          "iprLat": 50.090805,
+          "iprLon": 14.409396,
+          "osmDistance": 0.1
         }
       ]
     },
@@ -3442,14 +4132,14 @@
         "B"
       ],
       "center": {
-        "lat": 50.083169,
-        "lon": 14.424455
+        "lat": 50.083163,
+        "lon": 14.42445
       },
       "bounds": [
-        14.42142,
-        50.08189,
-        14.42661,
-        50.084596
+        14.421454,
+        50.081872,
+        14.426624,
+        50.084597
       ],
       "entrances": [
         {
@@ -3466,8 +4156,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08388,
-          "lon": 14.42284
+          "lat": 50.083892,
+          "lon": 14.422846,
+          "positionSource": "osm",
+          "iprLat": 50.08388,
+          "iprLon": 14.42284,
+          "osmDistance": 1.4
         },
         {
           "id": 3671,
@@ -3483,8 +4177,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08381,
-          "lon": 14.42303
+          "lat": 50.083812,
+          "lon": 14.423027,
+          "positionSource": "osm",
+          "iprLat": 50.08381,
+          "iprLon": 14.42303,
+          "osmDistance": 0.3
         },
         {
           "id": 3804,
@@ -3500,8 +4198,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08382,
-          "lon": 14.42366
+          "lat": 50.083731,
+          "lon": 14.423669,
+          "positionSource": "osm",
+          "iprLat": 50.08382,
+          "iprLon": 14.42366,
+          "osmDistance": 9.9
         },
         {
           "id": 3720,
@@ -3517,8 +4219,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08406,
-          "lon": 14.42416
+          "lat": 50.08409,
+          "lon": 14.424142,
+          "positionSource": "osm",
+          "iprLat": 50.08406,
+          "iprLon": 14.42416,
+          "osmDistance": 3.6
         },
         {
           "id": 3721,
@@ -3534,8 +4240,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08443,
-          "lon": 14.4241
+          "lat": 50.084406,
+          "lon": 14.424076,
+          "positionSource": "osm",
+          "iprLat": 50.08443,
+          "iprLon": 14.4241,
+          "osmDistance": 3.2
         },
         {
           "id": 3722,
@@ -3551,8 +4261,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.084596,
-          "lon": 14.423859
+          "lat": 50.084597,
+          "lon": 14.423859,
+          "positionSource": "osm",
+          "iprLat": 50.084596,
+          "iprLon": 14.423859,
+          "osmDistance": 0.1
         },
         {
           "id": 3842,
@@ -3568,8 +4282,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.084473,
-          "lon": 14.423133
+          "lat": 50.084483,
+          "lon": 14.423119,
+          "positionSource": "osm",
+          "iprLat": 50.084473,
+          "iprLon": 14.423133,
+          "osmDistance": 1.5
         },
         {
           "id": 3736,
@@ -3585,8 +4303,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.084569,
-          "lon": 14.423227
+          "lat": 50.084568,
+          "lon": 14.423218,
+          "positionSource": "osm",
+          "iprLat": 50.084569,
+          "iprLon": 14.423227,
+          "osmDistance": 0.7
         },
         {
           "id": 3581,
@@ -3602,8 +4324,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.083025,
-          "lon": 14.42142
+          "lat": 50.083031,
+          "lon": 14.421454,
+          "positionSource": "osm",
+          "iprLat": 50.083025,
+          "iprLon": 14.42142,
+          "osmDistance": 2.5
         },
         {
           "id": 3582,
@@ -3619,8 +4345,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08284,
-          "lon": 14.42173
+          "lat": 50.08285,
+          "lon": 14.421754,
+          "positionSource": "osm",
+          "iprLat": 50.08284,
+          "iprLon": 14.42173,
+          "osmDistance": 2
         },
         {
           "id": 3580,
@@ -3636,8 +4366,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08304,
-          "lon": 14.42244
+          "lat": 50.083035,
+          "lon": 14.422394,
+          "positionSource": "osm",
+          "iprLat": 50.08304,
+          "iprLon": 14.42244,
+          "osmDistance": 3.3
         },
         {
           "id": 3579,
@@ -3653,8 +4387,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.082426,
-          "lon": 14.425616
+          "lat": 50.082429,
+          "lon": 14.425627,
+          "positionSource": "osm",
+          "iprLat": 50.082426,
+          "iprLon": 14.425616,
+          "osmDistance": 0.9
         },
         {
           "id": 3578,
@@ -3670,8 +4408,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.082024,
-          "lon": 14.425614
+          "lat": 50.081987,
+          "lon": 14.425572,
+          "positionSource": "osm",
+          "iprLat": 50.082024,
+          "iprLon": 14.425614,
+          "osmDistance": 5.1
         },
         {
           "id": 3610,
@@ -3687,8 +4429,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08189,
-          "lon": 14.42577
+          "lat": 50.081872,
+          "lon": 14.425753,
+          "positionSource": "osm",
+          "iprLat": 50.08189,
+          "iprLon": 14.42577,
+          "osmDistance": 2.3
         },
         {
           "id": 3577,
@@ -3704,8 +4450,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08196,
-          "lon": 14.42622
+          "lat": 50.081978,
+          "lon": 14.426208,
+          "positionSource": "osm",
+          "iprLat": 50.08196,
+          "iprLon": 14.42622,
+          "osmDistance": 2.2
         },
         {
           "id": 3676,
@@ -3721,8 +4471,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08208,
-          "lon": 14.42642
+          "lat": 50.0821,
+          "lon": 14.426467,
+          "positionSource": "osm",
+          "iprLat": 50.08208,
+          "iprLon": 14.42642,
+          "osmDistance": 4
         },
         {
           "id": 3675,
@@ -3739,7 +4493,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.08214,
-          "lon": 14.4265
+          "lon": 14.4265,
+          "positionSource": "ipr",
+          "iprLat": 50.08214,
+          "iprLon": 14.4265,
+          "osmDistance": null
         },
         {
           "id": 3674,
@@ -3755,8 +4513,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08235,
-          "lon": 14.42656
+          "lat": 50.08236,
+          "lon": 14.426557,
+          "positionSource": "osm",
+          "iprLat": 50.08235,
+          "iprLon": 14.42656,
+          "osmDistance": 1.1
         },
         {
           "id": 3673,
@@ -3772,8 +4534,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08267,
-          "lon": 14.42661
+          "lat": 50.08263,
+          "lon": 14.426624,
+          "positionSource": "osm",
+          "iprLat": 50.08267,
+          "iprLon": 14.42661,
+          "osmDistance": 4.5
         },
         {
           "id": 3672,
@@ -3789,8 +4555,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08287,
-          "lon": 14.42655
+          "lat": 50.082842,
+          "lon": 14.426489,
+          "positionSource": "osm",
+          "iprLat": 50.08287,
+          "iprLon": 14.42655,
+          "osmDistance": 5.3
         },
         {
           "id": 3759,
@@ -3806,8 +4576,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08359,
-          "lon": 14.4241
+          "lat": 50.083591,
+          "lon": 14.424091,
+          "positionSource": "osm",
+          "iprLat": 50.08359,
+          "iprLon": 14.4241,
+          "osmDistance": 0.7
         }
       ]
     },
@@ -3819,14 +4593,14 @@
         "C"
       ],
       "center": {
-        "lat": 50.079583,
+        "lat": 50.079574,
         "lon": 14.430854
       },
       "bounds": [
-        14.42957,
-        50.07865,
-        14.43202,
-        50.08064
+        14.429568,
+        50.078656,
+        14.432001,
+        50.080649
       ],
       "entrances": [
         {
@@ -3843,8 +4617,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07987,
-          "lon": 14.43001
+          "lat": 50.079829,
+          "lon": 14.43005,
+          "positionSource": "osm",
+          "iprLat": 50.07987,
+          "iprLon": 14.43001,
+          "osmDistance": 5.4
         },
         {
           "id": 3743,
@@ -3860,8 +4638,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07952,
-          "lon": 14.42957
+          "lat": 50.079509,
+          "lon": 14.429568,
+          "positionSource": "osm",
+          "iprLat": 50.07952,
+          "iprLon": 14.42957,
+          "osmDistance": 1.2
         },
         {
           "id": 3742,
@@ -3877,8 +4659,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07865,
-          "lon": 14.42996
+          "lat": 50.078656,
+          "lon": 14.429964,
+          "positionSource": "osm",
+          "iprLat": 50.07865,
+          "iprLon": 14.42996,
+          "osmDistance": 0.7
         },
         {
           "id": 3745,
@@ -3895,7 +4681,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.07939,
-          "lon": 14.43135
+          "lon": 14.43135,
+          "positionSource": "ipr",
+          "iprLat": 50.07939,
+          "iprLon": 14.43135,
+          "osmDistance": null
         },
         {
           "id": 3746,
@@ -3911,8 +4701,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07978,
-          "lon": 14.43151
+          "lat": 50.079766,
+          "lon": 14.431484,
+          "positionSource": "osm",
+          "iprLat": 50.07978,
+          "iprLon": 14.43151,
+          "osmDistance": 2.4
         },
         {
           "id": 3747,
@@ -3928,8 +4722,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07923,
-          "lon": 14.43202
+          "lat": 50.079221,
+          "lon": 14.432001,
+          "positionSource": "osm",
+          "iprLat": 50.07923,
+          "iprLon": 14.43202,
+          "osmDistance": 1.7
         },
         {
           "id": 3710,
@@ -3945,8 +4743,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08064,
-          "lon": 14.43156
+          "lat": 50.080649,
+          "lon": 14.43156,
+          "positionSource": "osm",
+          "iprLat": 50.08064,
+          "iprLon": 14.43156,
+          "osmDistance": 1
         }
       ]
     },
@@ -3957,14 +4759,14 @@
         "C"
       ],
       "center": {
-        "lat": 50.109028,
-        "lon": 14.440301
+        "lat": 50.109045,
+        "lon": 14.44025
       },
       "bounds": [
-        14.43931,
-        50.10831,
-        14.440826,
-        50.10978
+        14.4393,
+        50.108322,
+        14.440825,
+        50.109783
       ],
       "entrances": [
         {
@@ -3981,8 +4783,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.10831,
-          "lon": 14.44042
+          "lat": 50.108375,
+          "lon": 14.440399,
+          "positionSource": "osm",
+          "iprLat": 50.10831,
+          "iprLon": 14.44042,
+          "osmDistance": 7.3
         },
         {
           "id": 3525,
@@ -3998,8 +4804,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.10831,
-          "lon": 14.44064
+          "lat": 50.108322,
+          "lon": 14.440618,
+          "positionSource": "osm",
+          "iprLat": 50.10831,
+          "iprLon": 14.44064,
+          "osmDistance": 2.1
         },
         {
           "id": 3526,
@@ -4016,7 +4826,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.108409,
-          "lon": 14.440826
+          "lon": 14.440825,
+          "positionSource": "osm",
+          "iprLat": 50.108409,
+          "iprLon": 14.440826,
+          "osmDistance": 0.1
         },
         {
           "id": 3522,
@@ -4032,8 +4846,12 @@
           "elevator": 2,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.10972,
-          "lon": 14.44047
+          "lat": 50.109728,
+          "lon": 14.440446,
+          "positionSource": "osm",
+          "iprLat": 50.10972,
+          "iprLon": 14.44047,
+          "osmDistance": 1.9
         },
         {
           "id": 3523,
@@ -4049,8 +4867,12 @@
           "elevator": 2,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.10978,
-          "lon": 14.44014
+          "lat": 50.109783,
+          "lon": 14.439915,
+          "positionSource": "osm",
+          "iprLat": 50.10978,
+          "iprLon": 14.44014,
+          "osmDistance": 16.1
         },
         {
           "id": 3831,
@@ -4066,8 +4888,12 @@
           "elevator": 2,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.10964,
-          "lon": 14.43931
+          "lat": 50.109654,
+          "lon": 14.4393,
+          "positionSource": "osm",
+          "iprLat": 50.10964,
+          "iprLon": 14.43931,
+          "osmDistance": 1.7
         }
       ]
     },
@@ -4078,14 +4904,14 @@
         "A"
       ],
       "center": {
-        "lat": 50.095752,
-        "lon": 14.347042
+        "lat": 50.095755,
+        "lon": 14.34704
       },
       "bounds": [
-        14.346729,
-        50.095358,
-        14.347672,
-        50.096136
+        14.346736,
+        50.09536,
+        14.347675,
+        50.096149
       ],
       "entrances": [
         {
@@ -4102,8 +4928,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.096136,
-          "lon": 14.346934
+          "lat": 50.096149,
+          "lon": 14.346939,
+          "positionSource": "osm",
+          "iprLat": 50.096136,
+          "iprLon": 14.346934,
+          "osmDistance": 1.5
         },
         {
           "id": 3821,
@@ -4119,8 +4949,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.095983,
-          "lon": 14.346729
+          "lat": 50.095987,
+          "lon": 14.346736,
+          "positionSource": "osm",
+          "iprLat": 50.095983,
+          "iprLon": 14.346729,
+          "osmDistance": 0.7
         },
         {
           "id": 3668,
@@ -4136,8 +4970,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.095849,
-          "lon": 14.346758
+          "lat": 50.095855,
+          "lon": 14.346769,
+          "positionSource": "osm",
+          "iprLat": 50.095849,
+          "iprLon": 14.346758,
+          "osmDistance": 1
         },
         {
           "id": 3819,
@@ -4154,7 +4992,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.095632,
-          "lon": 14.346868
+          "lon": 14.346867,
+          "positionSource": "osm",
+          "iprLat": 50.095632,
+          "iprLon": 14.346868,
+          "osmDistance": 0.1
         },
         {
           "id": 3823,
@@ -4170,8 +5012,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.095358,
-          "lon": 14.34684
+          "lat": 50.09536,
+          "lon": 14.346804,
+          "positionSource": "osm",
+          "iprLat": 50.095358,
+          "iprLon": 14.34684,
+          "osmDistance": 2.6
         },
         {
           "id": 3818,
@@ -4187,8 +5033,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.095679,
-          "lon": 14.347495
+          "lat": 50.095678,
+          "lon": 14.347491,
+          "positionSource": "osm",
+          "iprLat": 50.095679,
+          "iprLon": 14.347495,
+          "osmDistance": 0.3
         },
         {
           "id": 3820,
@@ -4204,8 +5054,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.095629,
-          "lon": 14.347672
+          "lat": 50.095625,
+          "lon": 14.347675,
+          "positionSource": "osm",
+          "iprLat": 50.095629,
+          "iprLon": 14.347672,
+          "osmDistance": 0.5
         }
       ]
     },
@@ -4217,13 +5071,13 @@
       ],
       "center": {
         "lat": 50.075183,
-        "lon": 14.437712
+        "lon": 14.437704
       },
       "bounds": [
         14.437368,
-        50.07497,
-        14.43792,
-        50.07547
+        50.074971,
+        14.437918,
+        50.075464
       ],
       "entrances": [
         {
@@ -4240,8 +5094,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07547,
-          "lon": 14.43789
+          "lat": 50.075464,
+          "lon": 14.437874,
+          "positionSource": "osm",
+          "iprLat": 50.07547,
+          "iprLon": 14.43789,
+          "osmDistance": 1.3
         },
         {
           "id": 3796,
@@ -4257,8 +5115,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.075101,
-          "lon": 14.437368
+          "lat": 50.0751,
+          "lon": 14.437368,
+          "positionSource": "osm",
+          "iprLat": 50.075101,
+          "iprLon": 14.437368,
+          "osmDistance": 0.1
         },
         {
           "id": 3652,
@@ -4274,8 +5136,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07497,
-          "lon": 14.43767
+          "lat": 50.074971,
+          "lon": 14.437657,
+          "positionSource": "osm",
+          "iprLat": 50.07497,
+          "iprLon": 14.43767,
+          "osmDistance": 0.9
         },
         {
           "id": 3653,
@@ -4291,8 +5157,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07519,
-          "lon": 14.43792
+          "lat": 50.075197,
+          "lon": 14.437918,
+          "positionSource": "osm",
+          "iprLat": 50.07519,
+          "iprLon": 14.43792,
+          "osmDistance": 0.8
         }
       ]
     },
@@ -4303,13 +5173,13 @@
         "B"
       ],
       "center": {
-        "lat": 50.08837,
-        "lon": 14.430419
+        "lat": 50.088367,
+        "lon": 14.430412
       },
       "bounds": [
-        14.428163,
-        50.088028,
-        14.433,
+        14.428158,
+        50.088027,
+        14.432992,
         50.088699
       ],
       "entrances": [
@@ -4327,8 +5197,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.088185,
-          "lon": 14.432358
+          "lat": 50.088186,
+          "lon": 14.432347,
+          "positionSource": "osm",
+          "iprLat": 50.088185,
+          "iprLon": 14.432358,
+          "osmDistance": 0.8
         },
         {
           "id": 3633,
@@ -4344,8 +5218,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.088227,
-          "lon": 14.432727
+          "lat": 50.088225,
+          "lon": 14.432724,
+          "positionSource": "osm",
+          "iprLat": 50.088227,
+          "iprLon": 14.432727,
+          "osmDistance": 0.3
         },
         {
           "id": 3631,
@@ -4361,8 +5239,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.088666,
-          "lon": 14.433
+          "lat": 50.088659,
+          "lon": 14.432992,
+          "positionSource": "osm",
+          "iprLat": 50.088666,
+          "iprLon": 14.433,
+          "osmDistance": 1
         },
         {
           "id": 3793,
@@ -4379,7 +5261,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.088699,
-          "lon": 14.432331
+          "lon": 14.432315,
+          "positionSource": "osm",
+          "iprLat": 50.088699,
+          "iprLon": 14.432331,
+          "osmDistance": 1.1
         },
         {
           "id": 3774,
@@ -4395,8 +5281,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.088427,
-          "lon": 14.428601
+          "lat": 50.088425,
+          "lon": 14.428652,
+          "positionSource": "osm",
+          "iprLat": 50.088427,
+          "iprLon": 14.428601,
+          "osmDistance": 3.6
         },
         {
           "id": 3773,
@@ -4412,8 +5302,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.088431,
-          "lon": 14.428974
+          "lat": 50.088426,
+          "lon": 14.428933,
+          "positionSource": "osm",
+          "iprLat": 50.088431,
+          "iprLon": 14.428974,
+          "osmDistance": 3
         },
         {
           "id": 3738,
@@ -4429,8 +5323,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08853,
-          "lon": 14.42881
+          "lat": 50.088523,
+          "lon": 14.428784,
+          "positionSource": "osm",
+          "iprLat": 50.08853,
+          "iprLon": 14.42881,
+          "osmDistance": 2
         },
         {
           "id": 3737,
@@ -4446,8 +5344,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.088138,
-          "lon": 14.428163
+          "lat": 50.088137,
+          "lon": 14.428158,
+          "positionSource": "osm",
+          "iprLat": 50.088138,
+          "iprLon": 14.428163,
+          "osmDistance": 0.4
         },
         {
           "id": 3655,
@@ -4463,8 +5365,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.088028,
-          "lon": 14.428805
+          "lat": 50.088027,
+          "lon": 14.428804,
+          "positionSource": "osm",
+          "iprLat": 50.088028,
+          "iprLon": 14.428805,
+          "osmDistance": 0.1
         }
       ]
     },
@@ -4475,14 +5381,14 @@
         "B"
       ],
       "center": {
-        "lat": 50.08063,
-        "lon": 14.419991
+        "lat": 50.080698,
+        "lon": 14.420049
       },
       "bounds": [
-        14.4198,
-        50.07944,
-        14.420173,
-        50.08124
+        14.419723,
+        50.079458,
+        14.420252,
+        50.081384
       ],
       "entrances": [
         {
@@ -4499,8 +5405,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08124,
-          "lon": 14.42
+          "lat": 50.081384,
+          "lon": 14.420252,
+          "positionSource": "osm",
+          "iprLat": 50.08124,
+          "iprLon": 14.42,
+          "osmDistance": 24
         },
         {
           "id": 3645,
@@ -4516,8 +5426,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08121,
-          "lon": 14.4198
+          "lat": 50.081251,
+          "lon": 14.419723,
+          "positionSource": "osm",
+          "iprLat": 50.08121,
+          "iprLon": 14.4198,
+          "osmDistance": 7.1
         },
         {
           "id": 3644,
@@ -4533,8 +5447,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07944,
-          "lon": 14.420173
+          "lat": 50.079458,
+          "lon": 14.420172,
+          "positionSource": "osm",
+          "iprLat": 50.07944,
+          "iprLon": 14.420173,
+          "osmDistance": 2
         }
       ]
     },
@@ -4545,14 +5463,14 @@
         "A"
       ],
       "center": {
-        "lat": 50.074737,
-        "lon": 14.340582
+        "lat": 50.074747,
+        "lon": 14.340583
       },
       "bounds": [
-        14.33998,
-        50.074445,
-        14.340922,
-        50.075069
+        14.340018,
+        50.074449,
+        14.340927,
+        50.075079
       ],
       "entrances": [
         {
@@ -4569,8 +5487,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07465,
-          "lon": 14.33998
+          "lat": 50.074672,
+          "lon": 14.340018,
+          "positionSource": "osm",
+          "iprLat": 50.07465,
+          "iprLon": 14.33998,
+          "osmDistance": 3.6
         },
         {
           "id": 3659,
@@ -4586,8 +5508,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.074445,
-          "lon": 14.340166
+          "lat": 50.074449,
+          "lon": 14.340165,
+          "positionSource": "osm",
+          "iprLat": 50.074445,
+          "iprLon": 14.340166,
+          "osmDistance": 0.4
         },
         {
           "id": 3660,
@@ -4603,8 +5529,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.074459,
-          "lon": 14.340802
+          "lat": 50.074473,
+          "lon": 14.340795,
+          "positionSource": "osm",
+          "iprLat": 50.074459,
+          "iprLon": 14.340802,
+          "osmDistance": 1.6
         },
         {
           "id": 3658,
@@ -4620,8 +5550,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.074831,
-          "lon": 14.340922
+          "lat": 50.074843,
+          "lon": 14.340927,
+          "positionSource": "osm",
+          "iprLat": 50.074831,
+          "iprLon": 14.340922,
+          "osmDistance": 1.4
         },
         {
           "id": 3657,
@@ -4637,8 +5571,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07497,
-          "lon": 14.340766
+          "lat": 50.074966,
+          "lon": 14.34075,
+          "positionSource": "osm",
+          "iprLat": 50.07497,
+          "iprLon": 14.340766,
+          "osmDistance": 1.2
         },
         {
           "id": 3656,
@@ -4654,8 +5592,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.075069,
-          "lon": 14.340858
+          "lat": 50.075079,
+          "lon": 14.340843,
+          "positionSource": "osm",
+          "iprLat": 50.075069,
+          "iprLon": 14.340858,
+          "osmDistance": 1.5
         }
       ]
     },
@@ -4666,14 +5608,14 @@
         "B"
       ],
       "center": {
-        "lat": 50.050838,
-        "lon": 14.352
+        "lat": 50.050834,
+        "lon": 14.351965
       },
       "bounds": [
-        14.351,
-        50.050638,
-        14.353333,
-        50.051055
+        14.35101,
+        50.050663,
+        14.353303,
+        50.05101
       ],
       "entrances": [
         {
@@ -4690,8 +5632,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.05086,
-          "lon": 14.351
+          "lat": 50.050827,
+          "lon": 14.35101,
+          "positionSource": "osm",
+          "iprLat": 50.05086,
+          "iprLon": 14.351,
+          "osmDistance": 3.7
         },
         {
           "id": 3554,
@@ -4707,8 +5653,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.050638,
-          "lon": 14.351055
+          "lat": 50.050663,
+          "lon": 14.351053,
+          "positionSource": "osm",
+          "iprLat": 50.050638,
+          "iprLon": 14.351055,
+          "osmDistance": 2.8
         },
         {
           "id": 3556,
@@ -4724,8 +5674,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.050832,
-          "lon": 14.351333
+          "lat": 50.050787,
+          "lon": 14.351183,
+          "positionSource": "osm",
+          "iprLat": 50.050832,
+          "iprLon": 14.351333,
+          "osmDistance": 11.8
         },
         {
           "id": 3545,
@@ -4741,8 +5695,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.051055,
-          "lon": 14.353277
+          "lat": 50.05101,
+          "lon": 14.353278,
+          "positionSource": "osm",
+          "iprLat": 50.051055,
+          "iprLon": 14.353277,
+          "osmDistance": 5
         },
         {
           "id": 3544,
@@ -4758,8 +5716,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.050805,
-          "lon": 14.353333
+          "lat": 50.050881,
+          "lon": 14.353303,
+          "positionSource": "osm",
+          "iprLat": 50.050805,
+          "iprLon": 14.353333,
+          "osmDistance": 8.7
         }
       ]
     },
@@ -4770,14 +5732,14 @@
         "C"
       ],
       "center": {
-        "lat": 50.027749,
-        "lon": 14.507931
+        "lat": 50.027753,
+        "lon": 14.507957
       },
       "bounds": [
-        14.507469,
-        50.02739,
-        14.508428,
-        50.02808
+        14.507476,
+        50.027415,
+        14.508465,
+        50.028101
       ],
       "entrances": [
         {
@@ -4794,8 +5756,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.02767,
-          "lon": 14.50753
+          "lat": 50.027703,
+          "lon": 14.507556,
+          "positionSource": "osm",
+          "iprLat": 50.02767,
+          "iprLon": 14.50753,
+          "osmDistance": 4.1
         },
         {
           "id": 3521,
@@ -4811,8 +5777,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.02808,
-          "lon": 14.50828
+          "lat": 50.028101,
+          "lon": 14.508311,
+          "positionSource": "osm",
+          "iprLat": 50.02808,
+          "iprLon": 14.50828,
+          "osmDistance": 3.2
         },
         {
           "id": 3830,
@@ -4828,8 +5798,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.02803,
-          "lon": 14.507469
+          "lat": 50.027998,
+          "lon": 14.507477,
+          "positionSource": "osm",
+          "iprLat": 50.02803,
+          "iprLon": 14.507469,
+          "osmDistance": 3.6
         },
         {
           "id": 3824,
@@ -4845,8 +5819,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.02739,
-          "lon": 14.50747
+          "lat": 50.027415,
+          "lon": 14.507476,
+          "positionSource": "osm",
+          "iprLat": 50.02739,
+          "iprLon": 14.50747,
+          "osmDistance": 2.8
         },
         {
           "id": 3612,
@@ -4862,8 +5840,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.027494,
-          "lon": 14.508428
+          "lat": 50.0275,
+          "lon": 14.508459,
+          "positionSource": "osm",
+          "iprLat": 50.027494,
+          "iprLon": 14.508428,
+          "osmDistance": 2.3
         },
         {
           "id": 3611,
@@ -4879,8 +5861,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.02783,
-          "lon": 14.50841
+          "lat": 50.0278,
+          "lon": 14.508465,
+          "positionSource": "osm",
+          "iprLat": 50.02783,
+          "iprLon": 14.50841,
+          "osmDistance": 5.1
         }
       ]
     },
@@ -4891,14 +5877,14 @@
         "B"
       ],
       "center": {
-        "lat": 50.104051,
-        "lon": 14.474457
+        "lat": 50.10405,
+        "lon": 14.474458
       },
       "bounds": [
-        14.47286,
-        50.10311,
-        14.47656,
-        50.10519
+        14.472855,
+        50.103109,
+        14.476542,
+        50.105188
       ],
       "entrances": [
         {
@@ -4915,8 +5901,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.10442,
-          "lon": 14.47656
+          "lat": 50.104422,
+          "lon": 14.476542,
+          "positionSource": "osm",
+          "iprLat": 50.10442,
+          "iprLon": 14.47656,
+          "osmDistance": 1.3
         },
         {
           "id": 3642,
@@ -4932,8 +5922,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.104822,
-          "lon": 14.476122
+          "lat": 50.104821,
+          "lon": 14.476124,
+          "positionSource": "osm",
+          "iprLat": 50.104822,
+          "iprLon": 14.476122,
+          "osmDistance": 0.2
         },
         {
           "id": 3643,
@@ -4949,8 +5943,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.10519,
-          "lon": 14.475516
+          "lat": 50.105188,
+          "lon": 14.475514,
+          "positionSource": "osm",
+          "iprLat": 50.10519,
+          "iprLon": 14.475516,
+          "osmDistance": 0.3
         },
         {
           "id": 3808,
@@ -4966,8 +5964,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.104689,
-          "lon": 14.475492
+          "lat": 50.104688,
+          "lon": 14.475489,
+          "positionSource": "osm",
+          "iprLat": 50.104689,
+          "iprLon": 14.475492,
+          "osmDistance": 0.2
         },
         {
           "id": 3638,
@@ -4983,8 +5985,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.10383,
-          "lon": 14.47344
+          "lat": 50.103821,
+          "lon": 14.473455,
+          "positionSource": "osm",
+          "iprLat": 50.10383,
+          "iprLon": 14.47344,
+          "osmDistance": 1.5
         },
         {
           "id": 3639,
@@ -5000,8 +6006,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.10358,
-          "lon": 14.47286
+          "lat": 50.103595,
+          "lon": 14.472855,
+          "positionSource": "osm",
+          "iprLat": 50.10358,
+          "iprLon": 14.47286,
+          "osmDistance": 1.7
         },
         {
           "id": 3762,
@@ -5017,8 +6027,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.10338,
-          "lon": 14.47315
+          "lat": 50.103353,
+          "lon": 14.473154,
+          "positionSource": "osm",
+          "iprLat": 50.10338,
+          "iprLon": 14.47315,
+          "osmDistance": 3
         },
         {
           "id": 3640,
@@ -5034,8 +6048,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.10311,
-          "lon": 14.47322
+          "lat": 50.103109,
+          "lon": 14.473224,
+          "positionSource": "osm",
+          "iprLat": 50.10311,
+          "iprLon": 14.47322,
+          "osmDistance": 0.3
         },
         {
           "id": 3641,
@@ -5051,8 +6069,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.10344,
-          "lon": 14.47375
+          "lat": 50.103452,
+          "lon": 14.473764,
+          "positionSource": "osm",
+          "iprLat": 50.10344,
+          "iprLon": 14.47375,
+          "osmDistance": 1.7
         }
       ]
     },
@@ -5063,14 +6085,14 @@
         "C"
       ],
       "center": {
-        "lat": 50.050958,
-        "lon": 14.439678
+        "lat": 50.050987,
+        "lon": 14.439753
       },
       "bounds": [
-        14.43922,
-        50.05059,
-        14.43998,
-        50.05136
+        14.439542,
+        50.050573,
+        14.439958,
+        50.051364
       ],
       "entrances": [
         {
@@ -5087,8 +6109,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.05089,
-          "lon": 14.43922
+          "lat": 50.051021,
+          "lon": 14.439542,
+          "positionSource": "osm",
+          "iprLat": 50.05089,
+          "iprLon": 14.43922,
+          "osmDistance": 27.2
         },
         {
           "id": 3740,
@@ -5104,8 +6130,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.05099,
-          "lon": 14.4399
+          "lat": 50.050991,
+          "lon": 14.439897,
+          "positionSource": "osm",
+          "iprLat": 50.05099,
+          "iprLon": 14.4399,
+          "osmDistance": 0.2
         },
         {
           "id": 3741,
@@ -5121,8 +6151,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.05136,
-          "lon": 14.43961
+          "lat": 50.051364,
+          "lon": 14.439614,
+          "positionSource": "osm",
+          "iprLat": 50.05136,
+          "iprLon": 14.43961,
+          "osmDistance": 0.5
         },
         {
           "id": 3837,
@@ -5138,8 +6172,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.05059,
-          "lon": 14.43998
+          "lat": 50.050573,
+          "lon": 14.439958,
+          "positionSource": "osm",
+          "iprLat": 50.05059,
+          "iprLon": 14.43998,
+          "osmDistance": 2.5
         }
       ]
     },
@@ -5154,10 +6192,10 @@
         "lon": 14.344993
       },
       "bounds": [
-        14.344457,
-        50.086381,
-        14.345311,
-        50.087864
+        14.344477,
+        50.086388,
+        14.345301,
+        50.087848
       ],
       "entrances": [
         {
@@ -5174,8 +6212,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.086381,
-          "lon": 14.345311
+          "lat": 50.086388,
+          "lon": 14.345301,
+          "positionSource": "osm",
+          "iprLat": 50.086381,
+          "iprLon": 14.345311,
+          "osmDistance": 1.1
         },
         {
           "id": 3851,
@@ -5191,8 +6233,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08654,
-          "lon": 14.34521
+          "lat": 50.086549,
+          "lon": 14.345201,
+          "positionSource": "osm",
+          "iprLat": 50.08654,
+          "iprLon": 14.34521,
+          "osmDistance": 1.2
         },
         {
           "id": 3661,
@@ -5208,8 +6254,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.087864,
-          "lon": 14.344457
+          "lat": 50.087848,
+          "lon": 14.344477,
+          "positionSource": "osm",
+          "iprLat": 50.087864,
+          "iprLon": 14.344457,
+          "osmDistance": 2.3
         }
       ]
     },
@@ -5220,14 +6270,14 @@
         "C"
       ],
       "center": {
-        "lat": 50.056333,
-        "lon": 14.434011
+        "lat": 50.056331,
+        "lon": 14.434007
       },
       "bounds": [
-        14.43369,
-        50.05602,
-        14.434172,
-        50.056539
+        14.433698,
+        50.056026,
+        14.434171,
+        50.056536
       ],
       "entrances": [
         {
@@ -5244,8 +6294,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.05644,
-          "lon": 14.43369
+          "lat": 50.056431,
+          "lon": 14.433698,
+          "positionSource": "osm",
+          "iprLat": 50.05644,
+          "iprLon": 14.43369,
+          "osmDistance": 1.1
         },
         {
           "id": 3552,
@@ -5261,8 +6315,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.05602,
-          "lon": 14.43417
+          "lat": 50.056026,
+          "lon": 14.434151,
+          "positionSource": "osm",
+          "iprLat": 50.05602,
+          "iprLon": 14.43417,
+          "osmDistance": 1.5
         },
         {
           "id": 3788,
@@ -5278,8 +6336,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.056539,
-          "lon": 14.434172
+          "lat": 50.056536,
+          "lon": 14.434171,
+          "positionSource": "osm",
+          "iprLat": 50.056539,
+          "iprLon": 14.434172,
+          "osmDistance": 0.3
         }
       ]
     },
@@ -5290,14 +6352,14 @@
         "C"
       ],
       "center": {
-        "lat": 50.118944,
-        "lon": 14.498956
+        "lat": 50.118943,
+        "lon": 14.498958
       },
       "bounds": [
-        14.49818,
-        50.118584,
-        14.49975,
-        50.119336
+        14.498173,
+        50.118588,
+        14.499765,
+        50.119312
       ],
       "entrances": [
         {
@@ -5314,8 +6376,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.119,
-          "lon": 14.4987
+          "lat": 50.119006,
+          "lon": 14.498706,
+          "positionSource": "osm",
+          "iprLat": 50.119,
+          "iprLon": 14.4987,
+          "osmDistance": 0.8
         },
         {
           "id": 3549,
@@ -5331,8 +6397,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.11918,
-          "lon": 14.49847
+          "lat": 50.119172,
+          "lon": 14.498499,
+          "positionSource": "osm",
+          "iprLat": 50.11918,
+          "iprLon": 14.49847,
+          "osmDistance": 2.3
         },
         {
           "id": 3801,
@@ -5349,7 +6419,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.11886,
-          "lon": 14.49833
+          "lon": 14.498331,
+          "positionSource": "osm",
+          "iprLat": 50.11886,
+          "iprLon": 14.49833,
+          "osmDistance": 0.1
         },
         {
           "id": 3594,
@@ -5365,8 +6439,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.11898,
-          "lon": 14.49818
+          "lat": 50.118985,
+          "lon": 14.498173,
+          "positionSource": "osm",
+          "iprLat": 50.11898,
+          "iprLon": 14.49818,
+          "osmDistance": 0.7
         },
         {
           "id": 3844,
@@ -5382,8 +6460,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.118584,
-          "lon": 14.499569
+          "lat": 50.118588,
+          "lon": 14.499597,
+          "positionSource": "osm",
+          "iprLat": 50.118584,
+          "iprLon": 14.499569,
+          "osmDistance": 2
         },
         {
           "id": 3546,
@@ -5399,8 +6481,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.11867,
-          "lon": 14.49975
+          "lat": 50.118686,
+          "lon": 14.499765,
+          "positionSource": "osm",
+          "iprLat": 50.11867,
+          "iprLon": 14.49975,
+          "osmDistance": 2.1
         },
         {
           "id": 3845,
@@ -5416,8 +6502,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.118819,
-          "lon": 14.499407
+          "lat": 50.118795,
+          "lon": 14.499358,
+          "positionSource": "osm",
+          "iprLat": 50.118819,
+          "iprLon": 14.499407,
+          "osmDistance": 4.4
         },
         {
           "id": 3547,
@@ -5433,8 +6523,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.11886,
-          "lon": 14.49944
+          "lat": 50.118879,
+          "lon": 14.499446,
+          "positionSource": "osm",
+          "iprLat": 50.11886,
+          "iprLon": 14.49944,
+          "osmDistance": 2.1
         },
         {
           "id": 3593,
@@ -5451,7 +6545,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.11915,
-          "lon": 14.49898
+          "lon": 14.498954,
+          "positionSource": "osm",
+          "iprLat": 50.11915,
+          "iprLon": 14.49898,
+          "osmDistance": 1.9
         },
         {
           "id": 3550,
@@ -5467,8 +6565,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.119336,
-          "lon": 14.498733
+          "lat": 50.119312,
+          "lon": 14.498747,
+          "positionSource": "osm",
+          "iprLat": 50.119336,
+          "iprLon": 14.498733,
+          "osmDistance": 2.8
         }
       ]
     },
@@ -5479,14 +6581,14 @@
         "B"
       ],
       "center": {
-        "lat": 50.05803,
-        "lon": 14.38886
+        "lat": 50.058051,
+        "lon": 14.388828
       },
       "bounds": [
-        14.38886,
-        50.05803,
-        14.38886,
-        50.05803
+        14.388828,
+        50.058051,
+        14.388828,
+        50.058051
       ],
       "entrances": [
         {
@@ -5503,8 +6605,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.05803,
-          "lon": 14.38886
+          "lat": 50.058051,
+          "lon": 14.388828,
+          "positionSource": "osm",
+          "iprLat": 50.05803,
+          "iprLon": 14.38886,
+          "osmDistance": 3.3
         }
       ]
     },
@@ -5515,14 +6621,14 @@
         "B"
       ],
       "center": {
-        "lat": 50.106841,
-        "lon": 14.560619
+        "lat": 50.106832,
+        "lon": 14.56062
       },
       "bounds": [
         14.559922,
-        50.106654,
-        14.56122,
-        50.106999
+        50.106656,
+        14.561215,
+        50.106984
       ],
       "entrances": [
         {
@@ -5539,8 +6645,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.106654,
-          "lon": 14.559922
+          "lat": 50.106656,
+          "lon": 14.559922,
+          "positionSource": "osm",
+          "iprLat": 50.106654,
+          "iprLon": 14.559922,
+          "osmDistance": 0.2
         },
         {
           "id": 3622,
@@ -5557,7 +6667,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.10669,
-          "lon": 14.560131
+          "lon": 14.560132,
+          "positionSource": "osm",
+          "iprLat": 50.10669,
+          "iprLon": 14.560131,
+          "osmDistance": 0.1
         },
         {
           "id": 3623,
@@ -5573,8 +6687,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.106825,
-          "lon": 14.560959
+          "lat": 50.106826,
+          "lon": 14.56096,
+          "positionSource": "osm",
+          "iprLat": 50.106825,
+          "iprLon": 14.560959,
+          "osmDistance": 0.1
         },
         {
           "id": 3803,
@@ -5591,7 +6709,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.106858,
-          "lon": 14.561152
+          "lon": 14.561152,
+          "positionSource": "osm",
+          "iprLat": 50.106858,
+          "iprLon": 14.561152,
+          "osmDistance": 0
         },
         {
           "id": 3626,
@@ -5607,8 +6729,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.10689,
-          "lon": 14.56006
+          "lat": 50.10684,
+          "lon": 14.560075,
+          "positionSource": "osm",
+          "iprLat": 50.10689,
+          "iprLon": 14.56006,
+          "osmDistance": 5.6
         },
         {
           "id": 3625,
@@ -5624,8 +6750,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.106999,
-          "lon": 14.560889
+          "lat": 50.106971,
+          "lon": 14.560882,
+          "positionSource": "osm",
+          "iprLat": 50.106999,
+          "iprLon": 14.560889,
+          "osmDistance": 3.1
         },
         {
           "id": 3624,
@@ -5641,8 +6771,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.10697,
-          "lon": 14.56122
+          "lat": 50.106984,
+          "lon": 14.561215,
+          "positionSource": "osm",
+          "iprLat": 50.10697,
+          "iprLon": 14.56122,
+          "osmDistance": 1.6
         }
       ]
     },
@@ -5653,14 +6787,14 @@
         "C"
       ],
       "center": {
-        "lat": 50.037313,
-        "lon": 14.477761
+        "lat": 50.037316,
+        "lon": 14.47776
       },
       "bounds": [
-        14.47767,
-        50.03719,
-        14.477853,
-        50.037437
+        14.477669,
+        50.037196,
+        14.477851,
+        50.037436
       ],
       "entrances": [
         {
@@ -5677,8 +6811,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.03719,
-          "lon": 14.47767
+          "lat": 50.037196,
+          "lon": 14.477669,
+          "positionSource": "osm",
+          "iprLat": 50.03719,
+          "iprLon": 14.47767,
+          "osmDistance": 0.7
         },
         {
           "id": 3553,
@@ -5694,8 +6832,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.037437,
-          "lon": 14.477853
+          "lat": 50.037436,
+          "lon": 14.477851,
+          "positionSource": "osm",
+          "iprLat": 50.037437,
+          "iprLon": 14.477853,
+          "osmDistance": 0.2
         }
       ]
     },
@@ -5707,13 +6849,13 @@
       ],
       "center": {
         "lat": 50.068112,
-        "lon": 14.507748
+        "lon": 14.507749
       },
       "bounds": [
-        14.50717,
-        50.067787,
-        14.508393,
-        50.06847
+        14.507174,
+        50.067792,
+        14.508397,
+        50.068463
       ],
       "entrances": [
         {
@@ -5730,8 +6872,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.068151,
-          "lon": 14.507545
+          "lat": 50.068149,
+          "lon": 14.507545,
+          "positionSource": "osm",
+          "iprLat": 50.068151,
+          "iprLon": 14.507545,
+          "osmDistance": 0.2
         },
         {
           "id": 3843,
@@ -5747,8 +6893,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.06835,
-          "lon": 14.50765
+          "lat": 50.068351,
+          "lon": 14.507642,
+          "positionSource": "osm",
+          "iprLat": 50.06835,
+          "iprLon": 14.50765,
+          "osmDistance": 0.6
         },
         {
           "id": 3700,
@@ -5764,8 +6914,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.067973,
-          "lon": 14.507428
+          "lat": 50.067982,
+          "lon": 14.507429,
+          "positionSource": "osm",
+          "iprLat": 50.067973,
+          "iprLon": 14.507428,
+          "osmDistance": 1
         },
         {
           "id": 3701,
@@ -5781,8 +6935,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.067787,
-          "lon": 14.507937
+          "lat": 50.067792,
+          "lon": 14.507942,
+          "positionSource": "osm",
+          "iprLat": 50.067787,
+          "iprLon": 14.507937,
+          "osmDistance": 0.7
         },
         {
           "id": 3777,
@@ -5799,7 +6957,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.068008,
-          "lon": 14.508393
+          "lon": 14.508397,
+          "positionSource": "osm",
+          "iprLat": 50.068008,
+          "iprLon": 14.508393,
+          "osmDistance": 0.3
         },
         {
           "id": 3702,
@@ -5815,8 +6977,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.068042,
-          "lon": 14.508115
+          "lat": 50.068041,
+          "lon": 14.508116,
+          "positionSource": "osm",
+          "iprLat": 50.068042,
+          "iprLon": 14.508115,
+          "osmDistance": 0.1
         },
         {
           "id": 3703,
@@ -5832,8 +6998,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.06847,
-          "lon": 14.50717
+          "lat": 50.068463,
+          "lon": 14.507174,
+          "positionSource": "osm",
+          "iprLat": 50.06847,
+          "iprLon": 14.50717,
+          "osmDistance": 0.8
         }
       ]
     },
@@ -5844,14 +7014,14 @@
         "B"
       ],
       "center": {
-        "lat": 50.061082,
-        "lon": 14.409133
+        "lat": 50.061101,
+        "lon": 14.409048
       },
       "bounds": [
-        14.408861,
-        50.060249,
+        14.408609,
+        50.060252,
         14.4095,
-        50.061805
+        50.061812
       ],
       "entrances": [
         {
@@ -5868,8 +7038,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.061805,
-          "lon": 14.4095
+          "lat": 50.061749,
+          "lon": 14.4095,
+          "positionSource": "osm",
+          "iprLat": 50.061805,
+          "iprLon": 14.4095,
+          "osmDistance": 6.2
         },
         {
           "id": 3716,
@@ -5885,8 +7059,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.06136,
-          "lon": 14.409305
+          "lat": 50.061491,
+          "lon": 14.409294,
+          "positionSource": "osm",
+          "iprLat": 50.06136,
+          "iprLon": 14.409305,
+          "osmDistance": 14.5
         },
         {
           "id": 3715,
@@ -5902,8 +7080,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.061638,
-          "lon": 14.408972
+          "lat": 50.061583,
+          "lon": 14.408838,
+          "positionSource": "osm",
+          "iprLat": 50.061638,
+          "iprLon": 14.408972,
+          "osmDistance": 11.3
         },
         {
           "id": 3714,
@@ -5919,8 +7101,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.061193,
-          "lon": 14.409055
+          "lat": 50.061363,
+          "lon": 14.408609,
+          "positionSource": "osm",
+          "iprLat": 50.061193,
+          "iprLon": 14.409055,
+          "osmDistance": 37
         },
         {
           "id": 3718,
@@ -5936,8 +7122,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.061805,
-          "lon": 14.408861
+          "lat": 50.061812,
+          "lon": 14.408854,
+          "positionSource": "osm",
+          "iprLat": 50.061805,
+          "iprLon": 14.408861,
+          "osmDistance": 0.9
         },
         {
           "id": 3711,
@@ -5953,8 +7143,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.060249,
-          "lon": 14.409361
+          "lat": 50.060259,
+          "lon": 14.409311,
+          "positionSource": "osm",
+          "iprLat": 50.060249,
+          "iprLon": 14.409361,
+          "osmDistance": 3.7
         },
         {
           "id": 3814,
@@ -5970,8 +7164,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.060916,
-          "lon": 14.409389
+          "lat": 50.060926,
+          "lon": 14.409364,
+          "positionSource": "osm",
+          "iprLat": 50.060916,
+          "iprLon": 14.409389,
+          "osmDistance": 2.1
         },
         {
           "id": 3712,
@@ -5987,8 +7185,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.060305,
-          "lon": 14.408889
+          "lat": 50.060252,
+          "lon": 14.408903,
+          "positionSource": "osm",
+          "iprLat": 50.060305,
+          "iprLon": 14.408889,
+          "osmDistance": 5.9
         },
         {
           "id": 3713,
@@ -6004,8 +7206,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.060471,
-          "lon": 14.408861
+          "lat": 50.060476,
+          "lon": 14.408758,
+          "positionSource": "osm",
+          "iprLat": 50.060471,
+          "iprLon": 14.408861,
+          "osmDistance": 7.4
         }
       ]
     },
@@ -6016,14 +7222,14 @@
         "A"
       ],
       "center": {
-        "lat": 50.088486,
-        "lon": 14.416338
+        "lat": 50.08847,
+        "lon": 14.416359
       },
       "bounds": [
-        14.416095,
-        50.08836,
-        14.41674,
-        50.08861
+        14.416096,
+        50.088348,
+        14.416712,
+        50.088586
       ],
       "entrances": [
         {
@@ -6040,8 +7246,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08861,
-          "lon": 14.41618
+          "lat": 50.088586,
+          "lon": 14.41627,
+          "positionSource": "osm",
+          "iprLat": 50.08861,
+          "iprLon": 14.41618,
+          "osmDistance": 7
         },
         {
           "id": 3802,
@@ -6057,8 +7267,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.088487,
-          "lon": 14.416095
+          "lat": 50.088475,
+          "lon": 14.416096,
+          "positionSource": "osm",
+          "iprLat": 50.088487,
+          "iprLon": 14.416095,
+          "osmDistance": 1.3
         },
         {
           "id": 3616,
@@ -6074,8 +7288,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.08836,
-          "lon": 14.41674
+          "lat": 50.088348,
+          "lon": 14.416712,
+          "positionSource": "osm",
+          "iprLat": 50.08836,
+          "iprLon": 14.41674,
+          "osmDistance": 2.4
         }
       ]
     },
@@ -6086,14 +7304,14 @@
         "B"
       ],
       "center": {
-        "lat": 50.046635,
-        "lon": 14.307113
+        "lat": 50.046632,
+        "lon": 14.307074
       },
       "bounds": [
-        14.305065,
-        50.046527,
-        14.308083,
-        50.046805
+        14.305,
+        50.046515,
+        14.30803,
+        50.046828
       ],
       "entrances": [
         {
@@ -6110,8 +7328,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.046527,
-          "lon": 14.307555
+          "lat": 50.046515,
+          "lon": 14.307537,
+          "positionSource": "osm",
+          "iprLat": 50.046527,
+          "iprLon": 14.307555,
+          "osmDistance": 1.8
         },
         {
           "id": 3584,
@@ -6128,7 +7350,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.046666,
-          "lon": 14.307472
+          "lon": 14.307472,
+          "positionSource": "ipr",
+          "iprLat": 50.046666,
+          "iprLon": 14.307472,
+          "osmDistance": null
         },
         {
           "id": 3585,
@@ -6144,8 +7370,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.046554,
-          "lon": 14.308055
+          "lat": 50.046572,
+          "lon": 14.30803,
+          "positionSource": "osm",
+          "iprLat": 50.046554,
+          "iprLon": 14.308055,
+          "osmDistance": 2.7
         },
         {
           "id": 3583,
@@ -6161,8 +7391,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.046805,
-          "lon": 14.308083
+          "lat": 50.046828,
+          "lon": 14.30796,
+          "positionSource": "osm",
+          "iprLat": 50.046805,
+          "iprLon": 14.308083,
+          "osmDistance": 9.2
         },
         {
           "id": 3765,
@@ -6178,8 +7412,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.046679,
-          "lon": 14.306448
+          "lat": 50.046648,
+          "lon": 14.306445,
+          "positionSource": "osm",
+          "iprLat": 50.046679,
+          "iprLon": 14.306448,
+          "osmDistance": 3.4
         },
         {
           "id": 3766,
@@ -6195,8 +7433,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.04658,
-          "lon": 14.305065
+          "lat": 50.046563,
+          "lon": 14.305,
+          "positionSource": "osm",
+          "iprLat": 50.04658,
+          "iprLon": 14.305065,
+          "osmDistance": 5
         }
       ]
     },
@@ -6207,14 +7449,14 @@
         "A"
       ],
       "center": {
-        "lat": 50.072736,
-        "lon": 14.491231
+        "lat": 50.072745,
+        "lon": 14.491218
       },
       "bounds": [
-        14.49104,
-        50.07266,
-        14.491384,
-        50.072867
+        14.491064,
+        50.072677,
+        14.491382,
+        50.07286
       ],
       "entrances": [
         {
@@ -6231,8 +7473,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.072867,
-          "lon": 14.491384
+          "lat": 50.07286,
+          "lon": 14.491382,
+          "positionSource": "osm",
+          "iprLat": 50.072867,
+          "iprLon": 14.491384,
+          "osmDistance": 0.8
         },
         {
           "id": 3618,
@@ -6248,8 +7494,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07268,
-          "lon": 14.49104
+          "lat": 50.072699,
+          "lon": 14.491064,
+          "positionSource": "osm",
+          "iprLat": 50.07268,
+          "iprLon": 14.49104,
+          "osmDistance": 2.7
         },
         {
           "id": 3617,
@@ -6265,8 +7515,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07266,
-          "lon": 14.49127
+          "lat": 50.072677,
+          "lon": 14.491208,
+          "positionSource": "osm",
+          "iprLat": 50.07266,
+          "iprLon": 14.49127,
+          "osmDistance": 4.8
         }
       ]
     },
@@ -6277,14 +7531,14 @@
         "C"
       ],
       "center": {
-        "lat": 50.126189,
-        "lon": 14.489518
+        "lat": 50.126182,
+        "lon": 14.489509
       },
       "bounds": [
-        14.48894,
-        50.12582,
-        14.49032,
-        50.12672
+        14.488936,
+        50.125819,
+        14.490325,
+        50.126722
       ],
       "entrances": [
         {
@@ -6301,8 +7555,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.12606,
-          "lon": 14.48894
+          "lat": 50.126039,
+          "lon": 14.488936,
+          "positionSource": "osm",
+          "iprLat": 50.12606,
+          "iprLon": 14.48894,
+          "osmDistance": 2.3
         },
         {
           "id": 3783,
@@ -6318,8 +7576,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.12653,
-          "lon": 14.48953
+          "lat": 50.12652,
+          "lon": 14.489509,
+          "positionSource": "osm",
+          "iprLat": 50.12653,
+          "iprLon": 14.48953,
+          "osmDistance": 1.9
         },
         {
           "id": 3574,
@@ -6335,8 +7597,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.12672,
-          "lon": 14.48907
+          "lat": 50.126722,
+          "lon": 14.489061,
+          "positionSource": "osm",
+          "iprLat": 50.12672,
+          "iprLon": 14.48907,
+          "osmDistance": 0.7
         },
         {
           "id": 3571,
@@ -6352,8 +7618,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.12607,
-          "lon": 14.48938
+          "lat": 50.126068,
+          "lon": 14.489363,
+          "positionSource": "osm",
+          "iprLat": 50.12607,
+          "iprLon": 14.48938,
+          "osmDistance": 1.2
         },
         {
           "id": 3784,
@@ -6369,8 +7639,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.12582,
-          "lon": 14.49032
+          "lat": 50.125819,
+          "lon": 14.490325,
+          "positionSource": "osm",
+          "iprLat": 50.12582,
+          "iprLon": 14.49032,
+          "osmDistance": 0.4
         },
         {
           "id": 3572,
@@ -6386,8 +7660,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.12609,
-          "lon": 14.49007
+          "lat": 50.126092,
+          "lon": 14.490073,
+          "positionSource": "osm",
+          "iprLat": 50.12609,
+          "iprLon": 14.49007,
+          "osmDistance": 0.3
         },
         {
           "id": 3573,
@@ -6403,8 +7681,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.126332,
-          "lon": 14.489833
+          "lat": 50.126312,
+          "lon": 14.489798,
+          "positionSource": "osm",
+          "iprLat": 50.126332,
+          "iprLon": 14.489833,
+          "osmDistance": 3.3
         },
         {
           "id": 3785,
@@ -6420,8 +7702,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.12589,
-          "lon": 14.489
+          "lat": 50.125884,
+          "lon": 14.489009,
+          "positionSource": "osm",
+          "iprLat": 50.12589,
+          "iprLon": 14.489,
+          "osmDistance": 0.9
         }
       ]
     },
@@ -6432,14 +7718,14 @@
         "C"
       ],
       "center": {
-        "lat": 50.099124,
-        "lon": 14.438432
+        "lat": 50.099126,
+        "lon": 14.438424
       },
       "bounds": [
-        14.43817,
-        50.098918,
-        14.438646,
-        50.09949
+        14.438203,
+        50.098917,
+        14.438644,
+        50.09951
       ],
       "entrances": [
         {
@@ -6456,8 +7742,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.099249,
-          "lon": 14.438555
+          "lat": 50.099247,
+          "lon": 14.438512,
+          "positionSource": "osm",
+          "iprLat": 50.099249,
+          "iprLon": 14.438555,
+          "osmDistance": 3.1
         },
         {
           "id": 3562,
@@ -6473,8 +7763,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.099189,
-          "lon": 14.438289
+          "lat": 50.099187,
+          "lon": 14.438285,
+          "positionSource": "osm",
+          "iprLat": 50.099189,
+          "iprLon": 14.438289,
+          "osmDistance": 0.4
         },
         {
           "id": 3559,
@@ -6490,8 +7784,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.09906,
-          "lon": 14.43817
+          "lat": 50.09905,
+          "lon": 14.438203,
+          "positionSource": "osm",
+          "iprLat": 50.09906,
+          "iprLon": 14.43817,
+          "osmDistance": 2.6
         },
         {
           "id": 3560,
@@ -6507,8 +7805,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.098918,
-          "lon": 14.438495
+          "lat": 50.098917,
+          "lon": 14.438495,
+          "positionSource": "osm",
+          "iprLat": 50.098918,
+          "iprLon": 14.438495,
+          "osmDistance": 0.1
         },
         {
           "id": 3677,
@@ -6524,8 +7826,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.09895,
-          "lon": 14.43832
+          "lat": 50.098954,
+          "lon": 14.43833,
+          "positionSource": "osm",
+          "iprLat": 50.09895,
+          "iprLon": 14.43832,
+          "osmDistance": 0.8
         },
         {
           "id": 3561,
@@ -6541,8 +7847,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.099015,
-          "lon": 14.438646
+          "lat": 50.099018,
+          "lon": 14.438644,
+          "positionSource": "osm",
+          "iprLat": 50.099015,
+          "iprLon": 14.438646,
+          "osmDistance": 0.4
         },
         {
           "id": 3778,
@@ -6558,8 +7868,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.09949,
-          "lon": 14.43855
+          "lat": 50.09951,
+          "lon": 14.438496,
+          "positionSource": "osm",
+          "iprLat": 50.09949,
+          "iprLon": 14.43855,
+          "osmDistance": 4.4
         }
       ]
     },
@@ -6571,12 +7885,12 @@
       ],
       "center": {
         "lat": 50.110422,
-        "lon": 14.501597
+        "lon": 14.501573
       },
       "bounds": [
-        14.499129,
-        50.110045,
-        14.502548,
+        14.499122,
+        50.110039,
+        14.50255,
         50.110637
       ],
       "entrances": [
@@ -6594,8 +7908,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.110045,
-          "lon": 14.499129
+          "lat": 50.110039,
+          "lon": 14.499122,
+          "positionSource": "osm",
+          "iprLat": 50.110045,
+          "iprLon": 14.499129,
+          "osmDistance": 0.8
         },
         {
           "id": 3779,
@@ -6611,8 +7929,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.110534,
-          "lon": 14.501812
+          "lat": 50.110546,
+          "lon": 14.501667,
+          "positionSource": "osm",
+          "iprLat": 50.110534,
+          "iprLon": 14.501812,
+          "osmDistance": 10.4
         },
         {
           "id": 3841,
@@ -6629,7 +7951,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.110425,
-          "lon": 14.502345
+          "lon": 14.502345,
+          "positionSource": "ipr",
+          "iprLat": 50.110425,
+          "iprLon": 14.502345,
+          "osmDistance": null
         },
         {
           "id": 3650,
@@ -6646,7 +7972,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.110637,
-          "lon": 14.502548
+          "lon": 14.50255,
+          "positionSource": "osm",
+          "iprLat": 50.110637,
+          "iprLon": 14.502548,
+          "osmDistance": 0.1
         },
         {
           "id": 3651,
@@ -6662,8 +7992,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.110345,
-          "lon": 14.501825
+          "lat": 50.110343,
+          "lon": 14.501828,
+          "positionSource": "osm",
+          "iprLat": 50.110345,
+          "iprLon": 14.501825,
+          "osmDistance": 0.3
         },
         {
           "id": 3840,
@@ -6680,7 +8014,11 @@
           "closedFrom": null,
           "closedTo": null,
           "lat": 50.110545,
-          "lon": 14.501923
+          "lon": 14.501923,
+          "positionSource": "ipr",
+          "iprLat": 50.110545,
+          "iprLon": 14.501923,
+          "osmDistance": null
         }
       ]
     },
@@ -6691,14 +8029,14 @@
         "C"
       ],
       "center": {
-        "lat": 50.06303,
-        "lon": 14.430525
+        "lat": 50.063028,
+        "lon": 14.430528
       },
       "bounds": [
-        14.43033,
-        50.06303,
-        14.43072,
-        50.06303
+        14.430334,
+        50.063028,
+        14.430722,
+        50.063028
       ],
       "entrances": [
         {
@@ -6715,8 +8053,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.06303,
-          "lon": 14.43072
+          "lat": 50.063028,
+          "lon": 14.430722,
+          "positionSource": "osm",
+          "iprLat": 50.06303,
+          "iprLon": 14.43072,
+          "osmDistance": 0.3
         },
         {
           "id": 3807,
@@ -6732,8 +8074,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.06303,
-          "lon": 14.43033
+          "lat": 50.063028,
+          "lon": 14.430334,
+          "positionSource": "osm",
+          "iprLat": 50.06303,
+          "iprLon": 14.43033,
+          "osmDistance": 0.4
         }
       ]
     },
@@ -6744,14 +8090,14 @@
         "B"
       ],
       "center": {
-        "lat": 50.05378,
-        "lon": 14.29058
+        "lat": 50.0538,
+        "lon": 14.29061
       },
       "bounds": [
-        14.29058,
-        50.05378,
-        14.29058,
-        50.05378
+        14.29061,
+        50.0538,
+        14.29061,
+        50.0538
       ],
       "entrances": [
         {
@@ -6768,8 +8114,12 @@
           "elevator": 1,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.05378,
-          "lon": 14.29058
+          "lat": 50.0538,
+          "lon": 14.29061,
+          "positionSource": "osm",
+          "iprLat": 50.05378,
+          "iprLon": 14.29058,
+          "osmDistance": 3.1
         }
       ]
     },
@@ -6780,14 +8130,14 @@
         "A"
       ],
       "center": {
-        "lat": 50.07857,
-        "lon": 14.474059
+        "lat": 50.078568,
+        "lon": 14.474057
       },
       "bounds": [
-        14.47358,
-        50.07825,
+        14.473588,
+        50.078241,
         14.474505,
-        50.07889
+        50.078888
       ],
       "entrances": [
         {
@@ -6804,8 +8154,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.078711,
-          "lon": 14.474505
+          "lat": 50.078714,
+          "lon": 14.474505,
+          "positionSource": "osm",
+          "iprLat": 50.078711,
+          "iprLon": 14.474505,
+          "osmDistance": 0.3
         },
         {
           "id": 3795,
@@ -6821,8 +8175,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07883,
-          "lon": 14.47394
+          "lat": 50.07882,
+          "lon": 14.473947,
+          "positionSource": "osm",
+          "iprLat": 50.07883,
+          "iprLon": 14.47394,
+          "osmDistance": 1.2
         },
         {
           "id": 3719,
@@ -6838,8 +8196,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07889,
-          "lon": 14.47433
+          "lat": 50.078888,
+          "lon": 14.474316,
+          "positionSource": "osm",
+          "iprLat": 50.07889,
+          "iprLon": 14.47433,
+          "osmDistance": 1
         },
         {
           "id": 3790,
@@ -6855,8 +8217,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07861,
-          "lon": 14.47367
+          "lat": 50.078601,
+          "lon": 14.473673,
+          "positionSource": "osm",
+          "iprLat": 50.07861,
+          "iprLon": 14.47367,
+          "osmDistance": 1
         },
         {
           "id": 3751,
@@ -6872,8 +8238,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07825,
-          "lon": 14.47358
+          "lat": 50.078241,
+          "lon": 14.473588,
+          "positionSource": "osm",
+          "iprLat": 50.07825,
+          "iprLon": 14.47358,
+          "osmDistance": 1.1
         },
         {
           "id": 3750,
@@ -6889,8 +8259,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07828,
-          "lon": 14.47417
+          "lat": 50.078287,
+          "lon": 14.474173,
+          "positionSource": "osm",
+          "iprLat": 50.07828,
+          "iprLon": 14.47417,
+          "osmDistance": 0.8
         },
         {
           "id": 3749,
@@ -6906,8 +8280,12 @@
           "elevator": 0,
           "closedFrom": null,
           "closedTo": null,
-          "lat": 50.07842,
-          "lon": 14.47422
+          "lat": 50.078424,
+          "lon": 14.474199,
+          "positionSource": "osm",
+          "iprLat": 50.07842,
+          "iprLon": 14.47422,
+          "osmDistance": 1.6
         }
       ]
     }

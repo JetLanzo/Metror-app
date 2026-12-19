@@ -7,6 +7,7 @@
  *   npx tsx update-data.ts                            (stáhne, převede, zkontroluje, uloží)
  *   npx tsx update-data.ts vstupy.geojson             (použije lokální soubor místo stažení)
  *   npx tsx update-data.ts vstupy.geojson --report    (navíc vypíše každou úpravu textu)
+ *   npx tsx update-data.ts vstupy.geojson --osm-update (znovu stáhne polohy vstupů z OSM)
  *
  * Ruční opravy dat (překlepy apod.) jsou v souboru opravy.json vedle tohoto skriptu.
  *
@@ -23,13 +24,28 @@ const DEFAULT_SOURCE = `${LAYER_URL}/query?outFields=*&where=1%3D1&outSR=4326&f=
 // Popis vrstvy (metadata), ze kterého se zjistí datum poslední úpravy dat
 const META_SOURCE = process.env.METRO_META ?? `${LAYER_URL}?f=json`;
 
-// Uvedení zdroje a licence – data IPR jsou pod licencí CC BY 4.0, která vyžaduje uvést původ
+// Uvedení zdrojů a licencí. Údaje o výstupech jsou z IPR (CC BY 4.0, nutné uvést původ),
+// polohy z OpenStreetMap (ODbL). Soubor stanice.json je proto odvozená databáze z dat OSM
+// a zveřejňuje se pod licencí ODbL 1.0.
 const ATTRIBUTION = {
-  data: "IPR Praha – Pražská integrovaná doprava – vstupy do metra",
-  license: "CC BY 4.0",
-  licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
-  datasetUrl:
-    "https://lkod.cz/catalog/praha/datasets/https%3A%2F%2Fapi.lkod.cz%2Flod%2F03bdf7d6-a255-4e22-83f9-4b17b6822602%2Fcatalog%2F11068fe3-0a50-4df8-a703-0458a12478d0",
+  license: "ODbL 1.0",
+  licenseUrl: "https://opendatacommons.org/licenses/odbl/1-0/",
+  sources: [
+    {
+      name: "IPR Praha – Pražská integrovaná doprava – vstupy do metra",
+      usedFor: "popisy, označení a ostatní údaje o výstupech",
+      license: "CC BY 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      url: "https://lkod.cz/catalog/praha/datasets/https%3A%2F%2Fapi.lkod.cz%2Flod%2F03bdf7d6-a255-4e22-83f9-4b17b6822602%2Fcatalog%2F11068fe3-0a50-4df8-a703-0458a12478d0",
+    },
+    {
+      name: "© přispěvatelé OpenStreetMap",
+      usedFor: "polohy výstupů (kde jsou v OSM)",
+      license: "ODbL 1.0",
+      licenseUrl: "https://opendatacommons.org/licenses/odbl/1-0/",
+      url: "https://www.openstreetmap.org/copyright",
+    },
+  ],
 };
 const SOURCE =
   process.argv.slice(2).find((a) => !a.startsWith("--")) ?? process.env.METRO_SOURCE ?? DEFAULT_SOURCE;
@@ -39,6 +55,28 @@ const OUT_FILE = join(HERE, "../app/assets/stanice.json"); // soubor, který na�
 const show = (file: string) => relative(process.cwd(), file) || file; // kratší cesta pro výpis
 const MAX_LISTED = 15; // kolik změn nejvýše vypsat u každé skupiny
 const FIXES_FILE = join(HERE, "opravy.json"); // tabulka ručních oprav
+
+// Polohy výstupů z OpenStreetMap: uzly railway=subway_entrance s tagem ref:PID v Praze
+const OSM_FILE = join(HERE, "osm-vstupy.json"); // uložená odpověď Overpass API
+// Veřejné servery Overpass API: hlavní instance bývá přetížená, proto se při chybě zkusí další
+const OVERPASS_URLS = process.env.METRO_OVERPASS
+  ? [process.env.METRO_OVERPASS]
+  : [
+      "https://overpass-api.de/api/interpreter",
+      "https://overpass.private.coffee/api/interpreter",
+      "https://overpass.kumi.systems/api/interpreter",
+    ];
+const OVERPASS_QUERY = `[out:json][timeout:90];
+node["railway"="subway_entrance"]["ref:PID"](49.94,14.22,50.18,14.71);
+out body;`;
+const OSM_WARN_DISTANCE = 15; // metrů; větší odchylka polohy OSM od IPR se vypíše k ověření
+// Overpass API odmítá (HTTP 406) dotazy bez popisné hlavičky User-Agent, proto se skript
+// představí názvem projektu a odkazem, přes který lze autora kontaktovat
+const OVERPASS_HEADERS = {
+  "User-Agent": "Metror/1.0 (skolni projekt; https://github.com/JetLanzo/Metror-app)",
+  Referer: "https://github.com/JetLanzo/Metror-app",
+  Accept: "*/*",
+};
 
 // Výpis upozornění; počítají se jen hlavní řádky (ne odsazené podrobnosti), počet je v souhrnu
 let warningCount = 0;
@@ -84,9 +122,14 @@ type Entrance = {
   elevator: number | null;
   closedFrom: string | null;
   closedTo: string | null;
-  lat: number;
+  lat: number; // zobrazovaná poloha (z OSM, nebo z IPR – viz positionSource)
   lon: number;
+  positionSource: PositionSource;
+  iprLat: number; // původní poloha z IPR
+  iprLon: number;
+  osmDistance: number | null; // vzdálenost polohy OSM od IPR v metrech (null = v OSM nenalezeno)
 };
+type PositionSource = "osm" | "ipr";
 type StationDraft = { id: number; name: string; entrances: Entrance[] }; // stanice během převodu
 type Station = {
   id: number;
@@ -178,10 +221,11 @@ function printCleanSummary(detailed: boolean): void {
 // v jednom poli jednoho záznamu (podle objectid) text „find“ textem „replace“.
 // Prázdné „find“ znamená: pole je prázdné a vyplní se hodnotou „replace“.
 // Když se oprava nepoužije, skript upozorní – IPR mohl chybu mezitím opravit sám.
-const FIX_FIELDS = ["vestibule", "label", "name", "description", "type"] as const;
+const FIX_FIELDS = ["vestibule", "label", "name", "description", "type", "positionSource", "code"] as const;
 type FixField = (typeof FIX_FIELDS)[number];
 const TEXT_FIELDS: readonly FixField[] = ["vestibule", "label", "name", "description"];
 const ENTRANCE_TYPES: readonly EntranceType[] = ["street", "elevator", "building"];
+const POSITION_SOURCES: readonly PositionSource[] = ["osm", "ipr"];
 type Fix = { id: number; field: FixField; find: string; replace: string; reason: string };
 
 const usedFixes = new Set<Fix>();
@@ -213,6 +257,15 @@ async function loadFixes(): Promise<Map<number, Fix[]>> {
     if (fix.field === "type" && !(ENTRANCE_TYPES.includes(fix.find) && ENTRANCE_TYPES.includes(fix.replace))) {
       throw new Error(`Chybná oprava č. ${i + 1}: typ musí být ${ENTRANCE_TYPES.join(", ")}`);
     }
+    if (
+      fix.field === "positionSource" &&
+      !(POSITION_SOURCES.includes(fix.find) && POSITION_SOURCES.includes(fix.replace))
+    ) {
+      throw new Error(`Chybná oprava č. ${i + 1}: zdroj polohy musí být ${POSITION_SOURCES.join(", ")}`);
+    }
+    if (fix.field === "code" && !(/^\d+$/.test(fix.find) && /^\d+$/.test(fix.replace))) {
+      throw new Error(`Chybná oprava č. ${i + 1}: kód výstupu musí být číslo`);
+    }
     byId.set(fix.id, [...(byId.get(fix.id) ?? []), fix]);
   });
   return byId;
@@ -223,9 +276,17 @@ async function loadFixes(): Promise<Map<number, Fix[]>> {
 function applyFixes(e: Entrance, fixes: Fix[] | undefined, fields: readonly FixField[]): void {
   for (const fix of fixes ?? []) {
     if (!fields.includes(fix.field)) continue;
-    if (fix.field === "type") {
-      if (e.type !== fix.find) continue;
-      e.type = fix.replace as EntranceType;
+    if (fix.field === "code") {
+      // oprava kódu výstupu změní i klíč pro párování s OSM (ref)
+      if (String(e.code) !== fix.find) continue;
+      e.code = Number(fix.replace);
+      if (e.ref) e.ref = e.ref.replace(/E\d+$/, `E${e.code}`);
+      usedFixes.add(fix);
+      continue;
+    }
+    if (fix.field === "type" || fix.field === "positionSource") {
+      if (e[fix.field] !== fix.find) continue;
+      (e as unknown as Record<string, string>)[fix.field] = fix.replace;
       usedFixes.add(fix);
       continue;
     }
@@ -285,11 +346,179 @@ function entranceType(e: Entrance, stairs: number, escalators: number, elevators
   return "street";
 }
 
+// ---------- 4f) POLOHY Z OPENSTREETMAP ----------
+// Podkladová mapa aplikace se kreslí z OSM, proto se výstupy zobrazují v poloze z OSM:
+// sedí tak s nakreslenými budovami a ulicemi. Párování přes ref:PID (pole ref).
+// Poloha z IPR zůstává v polích iprLat/iprLon. Když výstup v OSM chybí, nebo má jeho
+// kód v IPR více záznamů či v OSM více uzlů, zůstává poloha z IPR. Odchylka nad
+// OSM_WARN_DISTANCE se vypíše k ověření. Výjimky: opravy.json, pole "positionSource".
+type OsmNode = { id: number; lat: number; lon: number; tags?: Record<string, string> };
+
+const osmCandidates = new Map<Entrance, { lat: number; lon: number }>(); // nalezená poloha OSM
+const positionReport = {
+  missing: [] as string[], // výstup v OSM nenalezen
+  ambiguous: [] as string[], // více uzlů OSM se stejným ref:PID
+  sharedIpr: [] as string[], // stejný kód u více záznamů IPR
+  far: [] as string[], // odchylka nad OSM_WARN_DISTANCE
+  usedRefs: new Set<string>(), // ref:PID uzlů OSM, které se spárovaly
+};
+let osmInfo = ""; // stav dat OSM pro souhrn
+
+async function downloadOsm(): Promise<any> {
+  const errors: string[] = [];
+  for (const url of OVERPASS_URLS) {
+    try {
+      return await downloadOsmFrom(url);
+    } catch (err) {
+      const message = `${new URL(url).host}: ${(err as Error).message}`;
+      console.log(`  ${message}`);
+      errors.push(message);
+    }
+  }
+  throw new Error(errors.length > 1 ? "žádný server neodpověděl" : errors[0]);
+}
+
+async function downloadOsmFrom(url: string): Promise<any> {
+  console.log(`OSM: stahuji vstupy z Overpass API (${new URL(url).host})…`);
+  const res = await fetch(url, {
+    method: "POST",
+    headers: OVERPASS_HEADERS,
+    body: new URLSearchParams({ data: OVERPASS_QUERY }),
+    signal: AbortSignal.timeout(120_000),
+  });
+  if (!res.ok) {
+    const hint = [429, 502, 503, 504].includes(res.status) ? ", server je přetížený nebo nedostupný" : "";
+    throw new Error(`HTTP ${res.status}${hint}`);
+  }
+  const text = await res.text();
+  let data: any;
+  try {
+    data = JSON.parse(text);
+  } catch {
+    // místo JSON přišla stránka (Overpass tak vrací chybová hlášení) – vypíše se její text
+    throw new Error(`server nevrátil data, ale hlášení: ${overpassMessage(text)}`);
+  }
+  if (!Array.isArray(data?.elements) || !data.elements.length) {
+    throw new Error(data?.remark ?? "odpověď neobsahuje žádné vstupy");
+  }
+  data.downloadedAt = new Date().toISOString();
+  await writeFile(OSM_FILE, JSON.stringify(data, null, 2));
+  console.log(`OSM: uloženo ${data.elements.length} vstupů do ${show(OSM_FILE)}`);
+  return data;
+}
+
+// Z chybové stránky Overpass vytáhne čitelný text (bez značek HTML/XML), nejvýše 300 znaků
+function overpassMessage(page: string): string {
+  const remark = page.match(/<remark>([\s\S]*?)<\/remark>/i)?.[1];
+  const error = page.match(/<strong[^>]*>\s*Error\s*<\/strong>\s*:?([\s\S]*?)<\/p>/i)?.[1];
+  const body = page.match(/<body[^>]*>([\s\S]*?)<\/body>/i)?.[1];
+  const raw = remark ?? error ?? body ?? page;
+  const plain = raw.replace(/<[^>]+>/g, " ").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+  return plain.replace(/\s+/g, " ").trim().slice(0, 300) || "(prázdná odpověď)";
+}
+
+async function readOsmFile(): Promise<any> {
+  try {
+    return JSON.parse(await readFile(OSM_FILE, "utf8"));
+  } catch (err) {
+    if ((err as NodeJS.ErrnoException).code === "ENOENT") return null;
+    throw new Error(`Soubor ${show(OSM_FILE)} nejde přečíst: ${(err as Error).message}`);
+  }
+}
+
+// Vrátí uzly OSM podle ref:PID. Uložený soubor se použije, dokud se nespustí --osm-update
+// (nebo dokud soubor neexistuje); když stažení selže, použije se uložený soubor.
+async function loadOsm(): Promise<Map<string, OsmNode[]> | null> {
+  let data = process.argv.includes("--osm-update") ? null : await readOsmFile();
+  if (data) {
+    console.log(`OSM: použit uložený soubor ${show(OSM_FILE)} (pro nové stažení přidejte --osm-update)`);
+  } else {
+    try {
+      data = await downloadOsm();
+    } catch (err) {
+      warn(`Upozornění: vstupy z OSM se nepodařilo stáhnout (${(err as Error).message}).`);
+      data = await readOsmFile();
+      if (!data) {
+        warn("  Polohy zůstanou z IPR.");
+        return null;
+      }
+      warn(`  Použit dříve uložený soubor ${show(OSM_FILE)}.`);
+    }
+  }
+  const stamp = String(data.osm3s?.timestamp_osm_base ?? data.downloadedAt ?? "").slice(0, 10);
+  osmInfo = `${data.elements.length} uzlů${stamp ? `, stav k ${stamp}` : ""}`;
+
+  const byRef = new Map<string, OsmNode[]>();
+  for (const el of data.elements) {
+    if (el?.type !== "node" || typeof el.lat !== "number" || typeof el.lon !== "number") continue;
+    const refs = String(el.tags?.["ref:PID"] ?? "").split(";").map((r: string) => r.trim()).filter(Boolean);
+    for (const ref of refs) byRef.set(ref, [...(byRef.get(ref) ?? []), el]);
+  }
+  return byRef;
+}
+
+// Najde k výstupu uzel OSM a nastaví zdroj polohy (souřadnice se přepíšou až ve finishPosition)
+function matchOsm(e: Entrance, stationName: string, osm: Map<string, OsmNode[]> | null, iprRefCount: Map<string, number>): void {
+  if (!osm || !e.ref) return;
+  const who = `${stationName}, ${e.exit || e.label || "bez označení"} (id ${e.id})`;
+  const nodes = osm.get(e.ref) ?? [];
+  if ((iprRefCount.get(e.ref) ?? 0) > 1) {
+    positionReport.sharedIpr.push(who);
+    positionReport.usedRefs.add(e.ref);
+    return;
+  }
+  if (!nodes.length) {
+    positionReport.missing.push(`${who} – ${e.ref}`);
+    return;
+  }
+  positionReport.usedRefs.add(e.ref);
+  if (nodes.length > 1) {
+    positionReport.ambiguous.push(`${who} – ${e.ref} (${nodes.length} uzly)`);
+    return;
+  }
+  const node = { lat: Number(nodes[0].lat.toFixed(6)), lon: Number(nodes[0].lon.toFixed(6)) };
+  osmCandidates.set(e, node);
+  e.osmDistance = Number(distance(e, node).toFixed(1));
+  e.positionSource = "osm";
+}
+
+// Podle zdroje polohy (po případné ruční opravě) nastaví zobrazované souřadnice
+function finishPosition(e: Entrance, stationName: string): void {
+  const node = osmCandidates.get(e);
+  if (e.positionSource === "osm" && !node) {
+    warn(`Upozornění: ${stationName} (id ${e.id}): poloha z OSM nejde použít, výstup v OSM chybí.`);
+    e.positionSource = "ipr";
+  }
+  if (e.positionSource === "osm" && node) {
+    e.lat = node.lat;
+    e.lon = node.lon;
+    if ((e.osmDistance ?? 0) > OSM_WARN_DISTANCE) {
+      positionReport.far.push(`${stationName}, ${e.exit || e.label || "bez označení"} (id ${e.id}): ${e.osmDistance} m`);
+    }
+  }
+}
+
+function printPositionSummary(osm: Map<string, OsmNode[]> | null, stations: Station[]): void {
+  if (!osm) return;
+  const all = stations.flatMap((s) => s.entrances);
+  const fromOsm = all.filter((e) => e.positionSource === "osm").length;
+  console.log(`Polohy výstupů: z OSM ${fromOsm}, z IPR ${all.length - fromOsm} (OSM: ${osmInfo})`);
+  printList("bez protějšku v OSM", positionReport.missing);
+  printList("více uzlů OSM se stejným ref:PID (poloha z IPR)", positionReport.ambiguous);
+  printList("stejný kód u více záznamů IPR (poloha z IPR)", positionReport.sharedIpr);
+  const osmOnly = [...osm.keys()].filter((ref) => !positionReport.usedRefs.has(ref)).sort();
+  printList("uzly OSM bez protějšku v IPR", osmOnly);
+  if (positionReport.far.length) {
+    warn(`Upozornění: poloha z OSM se od IPR liší o více než ${OSM_WARN_DISTANCE} m (${positionReport.far.length}), ověřit na místě:`);
+    positionReport.far.forEach((f) => warn(`  ${f}`));
+  }
+}
+
 // ---------- 4) PŘEVOD NA STRUKTURU PRO APLIKACI ----------
 const text = (v: unknown) => String(v ?? "").trim();
 const orNull = (v: unknown) => (v === null || v === undefined || v === "" ? null : String(v));
 
-function transform(geo: any, fixes: Map<number, Fix[]>): Station[] {
+function transform(geo: any, fixes: Map<number, Fix[]>, osm: Map<string, OsmNode[]> | null): Station[] {
   const features: any[] = geo.features ?? [];
   const byStation = new Map<number, StationDraft>();
   let skipped = 0;
@@ -320,8 +549,13 @@ function transform(geo: any, fixes: Map<number, Fix[]>): Station[] {
       closedTo: orNull(p[F.closedTo]),
       lat: Number(lat.toFixed(6)),
       lon: Number(lon.toFixed(6)),
+      positionSource: "ipr",
+      iprLat: Number(lat.toFixed(6)),
+      iprLon: Number(lon.toFixed(6)),
+      osmDistance: null,
     };
     applyFixes(entrance, fixes.get(Number(entrance.id)), TEXT_FIELDS);
+    applyFixes(entrance, fixes.get(Number(entrance.id)), ["code"]);
     entrance.exit = exitNumber(entrance.label);
     entrance.type = entranceType(
       entrance,
@@ -332,6 +566,20 @@ function transform(geo: any, fixes: Map<number, Fix[]>): Station[] {
     applyFixes(entrance, fixes.get(Number(entrance.id)), ["type"]);
     station.entrances.push(entrance);
     byStation.set(stationId, station);
+  }
+
+  // Polohy z OSM až po všech opravách (oprava kódu mění ref). Kód, který má v IPR víc
+  // záznamů, nejde jednoznačně spárovat.
+  const refCount = new Map<string, number>();
+  for (const s of byStation.values()) {
+    for (const e of s.entrances) if (e.ref) refCount.set(e.ref, (refCount.get(e.ref) ?? 0) + 1);
+  }
+  for (const s of byStation.values()) {
+    for (const e of s.entrances) {
+      matchOsm(e, s.name, osm, refCount);
+      applyFixes(e, fixes.get(Number(e.id)), ["positionSource"]);
+      finishPosition(e, s.name);
+    }
   }
 
   if (features.length && skipped / features.length > MAX_SKIPPED_RATIO) {
@@ -378,7 +626,7 @@ function stationGeometry(s: StationDraft): Pick<Station, "lines" | "center" | "b
 const DUPLICATE_DISTANCE = 5; // metrů
 
 // přibližná vzdálenost v metrech (na území Prahy dostatečně přesná)
-function distance(a: Entrance, b: Entrance): number {
+function distance(a: { lat: number; lon: number }, b: { lat: number; lon: number }): number {
   const dx = (a.lon - b.lon) * 111320 * Math.cos((a.lat * Math.PI) / 180);
   const dy = (a.lat - b.lat) * 110540;
   return Math.hypot(dx, dy);
@@ -530,9 +778,11 @@ async function main() {
   }
 
   const fixes = await loadFixes();
-  const stations = transform(geo, fixes);
+  const osm = await loadOsm();
+  const stations = transform(geo, fixes, osm);
   printCleanSummary(process.argv.includes("--report"));
   printFixSummary(fixes, process.argv.includes("--report"));
+  printPositionSummary(osm, stations);
   validate(stations);
 
   const previousFile = await loadPrevious();
@@ -605,6 +855,8 @@ function printSummary(
   console.log(`Číslo výstupu:     ${all.filter((e) => e.exit).length} s číslem, ${all.filter((e) => !e.exit).length} bez čísla`);
   console.log(`Čištění textů:     ${cleanChanges.length} úprav`);
   console.log(`Ruční opravy:      ${usedFixes.size} z ${fixCount} použito`);
+  const fromOsm = all.filter((e) => e.positionSource === "osm").length;
+  console.log(`Polohy:            ${fromOsm} z OSM, ${all.length - fromOsm} z IPR (nad ${OSM_WARN_DISTANCE} m: ${positionReport.far.length})`);
   console.log(`Duplicity:         ${findDuplicates(stations).length}`);
   console.log(`Upozornění:        ${warningCount}`);
   console.log(`Výsledek:          ${result}`);

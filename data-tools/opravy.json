@@ -60,6 +60,10 @@
     { "id": 3666, "field": "type", "find": "street", "replace": "elevator", "reason": "Bořislavka: popis uvádí (výtah z nást.), stejně jako výtah 3850" },
     { "id": 3849, "field": "type", "find": "building", "replace": "street", "reason": "Luka: označení (Obchodní centrum), ale popis vede na ulici (sm. sídliště, Kettnerova ul.), 4 m od výstupu E2" },
 
-    { "id": 3856, "field": "description", "find": "výtah směr Háje", "replace": "výtah směr Letňany", "reason": "Hlavní nádraží: oba výtahy E1 měly popis směr Háje. Kód 111 (koncovka 1 = nástupiště směr Letňany u všech ostatních vstupů stanice) i poloha na východní straně ukazují na směr Letňany, výtah 3764 (kód 112) vede směr Háje" }
+    { "id": 3856, "field": "description", "find": "výtah směr Háje", "replace": "výtah směr Letňany", "reason": "Hlavní nádraží: oba výtahy E1 měly popis směr Háje. Kód 111 (koncovka 1 = nástupiště směr Letňany u všech ostatních vstupů stanice) i poloha na východní straně ukazují na směr Letňany, výtah 3764 (kód 112) vede směr Háje" },
+
+    { "id": 3829, "field": "code", "find": "1", "replace": "2", "reason": "Jinonice: E1 i E2 měly v IPR kód 1. OSM má u výstupu E2 uzel s ref:PID U685S1E2 (název E2), kód E2 je tedy 2" },
+    { "id": 3596, "field": "positionSource", "find": "osm", "replace": "ipr", "reason": "Kobylisy E8: v OSM jsou kódy 8 a 81 prohozené (uzel s kódem 8 leží 1 m od záznamu IPR s kódem 81 a naopak), poloha z OSM by výstupy prohodila o 42 m" },
+    { "id": 3597, "field": "positionSource", "find": "osm", "replace": "ipr", "reason": "Kobylisy E8: v OSM jsou kódy 8 a 81 prohozené (viz záznam 3596)" }
   ]
 }
