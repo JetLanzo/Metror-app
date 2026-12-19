@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:35:34.679Z",
+  "generatedAt": "2026-12-19T20:30:54.394Z",
   "dataUpdatedAt": "2026-07-14T07:49:41.024Z",
   "source": "vstupy.geojson",
   "attribution": {
@@ -665,27 +665,6 @@
       ],
       "entrances": [
         {
-          "id": 3813,
-          "code": 2,
-          "ref": "U897S1E2",
-          "label": "E2",
-          "exit": "E2",
-          "type": "street",
-          "name": "E2 Chlumecká, P+R",
-          "description": "E2 ul. Chlumecká, P+R, ul. Skorkovská, Obchodní zóna",
-          "vestibule": "",
-          "lines": "B",
-          "elevator": 1,
-          "closedFrom": null,
-          "closedTo": null,
-          "lat": 50.109191,
-          "lon": 14.57755,
-          "positionSource": "osm",
-          "iprLat": 50.109168,
-          "iprLon": 14.577557,
-          "osmDistance": 2.6
-        },
-        {
           "id": 3782,
           "code": 1,
           "ref": "U897S1E1",
@@ -831,6 +810,27 @@
           "iprLat": 50.109165,
           "iprLon": 14.577532,
           "osmDistance": 1.5
+        },
+        {
+          "id": 3813,
+          "code": 2,
+          "ref": "U897S1E2",
+          "label": "E2",
+          "exit": "E2",
+          "type": "street",
+          "name": "E2 Chlumecká, P+R",
+          "description": "E2 ul. Chlumecká, P+R, ul. Skorkovská, Obchodní zóna",
+          "vestibule": "Černý Most",
+          "lines": "B",
+          "elevator": 1,
+          "closedFrom": null,
+          "closedTo": null,
+          "lat": 50.109191,
+          "lon": 14.57755,
+          "positionSource": "osm",
+          "iprLat": 50.109168,
+          "iprLon": 14.577557,
+          "osmDistance": 2.6
         }
       ]
     },

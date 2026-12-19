@@ -54,6 +54,7 @@
     { "id": 3709, "field": "vestibule", "find": "", "replace": "Černý Most", "reason": "prázdný název vestibulu, stanice má jediný vestibul" },
     { "id": 3781, "field": "vestibule", "find": "", "replace": "Černý Most", "reason": "prázdný název vestibulu, stanice má jediný vestibul" },
     { "id": 3782, "field": "vestibule", "find": "", "replace": "Černý Most", "reason": "prázdný název vestibulu, stanice má jediný vestibul" },
+    { "id": 3813, "field": "vestibule", "find": "", "replace": "Černý Most", "reason": "prázdný název vestibulu, stanice má jediný vestibul" },
 
     { "id": 3817, "field": "type", "find": "street", "replace": "elevator", "reason": "Bořislavka: popis uvádí (výtah), číselné sloupce mají výtah zřejmě prohozený se záznamem 3852" },
     { "id": 3852, "field": "type", "find": "elevator", "replace": "street", "reason": "Bořislavka: popis uvádí (schody), číselné sloupce mají výtah zřejmě prohozený se záznamem 3817" },
